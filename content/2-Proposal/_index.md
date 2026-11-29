@@ -1,110 +1,195 @@
 ---
 title: "Proposal"
-date: 2024-01-01
+date: 2026-11-29
 weight: 2
 chapter: false
 pre: " <b> 2. </b> "
 ---
 
-# IoT Weather Platform for Lab Research
-## A Unified AWS Serverless Solution for Real-Time Weather Monitoring
+# Cloud Library Management System
+
+## Proposal: An AWS-Based Library Management and Online Reading Platform
 
 ### 1. Executive Summary
-The IoT Weather Platform is designed for the ITea Lab team in Ho Chi Minh City to enhance weather data collection and analysis. It supports up to 5 weather stations, with potential scalability to 10-15, utilizing Raspberry Pi edge devices with ESP32 sensors to transmit data via MQTT. The platform leverages AWS Serverless services to deliver real-time monitoring, predictive analytics, and cost efficiency, with access restricted to 5 lab members via Amazon Cognito.
+
+Cloud Library Management System is a group project developed during the First Cloud AI Journey (FCAJ) internship. It aims to combine physical-book management with an online reading platform. Readers can discover and read books, while authors, librarians and administrators can perform appropriate library workflows.
+
+The group began discussing the topic in early October 2026. My primary responsibility was data design and management, including defining data requirements, preparing and verifying book records, experimenting with local storage, and organizing business records in Amazon DynamoDB. I also contributed to integrating AWS storage and authentication services (Amazon S3 and Amazon Cognito), merging source code, testing, troubleshooting, and updating the Cloud Library deployment. Other members led specialized frontend, backend, testing, deployment and AI work; system integration was a collaborative team effort.
+
+The proposed application uses React/Vite, Node.js, Amazon Cognito, Amazon DynamoDB, and Amazon S3. The team also studies AWS CLI and CloudFormation for infrastructure deployment. As of 29 November 2026, the `final` release documents a public CloudFront website and the `cloud-library` CloudFormation stack is shown as `UPDATE_COMPLETE`. The team deployed its API through API Gateway and Lambda; Google Gemini uses a server-side key managed with AWS Secrets Manager. These are group integration outcomes, separate from my database-specific responsibility.
+
+Team source code: [Cloud Library Management System, `final` branch](https://github.com/Tran-Tuyen-144/CloudLibraryManagementSystem/tree/final) · Website: [Cloud Library on CloudFront](https://d1l9tu0i42lvdu.cloudfront.net/). Database evidence is cross-checked against the `final` source and AWS data.
 
 ### 2. Problem Statement
-### What’s the Problem?
-Current weather stations require manual data collection, becoming unmanageable with multiple units. There is no centralized system for real-time data or analytics, and third-party platforms are costly and overly complex.
 
-### The Solution
-The platform uses AWS IoT Core to ingest MQTT data, AWS Lambda and API Gateway for processing, Amazon S3 for storage (including a data lake), and AWS Glue Crawlers and ETL jobs to extract, transform, and load data from the S3 data lake to another S3 bucket for analysis. AWS Amplify with Next.js provides the web interface, and Amazon Cognito ensures secure access. Similar to Thingsboard and CoreIoT, users can register new devices and manage connections, though this platform operates on a smaller scale and is designed for private use. Key features include real-time dashboards, trend analysis, and low operational costs.
+#### Current Problems
 
-### Benefits and Return on Investment
-The solution establishes a foundational resource for lab members to develop a larger IoT platform, serving as a study resource, and provides a data foundation for AI enthusiasts for model training or analysis. It reduces manual reporting for each station via a centralized platform, simplifying management and maintenance, and improves data reliability. Monthly costs are $0.66 USD per the AWS Pricing Calculator, with a 12-month total of $7.92 USD. All IoT equipment costs are covered by the existing weather station setup, eliminating additional development expenses. The break-even period of 6-12 months is achieved through significant time savings from reduced manual work.
+Managing book titles, physical copies and loans in disconnected or manual systems can make it difficult to verify availability, process reader requests and keep records consistent. Online reading, favorites and author submissions also introduce different storage and access needs.
+
+Reader, Author, Librarian and Administrator accounts have different responsibilities. Authentication, authorization, business data and digital file storage should be separated so the system remains understandable, testable and maintainable.
+
+#### The Solution
+
+Cloud Library proposes a web platform with four principal account roles: Reader, Author, Librarian and Administrator. Guests may browse public information. The proposed functions include:
+
+- Book discovery, category filtering, detail pages and author information.
+- Online reading in chapters or PDF, favorites and reading progress.
+- Physical-book loans, returns, reservations and renewals.
+- Author registration, draft submission, review and approved publication.
+- Catalog management, accounts, library policies and operational reporting.
+- Research into automated due-date reminders and a library information assistant.
+
+DynamoDB stores business records; S3 stores appropriately managed cover images, PDFs and chapter documents; Cognito authenticates users; backend logic enforces role permissions and business rules.
+
+#### Benefits and Return on Investment (ROI)
+
+The expected benefits are simpler record reconciliation, better book discovery, structured data management and practical cloud engineering experience. No measured revenue or time-saving data are available to calculate ROI. Operating costs and benefits would require verified usage and testing evidence.
 
 ### 3. Solution Architecture
-The platform employs a serverless AWS architecture to manage data from 5 Raspberry Pi-based stations, scalable to 15. Data is ingested via AWS IoT Core, stored in an S3 data lake, and processed by AWS Glue Crawlers and ETL jobs to transform and load it into another S3 bucket for analysis. Lambda and API Gateway handle additional processing, while Amplify with Next.js hosts the dashboard, secured by Cognito. The architecture is detailed below:
 
-![IoT Weather Station Architecture](/images/2-Proposal/edge_architecture.jpeg)
+#### System Architecture Diagram
 
-![IoT Weather Platform Architecture](/images/2-Proposal/platform_architecture.jpeg)
+![Cloud Library architecture across AWS and Google Gemini](/images/5-Workshop/minh-chung-final/A01-architecture.png)
 
-### AWS Services Used
-- **AWS IoT Core**: Ingests MQTT data from 5 stations, scalable to 15.
-- **AWS Lambda**: Processes data and triggers Glue jobs (two functions).
-- **Amazon API Gateway**: Facilitates web app communication.
-- **Amazon S3**: Stores raw data in a data lake and processed outputs (two buckets).
-- **AWS Glue**: Crawlers catalog data, and ETL jobs transform and load it.
-- **AWS Amplify**: Hosts the Next.js web interface.
-- **Amazon Cognito**: Secures access for lab users.
+*Cloud Library Management System architecture for the `final` branch.*
 
-### Component Design
-- **Edge Devices**: Raspberry Pi collects and filters sensor data, sending it to IoT Core.
-- **Data Ingestion**: AWS IoT Core receives MQTT messages from the edge devices.
-- **Data Storage**: Raw data is stored in an S3 data lake; processed data is stored in another S3 bucket.
-- **Data Processing**: AWS Glue Crawlers catalog the data, and ETL jobs transform it for analysis.
-- **Web Interface**: AWS Amplify hosts a Next.js app for real-time dashboards and analytics.
-- **User Management**: Amazon Cognito manages user access, allowing up to 5 active accounts.
+The diagram depicts the `final` deployment using CloudFront, frontend S3, API Gateway, Lambda, Cognito, DynamoDB, content S3, CloudWatch, Google Gemini and Secrets Manager. SES/EventBridge remains a conditional reminder-email integration without confirmed successful end-to-end delivery. Users interact with a React interface, authenticate using Cognito and submit business requests to the backend. The backend reads/writes DynamoDB records and accesses S3 objects as authorized. AWS CLI and CloudFormation support infrastructure deployment work.
+
+#### AWS Services Used
+
+| Service | Cloud Library role | Evidence status |
+| --- | --- | --- |
+| **Amazon DynamoDB** | Books, library settings, requests, accounts and business data | CloudLibraryWorkspace table and Items inspected |
+| **Amazon S3** | Covers, PDFs, uploads and chapter content | Configured; assets/ and chapters/ reviewed |
+| **Amazon Cognito** | User Pool, sign-up, verification and sign-in | Account workflows and User Pool checked |
+| **AWS IAM** | AWS resource access controls | Practiced; least-privilege settings require review |
+| **Amazon SES / EventBridge Scheduler** | Potential due-date email reminders | Researched; end-to-end automated delivery needs separate verification |
+| **AWS Lambda / API Gateway / CloudFront** | Backend execution, API access and HTTPS website delivery | `cloud-library` stack shown as `UPDATE_COMPLETE`; public CloudFront URL documented |
+| **AWS Secrets Manager / Google Gemini** | Protect server-side AI credentials and answer reader questions | 28 Nov notes document successful live assistant interactions |
+| **Amazon CloudWatch** | Lambda API logs and monitoring | AWS Console log group and events captured |
+| **AWS CLI / CloudFormation** | Resource management and infrastructure-as-code deployment | `cloud-library` stack update recorded in AWS Console |
+
+#### Component Design
+
+- Frontend: React/Vite pages for discovery, online reading, favorites, author and administrative areas.
+- Identity: Cognito User Pool for registration, email confirmation and sign-in.
+- Backend: Node.js for validation, role checks and library operations.
+- Database: DynamoDB records supporting business access patterns.
+- Object storage: S3 objects accessed under suitable access policies.
+- Book content: Standard Ebooks editions and approved author-submitted materials.
+
+#### Database Design with Amazon DynamoDB
+
+I prepared initial JSON book data and Node.js import scripts, then practiced CRUD with DynamoDB Local. On 11 November 2026, the team created `CloudLibraryWorkspace` in `ap-southeast-1` with string keys `PK` and `SK`.
+
+On 29 November 2026, a Query in AWS Console with `PK = LIBRARY` and `SK` beginning with `books#` returned 16 book Items, including archived entries and Standard Ebooks editions. The `CloudLibraryWorkspace` table showed Active status, on-demand capacity, and an estimated 834 total Items. Its point-in-time recovery (PITR) was Off when captured; this table should not be described as having PITR enabled. Book Items use `PK = LIBRARY` and sort keys prefixed by `books#`, for example `books#aws-foundations`. This single-table approach can store several entity families in one table. Query patterns and consistency across loan/manuscript transitions require continued verification.
 
 ### 4. Technical Implementation
-**Implementation Phases**
-This project has two parts—setting up weather edge stations and building the weather platform—each following 4 phases:
-- Build Theory and Draw Architecture: Research Raspberry Pi setup with ESP32 sensors and design the AWS serverless architecture (1 month pre-internship)
-- Calculate Price and Check Practicality: Use AWS Pricing Calculator to estimate costs and adjust if needed (Month 1).
-- Fix Architecture for Cost or Solution Fit: Tweak the design (e.g., optimize Lambda with Next.js) to stay cost-effective and usable (Month 2).
-- Develop, Test, and Deploy: Code the Raspberry Pi setup, AWS services with CDK/SDK, and Next.js app, then test and release to production (Months 2-3).
 
-**Technical Requirements**
-- Weather Edge Station: Sensors (temperature, humidity, rainfall, wind speed), a microcontroller (ESP32), and a Raspberry Pi as the edge device. Raspberry Pi runs Raspbian, handles Docker for filtering, and sends 1 MB/day per station via MQTT over Wi-Fi.
-- Weather Platform: Practical knowledge of AWS Amplify (hosting Next.js), Lambda (minimal use due to Next.js), AWS Glue (ETL), S3 (two buckets), IoT Core (gateway and rules), and Cognito (5 users). Use AWS CDK/SDK to code interactions (e.g., IoT Core rules to S3). Next.js reduces Lambda workload for the fullstack web app.
+#### Implementation Phases
+
+| Phase | Work | Diary reference |
+| --- | --- | --- |
+| Project kickoff | Roles, requirements, books and responsibilities | 05–10 Oct 2026 |
+| Data design | JSON records, import scripts, accounts and business entities | 12–17 Oct |
+| Local experiments | DynamoDB Local CRUD and backend API discussion | 19–24 Oct |
+| User authentication | Cognito sign-up, email verification, sign-in and favorites | 26–31 Oct |
+| AWS resources | DynamoDB, S3, permissions and asset organization | 09–21 Nov |
+| Integration and writing | Application testing, blogs and bilingual workshop | 23–28 Nov |
+| Final testing | Workflows, open issues and handover | Planned for 30 Nov–12 Dec |
+
+#### Technical Requirements
+
+Development uses Node.js, npm, React/Vite and protected environment configuration. Connecting DynamoDB and S3 requires correct AWS Region, resource names and IAM access. Credentials and secrets must never be committed to public repositories.
+
+Author uploads need file/type validation and role checks before publication. Backend logic must verify identity and authorization for protected operations and ensure valid book state transitions.
 
 ### 5. Timeline & Milestones
-**Project Timeline**
-- Pre-Internship (Month 0): 1 month for planning and old station review.
-- Internship (Months 1-3): 3 months.
-    - Month 1: Study AWS and upgrade hardware.
-    - Month 2: Design and adjust architecture.
-    - Month 3: Implement, test, and launch.
-- Post-Launch: Up to 1 year for research.
+
+#### Project Timeline
+
+The timeline follows the supplied internship diary. September–November activities describe recorded work; December items are plans, not completed results.
+
+| Period | Focus | Evidence |
+| --- | --- | --- |
+| 21 Sep–03 Oct | AWS basics, IAM, MFA and credits | Worklog weeks 1–2 |
+| 05–24 Oct | Cloud Library concept, database design, local experiments | Weeks 3–5, GitHub |
+| 26 Oct–07 Nov | Integration services, Cognito and S3 planning | Weeks 6–7 |
+| 09–21 Nov | AWS DynamoDB/S3, authentication and data checks | Weeks 8–9, Console screenshots |
+| 23–28 Nov | Team integration, technical blogs and bilingual workshop | Week 10 |
+| 30 Nov–12 Dec | Further testing, documentation and handover | Planned weeks 11–12 |
 
 ### 6. Budget Estimation
-You can find the budget estimation on the [AWS Pricing Calculator](https://calculator.aws/#/estimate?id=621f38b12a1ef026842ba2ddfe46ff936ed4ab01).  
-Or you can download the [Budget Estimation File](../attachments/budget_estimation.pdf).
 
-### Infrastructure Costs
-- AWS Services:
-    - AWS Lambda: $0.00/month (1,000 requests, 512 MB storage).
-    - S3 Standard: $0.15/month (6 GB, 2,100 requests, 1 GB scanned).
-    - Data Transfer: $0.02/month (1 GB inbound, 1 GB outbound).
-    - AWS Amplify: $0.35/month (256 MB, 500 ms requests).
-    - Amazon API Gateway: $0.01/month (2,000 requests).
-    - AWS Glue ETL Jobs: $0.02/month (2 DPUs).
-    - AWS Glue Crawlers: $0.07/month (1 crawler).
-    - MQTT (IoT Core): $0.08/month (5 devices, 45,000 messages).
+#### Infrastructure Costs
 
-Total: $0.7/month, $8.40/12 months
+The internship diary records steps to apply for USD 200 in AWS Credits. This is a credit target, not the project's verified spending. The team prepared a demonstration-scale estimate using the [AWS Pricing Calculator](https://calculator.aws/) with explicit hypothetical monthly usage assumptions.
 
-- Hardware: $265 one-time (Raspberry Pi 5 and sensors).
+#### AWS Pricing Calculator Estimate
+
+| Service | Main usage assumption | Estimated cost (USD/month) |
+| --- | --- | ---: |
+| Amazon CloudFront | 10 GB data transfer out, 100,000 HTTPS requests | 1.32 |
+| AWS Lambda | 100,000 requests, 30,000 GB-seconds | 0.42 |
+| Amazon S3 | 10 GB stored and estimated PUT/GET requests | 0.26 |
+| Amazon API Gateway | 100,000 HTTP API requests | 0.13 |
+| Amazon SES | 1,000 emails sent | 0.10 |
+| Amazon DynamoDB | 1 GB stored and estimated read/write requests | 0.02 |
+| **Total for six configured services** | | **2.25** |
+
+![AWS Pricing Calculator usage estimate for Cloud Library with account details removed.](/images/5-Workshop/minh-chung-final/A18-pricing-calculator-cloud-library.png)
+
+*AWS Pricing Calculator evidence captured on 29 November 2026; the AWS account column was removed for public sharing.*
+
+Scope and limitations: USD 2.25/month is a scenario-based estimate, not the actual AWS bill or the complete operating cost of the system. Amazon Cognito still shows `Configure` in the screenshot and was not included in the completed estimate. CloudWatch, EventBridge Scheduler, AWS Secrets Manager, and Google Gemini usage costs are also outside this total. Actual costs may vary with consumption, pricing benefits, Free Tier and AWS Credits. A USD 50 AWS Budget is an alerting/monitoring threshold, not an automatic spending stop.
+
+#### Cost Control Measures
+
+The AWS Budgets screenshot captured on 29 November 2026 shows the budget `CloudLibrary-Total-50USD`, capped at USD 50 for 22 November–22 December 2026. It recorded USD 0.21 against the budget and forecast USD 0.89 at that point. These are budget-view figures, not a final settled AWS bill. The configured notification recipient showed 0/1 email addresses verified, so delivery of budget-alert emails requires verification. AWS Budgets does not automatically suspend services when the threshold is reached.
+
+Monitor Billing/Budgets, avoid duplicate resources, use a demo-sized configuration, prefer key-based DynamoDB access over unnecessary scans, manage S3 storage and clean up unused test resources. Never delete shared production/team data as part of a workshop cleanup.
 
 ### 7. Risk Assessment
+
 #### Risk Matrix
-- Network Outages: Medium impact, medium probability.
-- Sensor Failures: High impact, low probability.
-- Cost Overruns: Medium impact, low probability.
+
+| Risk | Impact | Planned mitigation |
+| --- | --- | --- |
+| Overly permissive IAM / exposed secrets | Unauthorized resource changes | MFA, protected configuration and least privilege |
+| Poor DynamoDB key design | Inefficient queries | Define access patterns and test Query by PK/SK |
+| Public exposure of S3 uploads | Accidental document disclosure | Block Public Access and validated permission rules |
+| Broken object-to-record references | Missing covers or chapters | Verify S3 keys and database metadata together |
+| Invalid loan or manuscript transitions | Inconsistent business records | Enforce authorization and state checks |
+| Excess AWS usage | Unexpected charges | Budgets, monitoring and test-resource cleanup |
 
 #### Mitigation Strategies
-- Network: Local storage on Raspberry Pi with Docker.
-- Sensors: Regular checks and spares.
-- Cost: AWS budget alerts and optimization.
+
+The team should maintain explicit data access patterns, server-side role checks, file validation and reproducible tests. Deployment claims must be supported by evidence from the actual environment.
 
 #### Contingency Plans
-- Revert to manual methods if AWS fails.
-- Use CloudFormation for cost-related rollbacks.
+
+If cloud configuration fails, the team can isolate business logic locally and investigate before updating AWS resources. Demonstrations should use non-sensitive sample data, and unverified features should be described as remaining work.
 
 ### 8. Expected Outcomes
-#### Technical Improvements: 
-Real-time data and analytics replace manual processes.  
-Scalable to 10-15 stations.
+
+#### Technical Improvements
+
+The intended outcome is a coherent book/account data model, verified reading and favorites operations, access-controlled author and library workflows, and a clear separation between database records and digital objects. Documentation should make data work understandable to future developers.
+
+#### Proposed Demo Scenarios
+
+1. Browse the Cloud Library catalog and inspect a book.
+2. Find its record in `CloudLibraryWorkspace` using `PK = LIBRARY` and the `books#` sort-key prefix.
+3. Inspect related S3 assets and load an online reading page.
+4. Authenticate with Cognito, save a favorite and verify it after signing in again.
+5. If test data is available, demonstrate a manuscript review or borrowing workflow.
+
+Detailed instructions and a reserved video demonstration section are available in [Section 5: Workshop](../5-workshop/).
+
 #### Long-term Value
-1-year data foundation for AI research.  
-Reusable for future projects.
+
+Potential improvements include expanded reporting, reminders, content licensing management and better scalability. The AI component is assigned to another team member. Project documentation reports two successful live Google Gemini question-and-answer interactions on 28 November 2026, but overall accuracy and reliability still require independent evaluation. No comprehensive load test or security audit has yet been established for a large-scale production claim.
+
+Status update (29 November 2026): A CloudFront website, CloudFormation stack, DynamoDB records, S3 objects, Cognito roles and user-interface screenshots are available as evidence. Actual SES email delivery, load tests and comprehensive security validation are still separate verification tasks.
+
+Expected deliverables: project source code, architecture description, database design, interface evidence, test notes and workshop documentation.

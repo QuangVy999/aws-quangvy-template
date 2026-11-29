@@ -1,374 +1,197 @@
 ---
 title: "Bản đề xuất"
-date: 2024-01-01
+date: 2026-11-29
 weight: 2
 chapter: false
 pre: " <b> 2. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
-Tại phần này, bạn cần tóm tắt các nội dung trong workshop mà bạn **dự tính** sẽ làm.
+# Cloud Library Management System
 
-Cloud Image Optimizer Platform
+## Đề xuất hệ thống quản lý thư viện và đọc sách trực tuyến ứng dụng AWS
 
-Giải pháp AWS Serverless cho xử lý và tối ưu hóa hình ảnh tự động
+### 1. Tóm tắt điều hành
 
-1. Tóm tắt điều hành
+Cloud Library Management System là dự án nhóm được đề xuất và phát triển trong chương trình thực tập First Cloud AI Journey (FCAJ). Hệ thống hướng đến việc kết hợp quản lý sách vật lý với thư viện số, cho phép độc giả tìm kiếm và đọc sách trên website, đồng thời cung cấp công cụ nghiệp vụ cho tác giả, thủ thư và quản trị viên.
 
-Cloud Image Optimizer Platform được đề xuất nhằm hỗ trợ các doanh nghiệp vừa và nhỏ, cửa hàng thương mại điện tử và đội ngũ quản lý nội dung trong việc tự động hóa quy trình xử lý hình ảnh trên nền tảng điện toán đám mây.
+Đề tài được nhóm thảo luận từ đầu tháng 10/2026. Trong phạm vi phân công, tôi phụ trách chính thiết kế và quản lý dữ liệu, bao gồm xác định yêu cầu, chuẩn bị và kiểm tra dữ liệu sách, thử nghiệm dữ liệu cục bộ và tổ chức dữ liệu nghiệp vụ trên Amazon DynamoDB. Tôi đồng thời tham gia tích hợp các dịch vụ lưu trữ và xác thực AWS (Amazon S3, Amazon Cognito), phối hợp tích hợp mã nguồn, kiểm thử, xử lý lỗi và cập nhật bản triển khai Cloud Library. Các thành viên khác đảm nhận những phần chuyên trách về frontend, backend, kiểm thử, triển khai và trợ lý AI; các hoạt động tích hợp là kết quả phối hợp của nhóm.
 
-Hệ thống dự kiến hỗ trợ 100 người dùng và xử lý khoảng 1.000 hình ảnh mỗi tháng, đồng thời có khả năng mở rộng khi nhu cầu sử dụng tăng lên. Nền tảng sử dụng các dịch vụ AWS Serverless kết hợp với kiến trúc hướng sự kiện (Event-driven Architecture) để tự động thay đổi kích thước, nén dung lượng, chuyển đổi định dạng và tạo hình ảnh thu nhỏ.
+Giải pháp sử dụng React/Vite cho giao diện; Node.js cho xử lý nghiệp vụ; Amazon Cognito cho đăng ký, xác thực email và đăng nhập; Amazon DynamoDB cho dữ liệu nghiệp vụ; và Amazon S3 cho tệp nội dung số. Nhóm tìm hiểu và sử dụng AWS CLI cùng CloudFormation trong phương án triển khai. Ở bản `final` (29/11/2026), website đã có địa chỉ CloudFront công khai và stack `cloud-library` được ghi nhận ở trạng thái `UPDATE_COMPLETE`. API được triển khai qua API Gateway và Lambda; khóa của trợ lý Google Gemini được quản lý phía máy chủ bằng AWS Secrets Manager. Đây là kết quả tích hợp chung của nhóm, không phải phần việc Database cá nhân.
 
-Giải pháp sử dụng Amazon S3 để lưu trữ hình ảnh, Amazon SQS để điều phối các yêu cầu xử lý, AWS Lambda để thực hiện các tác vụ tối ưu hóa, Amazon DynamoDB để quản lý thông tin hình ảnh và AWS Amplify để triển khai giao diện web. Amazon Cognito được sử dụng nhằm xác thực người dùng và đảm bảo quyền truy cập dữ liệu.
+Kho mã nguồn nhóm: [Cloud Library Management System, nhánh `final`](https://github.com/Tran-Tuyen-144/CloudLibraryManagementSystem/tree/final) · Website: [Cloud Library trên CloudFront](https://d1l9tu0i42lvdu.cloudfront.net/). Phần minh chứng Database của tôi được đối chiếu với dữ liệu và mã nguồn trên nhánh `final`.
 
-Mục tiêu của dự án là xây dựng một nền tảng xử lý hình ảnh tập trung, có khả năng mở rộng linh hoạt, giảm thao tác thủ công và hạn chế chi phí quản lý cơ sở hạ tầng.
+### 2. Tuyên bố vấn đề
 
-2. Tuyên bố vấn đề
+#### Vấn đề hiện tại
 
-Vấn đề hiện tại
+Khi thông tin đầu sách, bản sách vật lý và giao dịch mượn trả được quản lý ở nhiều nơi, việc kiểm tra tình trạng còn sách, giải quyết yêu cầu của độc giả và đối chiếu dữ liệu có thể tốn thời gian. Nhu cầu đọc từ xa, lưu sách yêu thích và tiếp nhận tác phẩm do người dùng gửi lên cũng đòi hỏi hệ thống lưu trữ nhiều loại dữ liệu khác nhau.
 
-Trong hoạt động kinh doanh trực tuyến, hình ảnh đóng vai trò quan trọng trong việc giới thiệu sản phẩm, quảng bá thương hiệu và nâng cao trải nghiệm người dùng. Tuy nhiên, hình ảnh được tải lên từ nhiều nguồn khác nhau thường có kích thước lớn, định dạng không đồng nhất và chưa được tối ưu trước khi đưa vào sử dụng.
+Bên cạnh đó, độc giả, tác giả, thủ thư và quản trị viên không có cùng quyền truy cập. Nếu không tách bạch chức năng xác thực, phân quyền, dữ liệu nghiệp vụ và lưu trữ tệp, quá trình phát triển sẽ khó kiểm thử và bảo trì.
 
-Các cửa hàng trực tuyến và đội ngũ quản lý nội dung thường phải sử dụng phần mềm hoặc công cụ bên thứ ba để thay đổi kích thước, nén dung lượng và chuyển đổi định dạng hình ảnh. Quá trình này tiêu tốn thời gian, khó quản lý khi số lượng hình ảnh tăng lên và có thể phát sinh thêm chi phí sử dụng phần mềm.
+#### Giải pháp
 
-Bên cạnh đó, việc triển khai máy chủ chuyên dụng để xử lý hình ảnh đòi hỏi doanh nghiệp phải quản lý tài nguyên, bảo trì hệ thống và duy trì chi phí vận hành ngay cả khi nhu cầu sử dụng thấp.
+Nhóm đề xuất website Cloud Library với bốn vai trò tài khoản chính: Reader, Author, Librarian, Admin; khách chưa đăng nhập có thể xem nội dung công khai theo chính sách hệ thống. Các phân hệ đề xuất gồm:
 
-Giải pháp
+- Tra cứu sách, lọc thể loại, xem chi tiết sách và thông tin tác giả.
+- Đọc tài liệu trực tuyến theo chương hoặc PDF, lưu sách yêu thích và tiến độ đọc.
+- Gửi yêu cầu mượn, nhận trả, đặt trước và gia hạn sách vật lý; kiểm tra bản sách khả dụng.
+- Đăng ký tác giả, quản lý bản thảo, gửi xét duyệt và công bố tác phẩm sau khi được phê duyệt.
+- Quản lý danh mục, thông tin người dùng, chính sách thư viện và báo cáo nghiệp vụ.
+- Nghiên cứu tự động hóa thông báo nhắc hạn và chức năng trợ lý hỗ trợ tra cứu.
 
-Nền tảng sử dụng Amazon S3 để tiếp nhận hình ảnh trực tiếp từ người dùng thông qua Presigned POST. Khi một hình ảnh mới được tải lên, Amazon S3 sẽ gửi thông báo sự kiện đến Amazon SQS. AWS Lambda tiếp nhận yêu cầu từ hàng đợi và sử dụng thư viện Pillow của Python để thực hiện các tác vụ xử lý hình ảnh.
+Thông tin nghiệp vụ được lưu trong DynamoDB; ảnh bìa, PDF và nội dung chương sử dụng kho lưu trữ S3 phù hợp. Cognito xác thực danh tính; máy chủ ứng dụng phải kiểm tra quyền đối với từng thao tác nghiệp vụ.
 
-Hình ảnh sau khi được tối ưu sẽ được lưu trữ trong một S3 bucket riêng biệt, đồng thời thông tin về dung lượng, kích thước, định dạng và trạng thái xử lý được cập nhật vào Amazon DynamoDB.
+#### Lợi ích và hoàn vốn đầu tư (ROI)
 
-Amazon API Gateway kết hợp với AWS Lambda cung cấp các API phục vụ việc tải lên, tra cứu và quản lý hình ảnh. AWS Amplify với ReactJS cung cấp giao diện web, trong khi Amazon Cognito đảm bảo người dùng chỉ có thể truy cập những hình ảnh thuộc quyền quản lý của mình.
+Giải pháp hướng tới giảm thao tác đối chiếu thủ công, cải thiện khả năng tra cứu, tổ chức dữ liệu có hệ thống và rèn luyện kỹ năng tích hợp dịch vụ đám mây của nhóm. Đây là đề tài thực hành, chưa có số liệu định lượng về tiết kiệm thời gian hoặc doanh thu để tính ROI. Việc đánh giá chi phí và lợi ích sẽ dựa trên số liệu vận hành, phạm vi kiểm thử và khối lượng truy cập thực tế.
 
-Các tính năng chính dự kiến bao gồm:
+### 3. Kiến trúc giải pháp
 
-Tải hình ảnh trực tiếp lên nền tảng.
+#### Sơ đồ kiến trúc hệ thống
 
-Tự động thay đổi kích thước hình ảnh.
+![Kiến trúc hệ thống Cloud Library: AWS và Google Gemini](/images/5-Workshop/minh-chung-final/A01-architecture.png)
 
-Nén và giảm dung lượng hình ảnh.
+*Sơ đồ kiến trúc Cloud Library Management System dùng cho bản `final`.*
 
-Chuyển đổi định dạng JPEG, PNG sang WebP.
+Sơ đồ thể hiện kiến trúc triển khai theo nhánh `final` với CloudFront, S3 frontend, API Gateway, Lambda, Cognito, DynamoDB, S3 nội dung, CloudWatch, cùng Google Gemini và Secrets Manager. Dịch vụ SES/EventBridge thuộc luồng nhắc hạn có điều kiện và chưa được xác nhận gửi email tự động thành công. Luồng cơ bản gồm người dùng thao tác trên giao diện React, xác thực tài khoản qua Cognito và gọi API xử lý nghiệp vụ. Backend sử dụng DynamoDB để đọc/ghi dữ liệu, kết hợp S3 khi cần lưu hoặc truy xuất tệp. CloudFormation và AWS CLI hỗ trợ triển khai hạ tầng trong phạm vi nhóm.
 
-Tạo hình ảnh thu nhỏ (Thumbnail).
+#### Dịch vụ AWS sử dụng
 
-So sánh hình ảnh trước và sau khi xử lý.
+| Dịch vụ | Vai trò đối với Cloud Library | Mức độ ghi nhận |
+| --- | --- | --- |
+| **Amazon DynamoDB** | Lưu dữ liệu sách, trạng thái thư viện, yêu cầu, thông tin người dùng và nghiệp vụ | Đã tạo bảng `CloudLibraryWorkspace` và kiểm tra các Item |
+| **Amazon S3** | Lưu ảnh bìa, PDF, tài liệu tải lên và nội dung chương | Đã thiết lập và nghiên cứu các nhóm `assets/`, `chapters/` |
+| **Amazon Cognito** | Quản lý User Pool, đăng ký, xác minh email, đăng nhập | Đã kiểm tra luồng tài khoản và User Pool |
+| **AWS IAM** | Quản lý danh tính và quyền truy cập tài nguyên AWS của nhóm | Đã thực hành, tiếp tục rà soát Least Privilege |
+| **Amazon SES / EventBridge Scheduler** | Phương án nhắc hạn trả sách bằng email | Đã nghiên cứu; kết quả gửi tự động cần kiểm tra riêng |
+| **AWS Lambda / API Gateway / CloudFront** | Chạy backend, tiếp nhận API và phân phối website HTTPS | Stack `cloud-library` ở trạng thái `UPDATE_COMPLETE`; website CloudFront có đường dẫn công khai |
+| **AWS Secrets Manager / Google Gemini** | Lưu khóa phía máy chủ và trả lời câu hỏi của độc giả | Tài liệu ngày 28/11 ghi nhận thử nghiệm câu hỏi trên website CloudFront |
+| **Amazon CloudWatch** | Ghi log và theo dõi Lambda API | Đã ghi nhận Log group và Log events trong AWS Console |
+| **AWS CLI / CloudFormation** | Hỗ trợ thao tác và triển khai tài nguyên theo cấu hình | Stack `cloud-library` đã được cập nhật; đối chiếu trong AWS Console |
 
-Thống kê dung lượng lưu trữ tiết kiệm được.
+#### Thiết kế thành phần
 
-Theo dõi trạng thái và lịch sử xử lý hình ảnh.
+- Giao diện: React/Vite hiển thị danh mục, khu vực đọc sách, yêu thích, quản lý và tác giả.
+- Xác thực: Cognito User Pool nhận yêu cầu đăng ký, xác minh email và đăng nhập.
+- Backend: Node.js xử lý các yêu cầu sách, quản lý tài khoản, mượn trả, bản thảo và phân quyền.
+- Database: DynamoDB lưu dữ liệu có cấu trúc phục vụ truy vấn nghiệp vụ.
+- Storage: S3 lưu Object và được truy xuất theo chính sách truy cập phù hợp.
+- Nguồn nội dung: Standard Ebooks được nhóm lựa chọn làm nguồn ấn bản công cộng phục vụ danh mục sách tiếng Anh, bên cạnh các tác phẩm do tác giả gửi.
 
-Tải xuống hình ảnh đã được tối ưu.
+#### Thiết kế cơ sở dữ liệu với Amazon DynamoDB
 
-Lợi ích và hoàn vốn đầu tư (ROI)
+Trong giai đoạn đầu, tôi chuẩn bị dữ liệu mẫu bằng JSON và Node.js, sau đó thử nghiệm thao tác CRUD với DynamoDB Local. Đến ngày 11/11/2026, nhóm thiết lập bảng `CloudLibraryWorkspace` tại Region `ap-southeast-1`, sử dụng khóa chuỗi `PK` (Partition Key) và `SK` (Sort Key).
 
-Giải pháp giúp giảm thời gian thực hiện các thao tác xử lý hình ảnh thủ công, chuẩn hóa quy trình quản lý nội dung và hạn chế dung lượng lưu trữ không cần thiết.
+Ngày 29/11/2026, truy vấn tại AWS Console với `PK = LIBRARY` và điều kiện `SK` bắt đầu bằng `books#` đã trả về 16 Item sách (gồm cả sách lưu trữ/ẩn), trong đó có các đầu sách từ Standard Ebooks. Bảng có trạng thái Active, Capacity mode On-demand và tổng số Item ước tính hiển thị là 834. PITR của bảng `CloudLibraryWorkspace` đang Off tại thời điểm chụp, nên không mô tả bảng này đã bật phục hồi theo thời điểm. Dữ liệu sách thuộc nhóm khóa `PK = LIBRARY`, với `SK` có tiền tố `books#`, ví dụ `books#aws-foundations`. Cách tổ chức này cho phép lưu những nhóm Item khác nhau trong cùng một bảng và truy vấn theo cặp khóa phù hợp. Cần tiếp tục rà soát Access Patterns, phân biệt Query với Scan, và kiểm tra tính nhất quán khi có cập nhật mượn trả hoặc thay đổi trạng thái bản thảo.
 
-Việc tối ưu hình ảnh trước khi đưa lên website có thể góp phần cải thiện tốc độ tải trang, giảm lượng dữ liệu truyền tải và nâng cao trải nghiệm người dùng.
+### 4. Triển khai kỹ thuật
 
-Chi phí hạ tầng dự kiến khoảng 2,35 USD/tháng, tương đương 28,20 USD trong 12 tháng với quy mô sử dụng thử nghiệm không đổi. Do hệ thống sử dụng các dịch vụ AWS Serverless nên không cần đầu tư máy chủ vật lý hoặc thiết bị phần cứng chuyên dụng.
+#### Các giai đoạn triển khai
 
-Giả sử quy trình tự động giúp tiết kiệm 1 phút xử lý cho mỗi hình ảnh, với 1.000 hình ảnh mỗi tháng, hệ thống có thể tiết kiệm khoảng 16,7 giờ thao tác thủ công mỗi tháng.
+| Giai đoạn | Nội dung | Mốc tham chiếu từ nhật ký |
+| --- | --- | --- |
+| Khởi tạo đề tài | Phân tích vai trò, chức năng, nguồn sách và chia nhiệm vụ | 05–10/10/2026 |
+| Thiết kế dữ liệu | Chuẩn bị dữ liệu JSON, script nhập sách, mô hình tài khoản và nghiệp vụ | 12–17/10/2026 |
+| Thử nghiệm cục bộ | DynamoDB Local, các thao tác CRUD và trao đổi cấu trúc API | 19–24/10/2026 |
+| Tích hợp tài khoản | Tìm hiểu Cognito, kiểm tra đăng ký, xác minh email, đăng nhập và yêu thích | 26–31/10/2026 |
+| Tài nguyên AWS | Thiết lập DynamoDB, S3, quyền truy cập và tổ chức tài liệu | 09–21/11/2026 |
+| Tích hợp, báo cáo | Kiểm tra ứng dụng, rà soát dữ liệu, biên soạn blog và Workshop | 23–28/11/2026 |
+| Kiểm thử cuối kỳ | Rà soát các luồng nghiệp vụ, ghi nhận lỗi và bàn giao | Dự kiến 30/11–12/12/2026 |
 
-Hiệu quả hoàn vốn thực tế sẽ được đánh giá dựa trên thời gian phát triển, chi phí nhân sự và kết quả kiểm thử sau khi triển khai.
+#### Yêu cầu kỹ thuật
 
-3. Kiến trúc giải pháp
+Môi trường phát triển sử dụng Node.js, npm, React/Vite và các tệp cấu hình phù hợp. Việc kết nối DynamoDB và S3 cần thông tin Region, tên tài nguyên và quyền IAM đúng phạm vi. Các giá trị xác thực và khóa bí mật phải nằm trong cấu hình được bảo vệ, không đưa lên kho mã nguồn công khai.
 
-Nền tảng áp dụng kiến trúc AWS Serverless kết hợp với Event-driven Architecture nhằm tự động hóa quy trình xử lý hình ảnh và giảm sự phụ thuộc giữa các thành phần trong hệ thống.
+Đối với các tệp do tác giả gửi, hệ thống cần kiểm tra quyền người tải lên, kiểu tệp và trạng thái xét duyệt; tệp chưa được duyệt không nên tự động công bố. Backend cần xác minh danh tính khi xử lý hành động có quyền và kiểm tra trạng thái sách trước khi cập nhật giao dịch.
 
-Người dùng truy cập ứng dụng web được triển khai trên AWS Amplify và thực hiện đăng nhập thông qua Amazon Cognito. Sau khi xác thực thành công, người dùng có thể yêu cầu tải hình ảnh lên Amazon S3 thông qua API Gateway và AWS Lambda.
+### 5. Lộ trình & Mốc triển khai
 
-Amazon S3 phát sinh sự kiện khi tiếp nhận hình ảnh mới và chuyển thông báo đến Amazon SQS. AWS Lambda nhận các yêu cầu từ hàng đợi để thực hiện quá trình nén, thay đổi kích thước và chuyển đổi định dạng hình ảnh.
+#### Lộ trình dự án
 
-Kết quả xử lý được lưu trong một S3 bucket riêng biệt, trong khi Amazon DynamoDB quản lý thông tin và trạng thái của từng hình ảnh. Amazon CloudWatch được sử dụng để giám sát hoạt động, lưu trữ nhật ký và hỗ trợ phát hiện lỗi.
+Lộ trình được xây dựng dựa trên tiến trình ghi trong sổ nhật ký thực tập. Các công việc giai đoạn tháng 9–11/2026 thể hiện hoạt động học tập, thiết kế và tích hợp đã được ghi nhận; công việc tháng 12/2026 hiện là kế hoạch, chưa phải kết quả xác nhận.
 
-Dịch vụ AWS sử dụng
+| Thời gian | Trọng tâm | Minh chứng phù hợp |
+| --- | --- | --- |
+| 21/09–03/10 | Nền tảng AWS, IAM, MFA, AWS Credits | Worklog tuần 1–2, hình chụp bài lab |
+| 05/10–24/10 | Cloud Library, thiết kế dữ liệu, DynamoDB Local | Worklog tuần 3–5, GitHub, cấu trúc dữ liệu |
+| 26/10–07/11 | Tích hợp, xác thực, nghiên cứu S3 và các dịch vụ hỗ trợ | Worklog tuần 6–7 |
+| 09/11–21/11 | DynamoDB trên AWS, S3, Cognito, kiểm thử chức năng | Worklog tuần 8–9, ảnh AWS Console |
+| 23/11–28/11 | Tích hợp tổng thể, blog, Workshop song ngữ | Worklog tuần 10, nội dung website |
+| 30/11–12/12 | Kiểm thử bổ sung, bàn giao và báo cáo | Kế hoạch ở Worklog tuần 11–12 |
 
-AWS Amplify: Triển khai và lưu trữ giao diện web được phát triển bằng ReactJS.
+### 6. Ước tính ngân sách
 
-Amazon Cognito: Quản lý xác thực và phân quyền truy cập của người dùng.
+#### Chi phí hạ tầng
 
-Amazon API Gateway: Cung cấp HTTP API để giao tiếp giữa giao diện web và hệ thống Backend.
+Nhóm thực tập nhận hướng dẫn đăng ký AWS Credits trị giá 200 USD. Khoản này là giới hạn nguồn tín dụng được ghi trong nhật ký, không phải số tiền dự án đã chi. Để lập dự toán chính xác, cần nhập loại dịch vụ, cấu hình, số yêu cầu, dung lượng lưu trữ và lượng dữ liệu truyền qua mạng vào [AWS Pricing Calculator](https://calculator.aws/).
 
-AWS Lambda: Xử lý các yêu cầu API và thực hiện tác vụ tối ưu hóa hình ảnh.
+Theo ảnh AWS Budgets ngày 29/11/2026, nhóm đã tạo ngân sách `CloudLibrary-Total-50USD` với hạn mức 50 USD, giai đoạn 22/11–22/12/2026. Giao diện ghi nhận 0,21 USD chi phí tính theo ngân sách và mức dự báo 0,89 USD tại thời điểm chụp. Đây là số liệu theo AWS Budget trong kỳ, không phải tổng chi phí đã quyết toán của toàn bộ dự án. Thông báo email của Budget hiển thị 0/1 địa chỉ đã xác minh, cần xác minh người nhận để nhận cảnh báo.
 
-Amazon S3: Lưu trữ hình ảnh gốc và hình ảnh đã qua xử lý bằng hai bucket riêng biệt.
+#### Kết quả dự toán từ AWS Pricing Calculator
 
-Amazon SQS: Quản lý hàng đợi xử lý hình ảnh và hỗ trợ xử lý bất đồng bộ.
+Nhóm lập dự toán với quy mô demo và số lượng yêu cầu giả định theo tháng. Ảnh Calculator ghi nhận sáu dịch vụ đã được tính thành công:
 
-Amazon DynamoDB: Lưu trữ metadata, thông tin người sở hữu và trạng thái xử lý hình ảnh.
+| Dịch vụ | Giả định sử dụng chính | Chi phí dự toán (USD/tháng) |
+| --- | --- | ---: |
+| Amazon CloudFront | 10 GB dữ liệu truyền ra, 100.000 yêu cầu HTTPS | 1,32 |
+| AWS Lambda | 100.000 yêu cầu, 30.000 GB-giây | 0,42 |
+| Amazon S3 | 10 GB lưu trữ, yêu cầu PUT/GET theo giả định | 0,26 |
+| Amazon API Gateway | 100.000 yêu cầu HTTP API | 0,13 |
+| Amazon SES | 1.000 email gửi | 0,10 |
+| Amazon DynamoDB | 1 GB dữ liệu, đọc/ghi theo giả định | 0,02 |
+| **Tổng cho sáu dịch vụ** | | **2,25** |
 
-Amazon CloudWatch: Giám sát hệ thống, lưu trữ nhật ký và theo dõi các lỗi phát sinh.
+![Ảnh AWS Pricing Calculator: sáu dịch vụ và chi phí ước tính của Cloud Library, đã ẩn cột tài khoản.](/images/5-Workshop/minh-chung-final/A18-pricing-calculator-cloud-library.png)
 
-AWS IAM: Quản lý quyền truy cập giữa các dịch vụ theo nguyên tắc đặc quyền tối thiểu.
+*Minh chứng AWS Pricing Calculator ngày 29/11/2026. Cột số tài khoản AWS đã được ẩn trước khi đăng công khai.*
 
-AWS Budgets: Theo dõi và cảnh báo khi chi phí vượt ngưỡng ngân sách dự kiến.
+Giới hạn của dự toán: 2,25 USD/tháng chỉ là chi phí ước tính theo cấu hình nhập vào Calculator, không phải hóa đơn AWS và không đồng nghĩa tổng chi phí vận hành toàn hệ thống. Dòng Amazon Cognito trong ảnh còn ở trạng thái `Configure` nên chưa được tính thành công. CloudWatch, EventBridge Scheduler, AWS Secrets Manager và chi phí sử dụng Google Gemini cũng chưa được cộng vào tổng này. Chi phí thực tế có thể khác do lượng dùng, ưu đãi, Free Tier và AWS Credits. Mức Budget 50 USD là hạn mức theo dõi/cảnh báo, không tự động chặn phát sinh phí.
 
-Thiết kế thành phần
+#### Các biện pháp kiểm soát chi phí
 
-Giao diện người dùng: Ứng dụng ReactJS cho phép người dùng tải hình ảnh, theo dõi quá trình xử lý, xem kết quả và tải xuống.
+Thiết lập ngân sách/cảnh báo phù hợp; tránh tạo trùng tài nguyên; sử dụng cấu hình đáp ứng quy mô demo; hạn chế Scan không cần thiết trong DynamoDB; kiểm soát dung lượng S3, và dọn các tài nguyên thực nghiệm không còn sử dụng sau khi ghi hình. Không xóa bảng hoặc bucket dùng chung của nhóm khi thực hiện workshop hay kết thúc bài lab.
 
-Xác thực người dùng: Amazon Cognito User Pool quản lý tài khoản và cung cấp token xác thực cho các yêu cầu API.
+### 7. Đánh giá rủi ro
 
-Tiếp nhận hình ảnh: AWS Lambda tạo Presigned POST có thời hạn và giới hạn dung lượng để người dùng tải hình ảnh trực tiếp lên Amazon S3.
+#### Ma trận rủi ro
 
-Điều phối xử lý: S3 Event Notifications gửi thông báo đến Amazon SQS Standard Queue khi có hình ảnh mới.
+| Rủi ro | Ảnh hưởng | Biện pháp dự kiến |
+| --- | --- | --- |
+| Cấp quyền IAM quá rộng hoặc lộ thông tin xác thực | Truy cập trái phép, thay đổi tài nguyên | Dùng quyền tối thiểu, MFA và cấu hình bí mật riêng |
+| Thiết kế khóa/truy vấn DynamoDB không phù hợp | Đọc nhiều dữ liệu, khó mở rộng | Xác định Access Patterns và thử Query theo PK/SK |
+| Tệp S3 được công bố ngoài ý muốn | Lộ nội dung/tài liệu tác giả | Giữ Block Public Access, kiểm tra chính sách và quyền truy cập |
+| Mất đồng bộ giữa tệp và thông tin sách | Ảnh bìa hoặc chương đọc bị lỗi | Kiểm tra tham chiếu Object Key và luồng tải lên |
+| Lỗi trạng thái mượn trả, bản thảo | Sai tồn kho hoặc sai dữ liệu công bố | Kiểm thử chuyển trạng thái, cập nhật nhất quán |
+| Dùng vượt AWS Credits | Phát sinh phí ngoài dự kiến | Theo dõi Billing/Budgets và dọn tài nguyên thử nghiệm |
 
-Xử lý hình ảnh: AWS Lambda sử dụng Python và Pillow để thay đổi kích thước, nén và chuyển đổi hình ảnh sang định dạng WebP.
+#### Chiến lược giảm thiểu
 
-Lưu trữ dữ liệu: Hai S3 bucket được sử dụng để phân tách hình ảnh gốc và hình ảnh kết quả, hạn chế nguy cơ kích hoạt vòng lặp xử lý.
+Nhóm ưu tiên mô hình dữ liệu rõ ràng, phân quyền tại backend, kiểm tra dữ liệu sau mỗi thao tác và lưu vết các vấn đề trên GitHub hoặc tài liệu kiểm thử. Nội dung số được kiểm tra định dạng và quyền truy cập. Các môi trường/khâu triển khai cần được đối chiếu theo bằng chứng chạy thực tế.
 
-Quản lý thông tin: Amazon DynamoDB lưu mã hình ảnh, mã người dùng, dung lượng trước và sau khi xử lý, thời gian tạo và trạng thái.
+#### Kế hoạch dự phòng
 
-Giám sát hệ thống: Amazon CloudWatch theo dõi thời gian thực thi Lambda, số lượng lỗi và trạng thái hàng đợi SQS.
+Khi gặp lỗi hạ tầng hoặc cấu hình AWS, nhóm có thể dùng môi trường cục bộ để cô lập vấn đề và kiểm tra logic trước khi cập nhật trở lại. Chỉ sử dụng dữ liệu mẫu không nhạy cảm khi minh họa hoặc ghi video. Các chức năng chưa được kiểm thử đầy đủ được ghi rõ là cần hoàn thiện.
 
-4. Triển khai kỹ thuật
+### 8. Kết quả kỳ vọng
 
-Các giai đoạn triển khai
+#### Cải tiến kỹ thuật
 
-Dự án được chia thành hai phần chính: xây dựng hệ thống xử lý hình ảnh trên AWS và phát triển ứng dụng web phục vụ người dùng. Quá trình triển khai dự kiến trải qua bốn giai đoạn:
+Sản phẩm kỳ vọng có dữ liệu sách và tài khoản được tổ chức nhất quán; luồng đọc sách, lưu yêu thích và quản lý nghiệp vụ hoạt động với vai trò phù hợp; dữ liệu file và metadata được phân tách đúng mục đích. Phần triển khai AWS được tài liệu hóa đủ để nhóm có thể rà soát, tái hiện và bàn giao.
 
-Nghiên cứu và thiết kế kiến trúc: Tìm hiểu các phương pháp tối ưu hóa hình ảnh, kiến trúc Serverless và các dịch vụ AWS có liên quan. Xây dựng sơ đồ kiến trúc tổng thể và xác định luồng dữ liệu giữa các thành phần trong hệ thống.
+#### Kịch bản demo dự kiến
 
-Đánh giá tính khả thi và ước tính chi phí: Sử dụng AWS Pricing Calculator để dự toán chi phí theo số lượng hình ảnh, dung lượng lưu trữ, số lượng yêu cầu API và thời gian thực thi AWS Lambda.
+1. Mở danh mục Cloud Library và xem thông tin sách.
+2. Kiểm tra bản ghi tương ứng trong bảng `CloudLibraryWorkspace` (`PK = LIBRARY`, `SK` có tiền tố `books#`).
+3. Đối chiếu ảnh bìa/tài liệu tại S3 và thử đọc sách trực tuyến.
+4. Đăng nhập qua Cognito rồi lưu và kiểm tra sách yêu thích sau khi đăng nhập lại.
+5. Nếu tài khoản và dữ liệu phù hợp, minh họa thêm một luồng quản lý bản thảo hoặc mượn trả.
 
-Phát triển và tối ưu giải pháp: Xây dựng các thành phần Backend, cấu hình Amazon S3, Amazon SQS, AWS Lambda, DynamoDB và API Gateway. Điều chỉnh bộ nhớ Lambda, thời gian thực thi và cơ chế xử lý hàng đợi nhằm tối ưu hiệu năng và chi phí.
+Các bước thực hành chi tiết và vị trí bổ sung video demo nằm ở [mục 5. Workshop](../5-workshop/).
 
-Tích hợp, kiểm thử và triển khai: Phát triển giao diện ReactJS, tích hợp Amazon Cognito, triển khai ứng dụng thông qua AWS Amplify. Kiểm thử toàn bộ quy trình xử lý hình ảnh, đánh giá tính bảo mật, hiệu năng và hoàn thiện tài liệu Workshop.
+#### Giá trị dài hạn
 
-Yêu cầu kỹ thuật
+Cloud Library có thể tiếp tục phát triển tính năng báo cáo, nhắc hạn, kiểm soát bản quyền nội dung và khả năng mở rộng. Trợ lý AI do thành viên khác phụ trách đã có minh chứng Gemini trả lời câu hỏi trên website ngày 28/11/2026; chất lượng và độ chính xác tổng quát vẫn cần được đánh giá riêng. Tại thời điểm viết đề xuất, nhóm chưa có số liệu kiểm thử tải hoặc đánh giá bảo mật toàn diện để công bố kết quả vận hành ở quy mô lớn.
 
-Frontend: ReactJS, TypeScript, Tailwind CSS và AWS Amplify.
+Cập nhật hiện trạng (29/11/2026): Đã có website CloudFront, stack CloudFormation, dữ liệu DynamoDB, S3, Cognito, và ảnh kiểm tra giao diện nghiệp vụ. Việc gửi email SES thực tế, kiểm thử tải và đánh giá bảo mật chuyên sâu vẫn cần được nghiệm thu riêng.
 
-Backend: Python, AWS Lambda và AWS SDK for Python (Boto3).
-
-Xử lý hình ảnh: Thư viện Pillow hỗ trợ nén, thay đổi kích thước và chuyển đổi định dạng hình ảnh.
-
-Cơ sở dữ liệu: Amazon DynamoDB sử dụng chế độ On-demand.
-
-Lưu trữ: Amazon S3 Standard với hai bucket riêng biệt, bật Block Public Access và cấu hình Lifecycle.
-
-Hàng đợi: Amazon SQS Standard Queue kết hợp Dead-letter Queue để quản lý các yêu cầu xử lý thất bại.
-
-API: Amazon API Gateway HTTP API kết hợp JWT Authorizer.
-
-Infrastructure as Code: AWS SAM để tự động hóa quá trình triển khai tài nguyên.
-
-Quản lý mã nguồn: Git và GitHub.
-
-Kiểm thử: Postman và các bộ dữ liệu hình ảnh có kích thước, định dạng khác nhau.
-
-Môi trường triển khai: AWS Region Asia Pacific (Singapore), ap-southeast-1.
-
-Trong phạm vi Workshop, hệ thống hỗ trợ hình ảnh JPEG và PNG có dung lượng tối đa 10 MB, chưa bao gồm các tính năng xử lý video, nhận diện hình ảnh bằng trí tuệ nhân tạo hoặc triển khai trên nhiều AWS Region.
-
-5. Lộ trình và mốc triển khai
-
-Dự án dự kiến được thực hiện trong khoảng ba tháng thực tập, bao gồm quá trình nghiên cứu, xây dựng giải pháp, triển khai và hoàn thiện tài liệu Workshop.
-
-Giai đoạn chuẩn bị
-
-Khảo sát các vấn đề liên quan đến xử lý và quản lý hình ảnh.
-
-Tìm hiểu kiến trúc Serverless và Event-driven Architecture.
-
-Xác định yêu cầu chức năng và phạm vi dự án.
-
-Thực tập (Tháng 1–3)
-
-Tháng 1 – Nghiên cứu và thiết kế: Tìm hiểu AWS Lambda, Amazon S3, Amazon SQS, DynamoDB, API Gateway và AWS Amplify. Xây dựng kiến trúc sơ bộ, đánh giá tính khả thi và hoàn thành Proposal.
-
-Tháng 2 – Phát triển hệ thống: Triển khai các dịch vụ AWS, xây dựng chức năng xử lý hình ảnh, phát triển API và tích hợp cơ sở dữ liệu.
-
-Tháng 3 – Tích hợp và hoàn thiện: Phát triển giao diện web, tích hợp xác thực người dùng, kiểm thử toàn bộ hệ thống, đánh giá hiệu năng, tối ưu chi phí và hoàn thiện tài liệu Workshop.
-
-Sau triển khai
-
-Tiếp tục nghiên cứu khả năng tích hợp Amazon CloudFront để phân phối hình ảnh, bổ sung chức năng đóng dấu bản quyền tự động và mở rộng hệ thống phục vụ các website thương mại điện tử có nhu cầu xử lý hình ảnh lớn hơn.
-
-6. Ước tính ngân sách
-
-Chi phí triển khai được dự toán dựa trên mô hình sử dụng tài nguyên theo nhu cầu của AWS, với quy mô phục vụ khoảng 100 người dùng và xử lý 1.000 hình ảnh mỗi tháng.
-
-Công cụ sử dụng để kiểm tra và hoàn thiện dự toán: AWS Pricing Calculator.
-
-Giả định sử dụng
-
-AWS Region: Asia Pacific (Singapore).
-
-Người dùng hoạt động: 100 người/tháng.
-
-Số lượng hình ảnh: 1.000 ảnh/tháng.
-
-Dung lượng hình ảnh gốc trung bình: 2 MB/ảnh.
-
-Tổng dung lượng lưu trữ trung bình: 3 GB.
-
-API Gateway: 10.000 request/tháng.
-
-AWS Lambda: khoảng 15.000 lượt thực thi/tháng, bao gồm xử lý API và hình ảnh.
-
-Lambda xử lý hình ảnh: 1.024 MB bộ nhớ, thời gian xử lý trung bình giả định 2 giây/ảnh.
-
-AWS Amplify: 60 phút build/tháng.
-
-Dữ liệu phân phối giao diện web: 1 GB/tháng.
-
-Dữ liệu tải xuống từ Amazon S3: 2 GB/tháng.
-
-Chi phí hạ tầng dự kiến
-
-Dịch vụ AWS
-
-Chi phí dự toán/tháng
-
-AWS Amplify Hosting
-
-0,80 USD
-
-Amazon S3 và truyền tải dữ liệu
-
-0,50 USD
-
-AWS Lambda
-
-0,20 USD
-
-Amazon SQS
-
-0,30 USD
-
-Amazon API Gateway
-
-0,05 USD
-
-Amazon DynamoDB
-
-0,10 USD
-
-Amazon Cognito
-
-0,00 USD
-
-Amazon CloudWatch
-
-0,40 USD
-
-AWS IAM
-
-0,00 USD
-
-Tổng cộng
-
-2,35 USD
-
-Tổng chi phí dự kiến trong 12 tháng: 28,20 USD.
-
-Ngân sách đề xuất hàng tháng: 5,00 USD, bao gồm chi phí dự phòng.
-
-Ngân sách tối đa dự kiến trong 12 tháng: 60,00 USD.
-
-Chi phí phần cứng: Không phát sinh chi phí mua máy chủ hoặc thiết bị chuyên dụng; sử dụng máy tính cá nhân hiện có.
-
-Các khoản trên là ngân sách ước lượng sơ bộ cho môi trường Workshop, chưa phải kết quả báo giá chính thức từ AWS Pricing Calculator. Chi phí thực tế có thể thay đổi tùy theo Region, lưu lượng sử dụng, thuế và các ưu đãi AWS Free Tier hoặc AWS Credits.
-
-Để hạn chế chi phí phát sinh, hệ thống sẽ cấu hình S3 Lifecycle tự động xóa dữ liệu thử nghiệm sau 30 ngày, giới hạn dung lượng hình ảnh, thiết lập thời gian lưu CloudWatch Logs và sử dụng AWS Budgets để cảnh báo khi chi phí đạt 50%, 80% và 100% ngân sách.
-
-7. Đánh giá rủi ro
-
-Ma trận rủi ro
-
-Rủi ro
-
-Mức độ ảnh hưởng
-
-Xác suất
-
-Chi phí AWS vượt ngân sách
-
-Cao
-
-Thấp
-
-Lambda xử lý hình ảnh vượt thời gian cho phép
-
-Trung bình
-
-Trung bình
-
-Hình ảnh không đúng định dạng hoặc bị hỏng
-
-Trung bình
-
-Trung bình
-
-Mất hoặc truy cập trái phép dữ liệu
-
-Cao
-
-Thấp
-
-Sự kiện xử lý hình ảnh bị trùng lặp
-
-Trung bình
-
-Trung bình
-
-Quá tải khi số lượng hình ảnh tăng đột biến
-
-Cao
-
-Thấp
-
-Lambda bị kích hoạt lặp lại ngoài ý muốn
-
-Cao
-
-Thấp
-
-Lỗi trong quá trình triển khai tài nguyên
-
-Trung bình
-
-Trung bình
-
-Chiến lược giảm thiểu
-
-Chi phí: Sử dụng AWS Budgets, giới hạn Lambda Concurrency, cấu hình S3 Lifecycle và thường xuyên theo dõi chi phí trên AWS Billing.
-
-Hiệu năng: Giới hạn dung lượng và kích thước hình ảnh đầu vào, điều chỉnh bộ nhớ và thời gian thực thi AWS Lambda.
-
-Bảo mật: Sử dụng Amazon Cognito, S3 Block Public Access, mã hóa dữ liệu và IAM Least Privilege.
-
-Dữ liệu không hợp lệ: Kiểm tra định dạng, dung lượng và nội dung thực tế của hình ảnh trước khi xử lý.
-
-Xử lý thất bại: Sử dụng cơ chế Retry và Amazon SQS Dead-letter Queue để lưu lại các yêu cầu không thể xử lý thành công.
-
-Sự kiện trùng lặp: Áp dụng cơ chế Idempotency kết hợp mã định danh duy nhất và trạng thái xử lý trong DynamoDB.
-
-Vòng lặp xử lý: Tách riêng S3 bucket lưu trữ hình ảnh gốc và S3 bucket lưu trữ hình ảnh kết quả.
-
-Triển khai: Sử dụng AWS SAM và GitHub để quản lý phiên bản mã nguồn và cấu hình cơ sở hạ tầng.
-
-Kế hoạch dự phòng
-
-Trong trường hợp quá trình xử lý tự động gặp sự cố, hình ảnh gốc vẫn được lưu trữ trong Amazon S3 để có thể thực hiện xử lý lại sau khi hệ thống được khôi phục.
-
-Các yêu cầu xử lý thất bại sẽ được chuyển đến Dead-letter Queue để kiểm tra nguyên nhân và đưa trở lại hàng đợi khi lỗi đã được khắc phục.
-
-Sử dụng AWS SAM kết hợp AWS CloudFormation để tái triển khai cấu hình cơ sở hạ tầng từ mã nguồn đã được quản lý trên GitHub.
-
-Trong trường hợp phát sinh chi phí bất thường, tạm thời vô hiệu hóa chức năng tải hình ảnh hoặc nguồn kích hoạt Lambda, kiểm tra tài nguyên đang hoạt động và điều chỉnh cấu hình trước khi tiếp tục sử dụng.
-
-8. Kết quả kỳ vọng
-
-Cải tiến kỹ thuật: Xây dựng thành công nền tảng xử lý và tối ưu hóa hình ảnh tự động trên AWS, thay thế một phần quy trình xử lý thủ công bằng kiến trúc Serverless. Hệ thống hướng đến khả năng xử lý thành công ít nhất 99% hình ảnh hợp lệ trong bộ dữ liệu kiểm thử và giảm dung lượng trung bình từ 40% trở lên đối với bộ ảnh phù hợp.
-
-Hiệu quả vận hành: Giảm thời gian xử lý hình ảnh, chuẩn hóa định dạng dữ liệu, nâng cao khả năng quản lý và hạn chế chi phí duy trì máy chủ chuyên dụng. Hệ thống có khả năng mở rộng từ 1.000 lên 10.000 hình ảnh mỗi tháng sau khi đánh giá hạn mức và hiệu năng của các dịch vụ.
-
-Giá trị học tập: Vận dụng các kiến thức đã tiếp thu trong quá trình thực tập tại AWS Việt Nam vào một giải pháp thực tế, bao gồm Serverless Computing, Event-driven Architecture, Cloud Security, Infrastructure as Code, Monitoring và Cost Optimization.
-
-Giá trị dài hạn: Nền tảng có thể được phát triển thành dịch vụ xử lý hình ảnh dành cho các website thương mại điện tử, hệ thống quản lý nội dung và các ứng dụng lưu trữ hình ảnh trực tuyến. Các thành phần của giải pháp có thể được tái sử dụng cho những dự án xử lý dữ liệu bất đồng bộ khác trên AWS.
+Sản phẩm bàn giao: mã nguồn dự án, mô tả kiến trúc, mô hình dữ liệu, giao diện thử nghiệm, tài liệu kiểm thử và hướng dẫn thực hành theo Workshop.
