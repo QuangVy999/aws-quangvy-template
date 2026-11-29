@@ -6,7 +6,9 @@ chapter: false
 ---
 
 # Báo cáo thực tập
+
 ### Thông tin sinh viên:
+
 &emsp; **Họ và tên:** Nguyễn Quang Vỹ
 
 &emsp; **Số điện thoại:** 0384109829
@@ -24,8 +26,6 @@ chapter: false
 &emsp; **Thời gian thực tập:** Từ ngày 21/09/2026 đến ngày 21/12/2026
 
 ![Ảnh đại diện của bạn](/images/vyav.png)
-
-
 
 ### Nội dung báo cáo
 

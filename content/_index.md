@@ -8,6 +8,7 @@ chapter: false
 # Internship Report
 
 ### Student Information:
+
 &emsp; **Full Name:** Nguyen Quang Vy
 
 &emsp; **Phone Number:** 0384109829

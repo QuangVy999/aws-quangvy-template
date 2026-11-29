@@ -31,6 +31,7 @@ body {
   color: #35443a;
   font-size: 16px;
   line-height: 1.7;
+  font-weight: 500;
 }
 
 h1,
@@ -39,7 +40,7 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: "Segoe UI", Arial, sans-serif;
+  font-family: "Segoe UI", Times New Roman, sans-serif;
   font-weight: 600;
   line-height: 1.35;
 }
@@ -49,7 +50,7 @@ h6 {
 }
 
 #sidebar {
-  font-family: "Segoe UI", Arial, sans-serif;
+  font-family: "Segoe UI", Times New Roman, sans-serif;
   font-size: 15px;
   font-weight: 400 !important;
 }
@@ -164,4 +165,26 @@ h6 {
   border-color: #becfc1;
   background: #edf2ee;
   color: #293a2f;
+}
+
+#body h2,
+#body h3,
+#body h4,
+#body h5,
+#body h6,
+#body-inner h2,
+#body-inner h3,
+#body-inner h4,
+#body-inner h5,
+#body-inner h6 {
+  color: #2563eb !important;
+}
+
+#body-inner p,
+#body-inner li,
+#body-inner td,
+#body-inner th,
+#body-inner dd,
+#body-inner dt {
+  font-weight: 500;
 }

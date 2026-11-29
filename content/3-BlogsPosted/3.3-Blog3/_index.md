@@ -6,76 +6,87 @@ chapter: false
 pre: " <b> 3.3. </b> "
 ---
 
-# Exploring AWS Amplify: My Perspective on Architecture and Practical Considerations
+# Exploring AWS Amplify: Architectural Insights and Practical Considerations
 
-## 1. What Exactly Is AWS Amplify?
+## 1. Overview of AWS Amplify
 
-Simply put, AWS Amplify is not a separate infrastructure independent of AWS. It is an orchestration layer built on top of familiar core services such as Amazon S3, Amazon CloudFront, Amazon Cognito, Amazon DynamoDB, and AWS Lambda.
+### 1.1. What Exactly Is AWS Amplify?
 
-Instead of manually configuring each service and establishing IAM permissions between services, Amplify combines these processes into a unified platform, allowing frontend and mobile developers to deploy their products more quickly.
+Simply put, AWS Amplify is a set of tools and a platform that supports the development, integration, and deployment of full-stack web and mobile applications on AWS.
 
-### Differences Between AWS Amplify Gen 1 and Gen 2
+AWS Amplify is not an infrastructure system that operates independently of AWS. Instead, it leverages familiar AWS services such as Amazon S3, Amazon CloudFront, Amazon Cognito, Amazon DynamoDB, and AWS Lambda.
 
-While exploring AWS documentation, I learned that AWS Amplify has two generations: Gen 1 and Gen 2. The main difference lies in their approaches to application development and deployment.
+Rather than manually configuring each service and establishing IAM permissions between different components, AWS Amplify simplifies these processes through a unified platform, allowing frontend and mobile developers to build and deploy applications more quickly.
+
+### 1.2. Differences Between AWS Amplify Gen 1 and Gen 2
+
+While exploring AWS documentation, I learned that AWS Amplify has two generations: Gen 1 and Gen 2. The fundamental differences between these generations lie in their approaches to application development, configuration, and deployment.
 
 #### Amplify Gen 1
 
 - Primarily uses interactive commands through the Amplify CLI or the Amplify Studio interface.
-- Automatically generates CloudFormation templates behind the scenes to deploy AWS resources.
+- Automatically generates AWS CloudFormation templates to provision the required AWS resources.
 
 #### Amplify Gen 2
 
-- Adopts a Code-first development approach based on AWS CDK.
-- All backend components, such as Auth, Data, Storage, and Functions, are defined directly using TypeScript.
-- Each team member can use a separate Cloud Sandbox environment for testing without affecting each other's data.
+- Adopts a code-first development approach based on the AWS Cloud Development Kit (AWS CDK).
+- Backend components such as Auth, Data, Storage, and Functions are defined directly using TypeScript.
+- Each team member can use a dedicated Cloud Sandbox environment for development and testing, minimizing the impact on other team members' environments.
 
-## 2. AWS Amplify Architecture and Workflow
+## 2. AWS Amplify Architecture
 
-Looking at the architecture diagram, the operation of AWS Amplify can be divided into two main workflows: the developer's application deployment workflow and the user's application access workflow.
+Through my study of the architectural diagram, I found that the operation of AWS Amplify can be divided into two main workflows: the developer's application deployment workflow and the user's application access workflow.
 
-### Application Deployment Workflow
+### 2.1. Application Deployment Workflow
 
-1. Developers write code in Visual Studio Code and perform a `git push` to GitHub.
-2. GitHub sends a notification (Webhook) to AWS Amplify.
-3. AWS Amplify automatically retrieves the latest source code, installs dependencies using `npm ci`, builds the application using `npm run build`, and deploys it to the production environment with HTTPS enabled.
+The application deployment process using AWS Amplify can be described as follows:
 
-One feature I find particularly useful is **Atomic Deploy**. If a new build encounters an error during deployment, the previously deployed version of the website remains operational, helping minimize system interruptions.
+1. Developers write source code using Visual Studio Code and execute `git push` to upload the code to GitHub.
+2. GitHub sends a notification to AWS Amplify through a Webhook.
+3. AWS Amplify automatically retrieves the updated source code, installs dependencies, and builds the application according to the configured build settings, using commands such as `npm ci` and `npm run build`.
+4. Once the build and deployment processes are completed, the application is deployed to the hosting environment and becomes accessible through HTTPS.
 
-### User Application Access Workflow
+One feature that I found particularly useful while exploring AWS Amplify Hosting is the **Atomic Deploy** mechanism.
 
-When users access the website, the system consists of two main components: Amplify Hosting and Amplify Backend.
+This mechanism ensures that a new version of the website becomes available only after the deployment process has been completed successfully.
+
+If the deployment fails, the previously running version of the website is not replaced by an incomplete deployment, helping minimize service interruptions.
+
+### 2.2. User Application Access Workflow
+
+When users access a website, an application architecture using AWS Amplify may consist of two main components: Amplify Hosting and Amplify Backend.
 
 #### Amplify Hosting
 
-Amplify Hosting is responsible for deploying and distributing the website's frontend through a global CDN.
+Amplify Hosting is responsible for deploying and delivering website content to users through a global Content Delivery Network (CDN).
 
-The service supports applications such as:
+The service supports the deployment of various application types, including:
 
-- Single Page Application (SPA): React, Vue.
-- Server-Side Rendering (SSR): Next.js, Nuxt.
+- Single Page Applications (SPA): React and Vue.
+- Server-Side Rendering (SSR) applications: Next.js and Nuxt applications with compatible configurations.
 
 #### Amplify Backend
 
-Amplify Backend supports four fundamental groups of application functionalities.
+Amplify Backend supports the development and integration of essential application components.
 
-| Component | Functionality | AWS Service |
+| Component | Function | AWS Service |
 |---|---|---|
-| Authentication | Registration, login, authorization, and JWT token issuance. | Amazon Cognito |
-| Storage | Storing images, PDF files, and documents. | Amazon S3 |
-| Database | Storing application data with automatic scalability. | Amazon DynamoDB |
-| Function | Executing server-side logic in response to events. | AWS Lambda |
+| Authentication | Manages user identities, registration, sign-in, and JWT issuance. | Amazon Cognito |
+| Storage | Stores images, PDF files, and documents. | Amazon S3 |
+| Database | Stores and manages application data with flexible scalability. | Amazon DynamoDB |
+| Functions | Executes event-driven server-side application logic. | AWS Lambda |
 
 ## 3. Common Misconceptions and Practical Considerations
 
-While learning about AWS Amplify, I noticed several points that can easily cause confusion for those who are new to this service.
+While learning about AWS Amplify, I identified several aspects that may cause confusion for developers who are new to the platform.
 
-### Using Amplify Hosting Does Not Require Amplify Backend
+### 3.1. Using Amplify Hosting Does Not Require Amplify Backend
 
 Amplify Hosting and Amplify Backend can be used independently.
 
-Developers can use Amplify Hosting exclusively to deploy the application frontend, similar to Vercel or Netlify.
+Developers can use Amplify Hosting exclusively to deploy the frontend of an application, similar to hosting platforms such as Vercel or Netlify.
 
-Meanwhile, the backend can connect to existing AWS services such as:
+Meanwhile, the application can connect to a backend built using independently configured AWS services, such as:
 
 - Amazon Cognito.
 - Amazon API Gateway.
@@ -83,60 +94,71 @@ Meanwhile, the backend can connect to existing AWS services such as:
 - Amazon DynamoDB.
 - Amazon S3.
 
-Additionally, the application can also connect to a backend deployed outside AWS.
+Additionally, applications can connect to backend systems deployed outside AWS.
 
-### 404 Errors When Refreshing Pages in SPA Applications
+### 3.2. The 404 Error When Refreshing an SPA Page
 
-After deploying an SPA application such as React or Vue, the homepage may work normally.
+After deploying a Single Page Application (SPA), such as React or Vue, the homepage may work normally.
 
-However, when users access a subpage, such as `/books/123`, and refresh the page by pressing F5, the system may return a `404 Not Found` error.
+However, when users navigate to a specific route, such as `/books/123`, and refresh the page by pressing F5, the system may return a `404 Not Found` error.
 
-The reason is that the server cannot find the physical file corresponding to the requested path.
+This occurs because the server cannot find a corresponding resource for the requested path, while navigation between pages in an SPA is handled on the client side.
 
-To resolve this issue, the following steps can be performed:
+To resolve this issue, developers can perform the following steps:
 
 1. Access the AWS Amplify Console.
 2. Select **Hosting**.
 3. Navigate to **Rewrites and redirects**.
-4. Add a `200 (Rewrite)` rule to rewrite appropriate SPA paths to `/index.html`.
+4. Add a `200 (Rewrite)` rule to redirect appropriate SPA routes to `/index.html`.
 
-### Be Careful with Frontend Environment Variables
+### 3.3. Be Careful with Frontend Environment Variables
 
-The AWS Amplify Console provides an **Environment variables** section, allowing developers to easily configure information such as API URLs or Amazon Cognito IDs.
+The AWS Amplify Console provides an **Environment variables** section that allows developers to configure necessary information, such as API endpoints or Amazon Cognito identifiers.
 
-However, environment variables beginning with `VITE_` or `NEXT_PUBLIC_` may be bundled into the source code delivered to the user's browser.
+However, environment variables beginning with `VITE_` or `NEXT_PUBLIC_` may be included in the client-side source code when used within the application.
 
-Therefore, sensitive information must never be stored in these variables, such as:
+Therefore, sensitive information must not be stored in publicly exposed frontend environment variables, including:
 
-- AWS Access Key.
+- AWS Access Key ID.
 - AWS Secret Access Key.
 
-This is an important security consideration during application development and deployment.
+This is an important security consideration that developers should pay particular attention to during application development and deployment.
 
-### When Should You Avoid Using AWS Amplify?
+### 3.4. When Should Alternatives to AWS Amplify Be Considered?
 
-AWS Amplify helps simplify the application deployment process. However, in some cases, manually configuring individual AWS services may provide better control and customization.
+AWS Amplify simplifies application development and deployment.
+
+However, in certain situations, manually configuring and integrating individual AWS services may provide greater control and customization.
 
 Some examples include:
 
-- Systems requiring extensive internal network customization with complex VPC architectures.
-- Systems using Microservices architecture on Kubernetes (Amazon EKS).
-- Systems requiring detailed customization of Cache policies on Amazon CloudFront or AWS WAF configurations.
+- Systems requiring advanced network customization with complex Amazon VPC architectures.
+- Systems using microservices architectures on Kubernetes (Amazon EKS).
+- Systems requiring detailed Amazon CloudFront cache policies or AWS WAF security configurations beyond the capabilities supported by Amplify Hosting.
 
-In these cases, manually integrating individual AWS services provides developers with greater control over infrastructure design and management.
+In these situations, independently integrating AWS services may provide developers with greater flexibility and control over infrastructure design, configuration, and management.
 
 ## 4. Conclusion
 
-AWS Amplify does not replace the need to understand and master core AWS services, but it significantly reduces the time required to transform source code into a fully operational product on the Cloud.
+AWS Amplify does not replace the need to understand and master core AWS services. However, it can significantly reduce the time required to transform source code into a working application on a cloud computing platform.
 
-By exploring the workflow from `git push` to Amplify Hosting and how it connects to the underlying backend components, I gained a better understanding of the application deployment process on AWS.
+Through my study of the workflow from `git push` to Amplify Hosting and the integration with underlying backend components, I gained a better understanding of the application deployment process on AWS.
 
-Understanding the operational architecture of AWS Amplify not only makes application deployment faster but also supports the scaling or separation of infrastructure components as the project grows in the future.
+Furthermore, understanding the architecture of AWS Amplify not only makes application deployment more convenient but also supports future system scalability and the separation of infrastructure components as the system evolves.
 
-### Images
+**I hope this article provides useful insights for those who are learning about AWS Amplify and helps them understand the important considerations when using this platform in real-world applications.**
+
+## 5. Evidence of Knowledge Sharing with the Community
+
+After studying and independently researching AWS Amplify, I summarized the knowledge I had acquired into an article and shared it with the AWS Study Group – First Cloud Journey community.
+
+### Supporting Images
 
 ![overview](/images/3-Blog/Blog3/Blog1.jpg)
 
-### Blog Post Link
+### Published Article
 
-https://www.facebook.com/groups/660548818043427/my_posted_content
+- **Platform:** Facebook.
+- **Community:** AWS Study Group – First Cloud Journey.
+- **Topic:** Exploring AWS Amplify: Architectural Insights and Practical Considerations.
+- **Article Link:** [View the article on Facebook](https://www.facebook.com/groups/660548818043427/my_posted_content)
