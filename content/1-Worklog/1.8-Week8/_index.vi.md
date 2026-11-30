@@ -1,59 +1,36 @@
 ---
 title: "Worklog Tuần 8"
-date: 2024-01-01
+date: 2026-11-30
 weight: 1
 chapter: false
 pre: " <b> 1.8. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
+### * Mục tiêu của Tuần 8:
 
-### Mục tiêu tuần 8:
+* Tìm hiểu cách quản lý máy chủ bằng AWS Systems Manager.
+* Học cách kết nối an toàn đến EC2 bằng Session Manager.
+* Làm quen với AWS CloudFormation và Infrastructure as Code (IaC).
+* Tìm hiểu cách kết hợp Lambda, S3 và DynamoDB trong kiến trúc Serverless.
+* Tham gia Meetup để học hỏi thêm kiến thức về AI.
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+### * Các công việc thực hiện trong Tuần 8:
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | - Tìm hiểu AWS Systems Manager và cách cấu hình IAM Role cho EC2. <br> - Học cách sử dụng Patch Manager để cập nhật bản vá và Run Command để thực thi lệnh từ xa. | 09/11/2026 | 09/11/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com) |
+| 3 | - Tìm hiểu Session Manager và cách kết nối EC2 trong Public Subnet, Private Subnet. <br> - Tìm hiểu VPC Endpoint, lưu nhật ký kết nối trên S3 và sử dụng Port Forwarding để kết nối RDP. | 10/11/2026 | 10/11/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com) |
+| 4 | - Tìm hiểu AWS CloudFormation và IaC. <br> - Học cách tạo Template, triển khai Stack bằng CloudShell và AWS CLI. <br> - Tìm hiểu Custom Resources, Mappings, StackSets và Drift Detection. | 11/11/2026 | 11/11/2026 |[The First Cloud Journey](https://cloudjourney.awsfcaj.com)  |
+| 5 | - Tìm hiểu kiến trúc Serverless với Lambda, S3 và DynamoDB. <br> - Sử dụng Node.js để xử lý hình ảnh trên S3 và Python để ghi dữ liệu vào DynamoDB. <br> - Tìm hiểu cách phân quyền IAM và kiểm thử hệ thống. | 12/11/2026 | 12/11/2026 |[The First Cloud Journey](https://cloudjourney.awsfcaj.com)  |
+| 6 | - Viết nhật ký thực tập Tuần 8. <br> - Cập nhật Worklog Tuần 8 lên website báo cáo. | 13/11/2026 | 13/11/2026 | [GitHub](https://github.com/QuangVy999/aws-quangvy-template)   |
+| 7 | - Tham gia sự kiện Meetup. <br> - Nghe chia sẻ kiến thức và kinh nghiệm thực tế về trí tuệ nhân tạo (AI). | 14/11/2026 | 14/11/2026 | [Event](https://aws-quangvy-template.vercel.app/4-eventparticipated/)|
 
+### * Kiến thức đã được tiếp thu ở Tuần 8:
 
-### Kết quả đạt được tuần 8:
-
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Hiểu cách sử dụng AWS Systems Manager để quản lý và cập nhật máy chủ từ xa.
+* Biết cách kết nối EC2 bằng Session Manager mà không cần mở cổng SSH.
+* Hiểu công dụng của Port Forwarding và cách lưu nhật ký phiên kết nối.
+* Biết cách sử dụng CloudFormation để triển khai hạ tầng bằng mã.
+* Hiểu cách các dịch vụ Lambda, S3 và DynamoDB kết hợp với nhau trong kiến trúc Serverless.
+* Biết thêm cách sử dụng Lambda để xử lý hình ảnh và ghi dữ liệu.
+* Học hỏi thêm kiến thức về AI thông qua buổi Meetup.

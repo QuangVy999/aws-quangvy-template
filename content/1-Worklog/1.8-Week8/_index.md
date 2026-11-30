@@ -1,57 +1,36 @@
 ---
 title: "Week 8 Worklog"
-date: 2024-01-01
+date: 2026-11-30
 weight: 1
 chapter: false
 pre: " <b> 1.8. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
 
+### * Objectives for Week 8:
 
-### Week 8 Objectives:
+* Learn how to manage servers using AWS Systems Manager.
+* Learn how to connect securely to EC2 using Session Manager.
+* Get familiar with AWS CloudFormation and Infrastructure as Code (IaC).
+* Learn how to combine Lambda, S3, and DynamoDB in a serverless architecture.
+* Attend a meetup to learn more about AI.
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+### * Tasks completed in Week 8:
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Day | Tasks | Start Date | Completion Date | References |
+| --- | --- | --- | --- | --- |
+| 2 | - Learn about AWS Systems Manager and how to configure IAM roles for EC2. <br> - Learn how to use Patch Manager to apply patches and Run Command to execute commands remotely. | 09/11/2026 | 09/11/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com) |
+| 3 | - Learn about Session Manager and how to connect to EC2 instances in public and private subnets. <br> - Learn about VPC endpoints, storing session logs in S3, and using port forwarding for RDP connections. | 10/11/2026 | 10/11/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com) |
+| 4 | - Learn about AWS CloudFormation and IaC. <br> - Learn how to create templates and deploy stacks using CloudShell and the AWS CLI. <br> - Learn about Custom Resources, Mappings, StackSets, and Drift Detection. | 11/11/2026 | 11/11/2026 |[The First Cloud Journey](https://cloudjourney.awsfcaj.com)  |
+| 5 | - Learn about serverless architecture with Lambda, S3, and DynamoDB. <br> - Use Node.js to process images in S3 and Python to write data to DynamoDB. <br> - Learn how to configure IAM permissions and test the system. | 12/11/2026 | 12/11/2026 |[The First Cloud Journey](https://cloudjourney.awsfcaj.com)  |
+| 6 | - Write the Week 8 internship journal. <br> - Update the Week 8 Worklog on the reporting website. | 13/11/2026 | 13/11/2026 | [GitHub](https://github.com/QuangVy999/aws-quangvy-template)   |
+| 7 | - Attend a meetup. <br> - Listen to speakers share knowledge and practical experience in artificial intelligence (AI). | 14/11/2026 | 14/11/2026 | [Event](https://aws-quangvy-template.vercel.app/4-eventparticipated/)|
 
+### * Knowledge gained in Week 8:
 
-### Week 8 Achievements:
-
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Understand how to use AWS Systems Manager to manage and update servers remotely.
+* Know how to connect to EC2 using Session Manager without opening SSH ports.
+* Understand the purpose of port forwarding and how to store session logs.
+* Know how to use CloudFormation to deploy infrastructure as code.
+* Understand how Lambda, S3, and DynamoDB work together in a serverless architecture.
+* Learn more about using Lambda to process images and write data.
+* Gain additional knowledge about AI through the meetup.

@@ -1,57 +1,34 @@
 ---
 title: "Week 11 Worklog"
-date: 2024-01-01
+date: 2026-11-30
 weight: 2
 chapter: false
 pre: " <b> 1.11. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
 
+### * Objectives for Week 11:
 
-### Week 11 Objectives:
+* Complete and submit the internship reporting website.
+* Learn how to deploy a static website using HTTPS on AWS.
+* Get familiar with AWS SAM and how to deploy serverless applications.
+* Learn more about CI/CD and application deployment automation.
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+### * Planned tasks in Week 11:
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Day | Tasks | Start Date | Expected Completion Date | References |
+| --- | --- | --- | --- | --- |
+| 2 | - Review the internship reporting website content with team members. <br> - Complete and submit the entire Workshop reporting website on time. | 30/11/2026 | 30/11/2026 | [Workshop](https://aws-quangvy-template.vercel.app/)|
+| 3 | - Learn how to deploy a static website on Amazon S3 using SSL. <br> - Learn how to set up a domain name with Route 53, create an SSL certificate using ACM, and configure CloudFront. | 01/12/2026 | 01/12/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com) |
+| 4 | - Learn about AWS SAM and how to build serverless applications. <br> - Get familiar with SAM templates and SAM CLI. | 02/12/2026 | 02/12/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com)|
+| 5 | - Learn more about CI/CD and AWS CodePipeline. <br> - Research how to automate application deployment using GitHub Actions. | 03/12/2026 | 03/12/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com)|
+| 6 | - Write the Week 11 internship journal. <br> - Update the Week 11 Worklog content on the website. | 04/12/2026 | 04/12/2026 | [GitHub](https://github.com/QuangVy999/aws-quangvy-template) |
 
+### * Expected knowledge to be gained in Week 11:
 
-### Week 11 Achievements:
+* Understand how to deploy a static website using HTTPS with S3, Route 53, ACM, and CloudFront.
+* Understand the purpose of SSL certificates in securing data in transit.
+* Gain basic knowledge of AWS SAM and SAM CLI.
+* Gain a better understanding of CI/CD, AWS CodePipeline, and GitHub Actions.
+* Learn more about automating application deployment on AWS.
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+**Note:** The tasks on 30/11/2026 have been completed. The remaining tasks are planned and may change during the internship.

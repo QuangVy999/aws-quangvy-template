@@ -1,57 +1,32 @@
 ---
 title: "Week 4 Worklog"
-date: 2024-01-01
+date: 2026-11-30
 weight: 1
 chapter: false
 pre: " <b> 1.4. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
 
+### * Objectives for Week 4:
 
-### Week 4 Objectives:
+* Learn how to deploy Docker containers on Amazon Lightsail.
+* Learn about automatic scaling and load balancing on EC2.
+* Get familiar with monitoring resources using Amazon CloudWatch.
+* Learn about Amazon Route 53 and how to set up hybrid DNS.
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+### * Tasks completed in Week 4:
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Day | Tasks | Start Date | Completion Date | References |
+| --- | --- | --- | --- | --- |
+| 2 | - Learn about Amazon Lightsail Containers. <br> - Deploy Nginx using a public container image. <br> - Learn how to create a Docker image in AWS CloudShell and push it to Lightsail. | 12/10/2026 | 12/10/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com) |
+| 3 | - Learn about EC2 Auto Scaling Groups and Elastic Load Balancing. <br> - Learn how to create launch templates and configure a load balancer and an Auto Scaling group. | 13/10/2026 | 13/10/2026 |[The First Cloud Journey](https://cloudjourney.awsfcaj.com) |
+| 4 | - Work at the internship office. <br> - Learn about Amazon CloudWatch, CloudWatch Metrics, Logs, and Agent to monitor EC2 activity. | 14/10/2026 | 14/10/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com) |
+| 5 | - Learn about Amazon Route 53 and hybrid DNS. <br> - Learn about inbound endpoints, outbound endpoints, and Resolver rules. <br> - Learn how to connect to RDGW, deploy Microsoft AD, and configure DNS. | 15/10/2026 | 15/10/2026 |[The First Cloud Journey](https://cloudjourney.awsfcaj.com)|
+| 6 | - Write the Week 4 internship journal. <br> - Update the Week 4 Worklog on the reporting website. | 16/10/2026 | 16/10/2026 |[GitHub](https://github.com/QuangVy999/aws-quangvy-template) |
 
+### * Knowledge gained in Week 4:
 
-### Week 4 Achievements:
-
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Know how to deploy containerized applications on Amazon Lightsail using Docker.
+* Understand how an Auto Scaling group automatically increases or decreases the number of EC2 instances.
+* Understand the role of a load balancer in distributing traffic.
+* Know how to monitor EC2 metrics and activity logs using CloudWatch.
+* Gain a better understanding of Amazon Route 53 and how to integrate on-premises DNS with DNS on AWS.

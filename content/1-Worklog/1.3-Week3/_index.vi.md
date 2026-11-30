@@ -1,59 +1,33 @@
 ---
 title: "Worklog Tuần 3"
-date: 2024-01-01
+date: 2026-11-30
 weight: 1
 chapter: false
 pre: " <b> 1.3. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
+### * Mục tiêu của Tuần 3:
 
-### Mục tiêu tuần 3:
+* Làm quen với AWS CloudShell và cách sử dụng AWS CLI.
+* Tìm hiểu cách lưu trữ dữ liệu trên Amazon S3.
+* Tìm hiểu về cơ sở dữ liệu Amazon RDS.
+* Tìm hiểu cách triển khai website với Amazon Lightsail.
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+### * Các công việc thực hiện trong Tuần 3:
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | - Làm quen với AWS CloudShell. <br> - Tìm hiểu cách sử dụng AWS CLI trên trình duyệt. | 05/10/2026 | 05/10/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com) |
+| 3 | - Tìm hiểu Amazon S3, cách tạo Bucket, quản lý Object và quyền truy cập. <br> - Tìm hiểu cách triển khai website tĩnh với S3 và CloudFront. | 06/10/2026 | 06/10/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com)|
+| 4 | - Tìm hiểu về Amazon RDS (Relational Database Service). <br> - Học cách tạo cơ sở dữ liệu MySQL, cấu hình Security Group và kết nối với EC2. | 07/10/2026 | 07/10/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com)|
+| 5 | - Tìm hiểu Amazon Lightsail. <br> - Học cách triển khai WordPress, PrestaShop, cấu hình Firewall, tạo Snapshot, nâng cấp máy chủ và thiết lập cảnh báo. | 08/10/2026 | 08/10/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com) |
+| 6 | - Viết nhật ký thực tập Tuần 3. <br> - Cập nhật Worklog Tuần 3 lên website báo cáo. | 09/10/2026 | 09/10/2026 |[GitHub](https://github.com/QuangVy999/aws-quangvy-template)|
 
+### * Kiến thức đã được tiếp thu ở Tuần 3:
 
-### Kết quả đạt được tuần 3:
-
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Biết cách sử dụng AWS CLI thông qua CloudShell.
+* Hiểu cách lưu trữ và quản lý dữ liệu trên Amazon S3.
+* Biết cách kết hợp S3 với CloudFront để triển khai website tĩnh.
+* Hiểu cách tạo cơ sở dữ liệu MySQL trên RDS và kết nối với EC2.
+* Biết thêm một cách triển khai website trên AWS thông qua Amazon Lightsail.
+* Hiểu công dụng của Firewall và Snapshot trên Lightsail.

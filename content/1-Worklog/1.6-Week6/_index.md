@@ -1,57 +1,33 @@
 ---
 title: "Week 6 Worklog"
-date: 2024-01-01
+date: 2026-11-30
 weight: 1
 chapter: false
 pre: " <b> 1.6. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
 
+### * Objectives for Week 6:
 
-### Week 6 Objectives:
+* Explore more advanced features of Amazon CloudFront.
+* Get familiar with AWS Managed Microsoft AD.
+* Learn how to migrate virtual machines using AWS VM Import/Export.
+* Learn how to use AWS Lambda to optimize EC2 operating costs.
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+### * Tasks completed in Week 6:
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Day | Tasks | Start Date | Completion Date | References |
+| --- | --- | --- | --- | --- |
+| 2 | - Learn about CDN mechanisms and caching at edge locations. <br> - Learn how to configure CloudFront distributions, custom error pages, origin groups, response headers, and cache behaviors. <br> - Learn about Lambda@Edge. | 26/10/2026 | 26/10/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com) |
+| 3 | - Learn about AWS Managed Microsoft AD, the shared responsibility model, and administrative permission groups. <br> - Learn how to configure EC2 instances to automatically join a domain and test connectivity between servers. | 27/10/2026 | 27/10/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com) |
+| 4 | - Learn about AWS VM Import/Export. <br> - Learn how to prepare virtual machines in VMware Workstation and use the AWS CLI and Amazon S3 to migrate virtual machines between on-premises environments and AWS. | 28/10/2026 | 28/10/2026 |  [The First Cloud Journey](https://cloudjourney.awsfcaj.com) |
+| 5 | - Learn about using AWS Lambda to optimize EC2 costs. <br> - Learn how to assign tags, create IAM roles, and write Lambda functions in Python to automatically start and stop EC2 instances on a schedule. <br> - Learn how to send EC2 status notifications through Slack. | 29/10/2026 | 29/10/2026 |  [The First Cloud Journey](https://cloudjourney.awsfcaj.com) |
+| 6 | - Write the Week 6 internship journal. <br> - Update the Week 6 Worklog and Week 5 event content on the reporting website. | 30/10/2026 | 30/10/2026 | [GitHub](https://github.com/QuangVy999/aws-quangvy-template) |
 
+### * Knowledge gained in Week 6:
 
-### Week 6 Achievements:
-
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Gain a better understanding of CloudFront content delivery and caching mechanisms.
+* Learn more about CloudFront features and the purpose of Lambda@Edge.
+* Understand how to deploy Active Directory on AWS and connect EC2 instances within the same domain.
+* Understand the process of migrating virtual machines between on-premises environments and AWS.
+* Know how to use AWS Lambda to automatically start and stop EC2 instances.
+* Gain a better understanding of how to automate tasks and reduce operating costs on AWS.

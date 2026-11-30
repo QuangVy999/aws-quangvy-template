@@ -1,57 +1,35 @@
 ---
 title: "Week 5 Worklog"
-date: 2024-01-01
+date: 2026-11-30
 weight: 1
 chapter: false
 pre: " <b> 1.5. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
 
+### * Objectives for Week 5:
 
-### Week 5 Objectives:
+* Learn how to manage AWS resources using the AWS CLI.
+* Get familiar with the NoSQL database service Amazon DynamoDB.
+* Learn about Amazon ElastiCache for Redis.
+* Learn how to deploy static websites with S3 and CloudFront.
+* Attend a meetup to gain knowledge and learn from practical experience.
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+### * Tasks completed in Week 5:
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Day | Tasks | Start Date | Completion Date | References |
+| --- | --- | --- | --- | --- |
+| 2 | - Learn how to install, configure, and use the AWS CLI. <br> - Learn how to manage S3, SNS, IAM, VPC, and EC2 resources using the command line. <br> - Learn how to troubleshoot errors and clean up resources. | 19/10/2026 | 19/10/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com) |
+| 3 | - Learn about Amazon DynamoDB, tables, items, attributes, partition keys, and sort keys. <br> - Learn how to create tables and add, update, query, and delete data using the AWS Console, AWS CLI, and Boto3. | 20/10/2026 | 20/10/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com) |
+| 4 | - Learn about Amazon ElastiCache for Redis, subnet groups, and the two modes: Cluster Mode Enabled and Disabled. <br> - Learn how to connect to nodes and read and write data using String, Hash, Stream, and Pub/Sub in Redis. | 21/10/2026 | 21/10/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com) |
+| 5 | - Learn about Amazon CloudFront. <br> - Learn how to create an S3 bucket, upload an HTML file, and configure CloudFront to deploy a static website. | 22/10/2026 | 22/10/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com)|
+| 6 | - Write the Week 5 internship journal. <br> - Update the Week 5 Worklog on the reporting website. | 23/10/2026 | 23/10/2026 | [GitHub](https://github.com/QuangVy999/aws-quangvy-template) |
+| 7 | - Attend a meetup. <br> - Network with the speakers and learn from their knowledge and practical experience. | 24/10/2026 | 24/10/2026 | [Event](https://aws-quangvy-template.vercel.app/4-eventparticipated/) |
 
+### * Knowledge gained in Week 5:
 
-### Week 5 Achievements:
-
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Learn more AWS CLI commands for managing AWS resources.
+* Understand how data is organized and stored in Amazon DynamoDB.
+* Know how to use Boto3 to interact with DynamoDB.
+* Understand the purpose of Redis caching and how to configure an ElastiCache cluster.
+* Know how to combine Amazon S3 with CloudFront to deploy websites and improve access speed.
+* Gain additional knowledge and practical insights through the meetup.

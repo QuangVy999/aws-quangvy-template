@@ -1,59 +1,32 @@
 ---
 title: "Worklog Tuần 4"
-date: 2024-01-01
+date: 2026-11-30
 weight: 1
 chapter: false
 pre: " <b> 1.4. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
+### * Mục tiêu của Tuần 4:
 
-### Mục tiêu tuần 4:
+* Tìm hiểu cách triển khai Docker Container trên Amazon Lightsail.
+* Tìm hiểu cơ chế tự động mở rộng và cân bằng tải trên EC2.
+* Làm quen với cách giám sát tài nguyên bằng Amazon CloudWatch.
+* Tìm hiểu Amazon Route 53 và cách thiết lập Hybrid DNS.
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+### * Các công việc thực hiện trong Tuần 4:
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | - Tìm hiểu Amazon Lightsail Containers. <br> - Triển khai Nginx từ Container Image công khai. <br> - Tìm hiểu cách tạo Docker Image trên AWS CloudShell và đẩy lên Lightsail. | 12/10/2026 | 12/10/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com) |
+| 3 | - Tìm hiểu EC2 Auto Scaling Group và Elastic Load Balancing. <br> - Học cách tạo Launch Template, cấu hình Load Balancer và Auto Scaling Group. | 13/10/2026 | 13/10/2026 |[The First Cloud Journey](https://cloudjourney.awsfcaj.com) |
+| 4 | - Lên văn phòng thực tập. <br> - Tìm hiểu Amazon CloudWatch, CloudWatch Metrics, Logs và Agent để theo dõi hoạt động của EC2. | 14/10/2026 | 14/10/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com) |
+| 5 | - Tìm hiểu Amazon Route 53 và Hybrid DNS. <br> - Tìm hiểu Inbound Endpoint, Outbound Endpoint và Resolver Rules. <br> - Tìm hiểu cách kết nối RDGW, triển khai Microsoft AD và thiết lập DNS. | 15/10/2026 | 15/10/2026 |[The First Cloud Journey](https://cloudjourney.awsfcaj.com)|
+| 6 | - Viết nhật ký thực tập Tuần 4. <br> - Cập nhật Worklog Tuần 4 lên website báo cáo. | 16/10/2026 | 16/10/2026 |[GitHub](https://github.com/QuangVy999/aws-quangvy-template) |
 
+### * Kiến thức đã được tiếp thu ở Tuần 4:
 
-### Kết quả đạt được tuần 4:
-
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Biết cách triển khai ứng dụng dưới dạng Docker Container trên Amazon Lightsail.
+* Hiểu cách Auto Scaling Group tự động tăng hoặc giảm số lượng máy chủ EC2.
+* Hiểu vai trò của Load Balancer trong việc phân phối lưu lượng truy cập.
+* Biết cách theo dõi các chỉ số và nhật ký hoạt động của EC2 bằng CloudWatch.
+* Hiểu thêm về Amazon Route 53 và cách kết nối hệ thống DNS On-premises với DNS trên AWS.

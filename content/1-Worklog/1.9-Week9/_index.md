@@ -1,57 +1,36 @@
 ---
 title: "Week 9 Worklog"
-date: 2024-01-01
+date: 2026-11-30
 weight: 1
 chapter: false
 pre: " <b> 1.9. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
 
+### * Objectives for Week 9:
 
-### Week 9 Objectives:
+* Analyze requirements and select AWS services for the Cloud Library project.
+* Design the system architecture using a serverless model.
+* Build and deploy infrastructure using AWS CloudFormation.
+* Coordinate with team members to integrate and test the system.
+* Attend Student Community Day.
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+### * Tasks completed in Week 9:
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Day | Tasks | Start Date | Completion Date | References |
+| --- | --- | --- | --- | --- |
+| 2 | - Analyze the requirements of the Cloud Library project. <br> - Research and select AWS services suitable for a serverless architecture. | 16/11/2026 | 16/11/2026 | [Cloud Library](https://drive.google.com/drive/folders/1VDQeDAiaAYQBBhHDnUk2l30euKb1CAEl) |
+| 3 | - Design the overall architecture diagram of Cloud Library. <br> - Identify the deployment workflow and how services interact within the system. | 17/11/2026 | 17/11/2026 |[Cloud Library](https://drive.google.com/drive/folders/1VDQeDAiaAYQBBhHDnUk2l30euKb1CAEl) |
+| 4 | - Build the infrastructure configuration using AWS CloudFormation. <br> - Configure IAM permissions and prepare deployment automation scripts. | 18/11/2026 | 18/11/2026 | [Cloud Library](https://drive.google.com/drive/folders/1VDQeDAiaAYQBBhHDnUk2l30euKb1CAEl)  |
+| 5 | - Deploy the system using the AWS CLI and Node.js. <br> - Coordinate frontend and backend integration, test system functionality, and resolve issues that arise. | 19/11/2026 | 19/11/2026 | [Cloud Library](https://drive.google.com/drive/folders/1VDQeDAiaAYQBBhHDnUk2l30euKb1CAEl)  |
+| 6 | - Write the Week 9 internship journal. <br> - Update the Week 9 Worklog and Week 8 event content on the reporting website. | 20/11/2026 | 20/11/2026 | [GitHub](https://github.com/QuangVy999/aws-quangvy-template)  |
+| 7 | - Attend Student Community Day. <br> - Listen to presentations on network security in the cloud. | 21/11/2026 | 21/11/2026 |[Event](https://aws-quangvy-template.vercel.app/4-eventparticipated/)|
 
+### * Knowledge gained in Week 9:
 
-### Week 9 Achievements:
-
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Understand how to select AWS services based on project requirements.
+* Know how to design architecture diagrams for serverless applications.
+* Gain more experience using CloudFormation to deploy infrastructure.
+* Gain a better understanding of how to configure permissions between AWS services using IAM.
+* Gain more experience in deployment, integration, and troubleshooting during project development.
+* Improve communication and teamwork skills.
+* Gain additional knowledge about cloud network security through Student Community Day.

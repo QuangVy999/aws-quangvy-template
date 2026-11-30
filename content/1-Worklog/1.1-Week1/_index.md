@@ -1,57 +1,35 @@
 ---
 title: "Week 1 Worklog"
-date: 2024-01-01
+date: 2026-11-30
 weight: 1
 chapter: false
 pre: " <b> 1.1. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
 
+### * Objectives for Week 1:
 
-### Week 1 Objectives:
+* Get familiar with the internship environment at AWS Vietnam.
+* Learn about the rules and learning roadmap of the FCAJ program.
+* Get familiar with cloud computing and AWS services.
+* Create an AWS account and learn how to secure it.
+* Learn how to monitor AWS usage costs.
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+### * Tasks completed in Week 1:
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Day | Tasks | Start Date | Completion Date | References |
+| --- | --- | --- | --- | --- |
+| 2 | - Get familiar with the internship environment. <br> - Read the rules and learn how to check in, check out, and register for office visits on the FCAJ Portal. <br> - Learn about cloud computing and the learning roadmap. | 21/09/2026 | 21/09/2026 | [FCAJ Notebook](https://hcm-rules.awsfcaj.com) <br>[The First Cloud Journey](https://cloudjourney.awsfcaj.com) |
+| 3 | - Create an AWS Free Tier account. <br> - Get familiar with the AWS Console interface. <br> - Complete five tasks to receive 100 credits. | 22/09/2026 | 22/09/2026 |  [The First Cloud Journey](https://cloudjourney.awsfcaj.com)|
+| 4 | - Learn how to secure an AWS account. <br> - Practice setting up virtual MFA. | 23/09/2026 | 23/09/2026 |  [The First Cloud Journey](https://cloudjourney.awsfcaj.com) |
+| 5 | - Learn about AWS Budgets and how to set budget alerts. <br> - Learn about AWS Support and how to submit support requests when issues occur. | 24/09/2026 | 24/09/2026 |  [The First Cloud Journey](https://cloudjourney.awsfcaj.com)|
+| 6 | - Write the Week 1 internship journal. <br> - Obtain the Workshop template from GitHub to build the Week 1 Worklog website. | 25/09/2026 | 25/09/2026 | [GitHub](https://github.com/QuangVy999/aws-quangvy-template) |
 
+### * Knowledge gained in Week 1:
 
-### Week 1 Achievements:
-
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Gain a better understanding of cloud computing and basic AWS services.
+* Get familiar with the internship environment and rules of the FCAJ program.
+* Know how to create an AWS Free Tier account and use the AWS Console.
+* Know how to set up MFA to secure an account.
+* Know how to monitor costs and set budget alerts with AWS Budgets.
+* Understand the purpose of AWS Support and how to request assistance.
+* Get familiar with building an internship reporting website using a template from GitHub.

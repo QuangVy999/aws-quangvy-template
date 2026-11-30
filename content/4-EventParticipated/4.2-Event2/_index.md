@@ -1,126 +1,130 @@
 ---
 title: "Event 2"
-date: 2024-01-01
-weight: 1
+date: 2026-11-14
+weight: 2
 chapter: false
 pre: " <b> 4.2. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
-{{% /notice %}}
+# Meetup – Sharing Knowledge and Experience in Artificial Intelligence (AI)
 
-# Summary Report: “GenAI-powered App-DB Modernization workshop”
+## 1. Event Information
 
-### Event Objectives
+- **Event Name:** Meetup – Sharing knowledge and experience in Artificial Intelligence (AI).
+- **Time:** 09:00, Saturday, November 14, 2026.
+- **Location:** 26th Floor, Bitexco Financial Tower, 02 Hai Trieu Street, Sai Gon Ward, Ho Chi Minh City.
+- **Role:** Attendee.
+- **Purpose of Participation:** To expand my knowledge of artificial intelligence, understand the process of building and deploying AI Agents, and learn about risk management when developing AI products in real-world environments.
 
-- Share best practices in modern application design
-- Introduce Domain-Driven Design (DDD) and event-driven architecture
-- Provide guidance on selecting the right compute services
-- Present AI tools to support the development lifecycle
+## 2. List of Speakers
 
-### Speakers
+- **Khang.**
+- **Huyền.**
+- **Lâm Anh.**
+- **Bảo.**
+- **Thương.**
 
-- **Jignesh Shah** – Director, Open Source Databases
-- **Erica Liu** – Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** – Assc. Specialist SA, Serverless Amazon Web Services
+## 3. Key Knowledge Gained
 
-### Key Highlights
+### Session 1: From Prototype to Production
 
-#### Identifying the drawbacks of legacy application architecture
+**Speaker:** **Khang**
 
-- Long product release cycles → Lost revenue/missed opportunities  
-- Inefficient operations → Reduced productivity, higher costs  
-- Non-compliance with security regulations → Security breaches, loss of reputation  
+- Introduced AI models and the steps involved in building AI Agents.
+- Shared the process of developing AI Agents from the prototype stage to deployment in a production environment.
+- Explored the key steps involved in transforming an initial AI solution idea into a deployable product.
 
-#### Transitioning to modern application architecture – Microservices
+### Session 2: Barriers and Risk Management in AI Product Development
 
-Migrating to a modular system — each function is an **independent service** communicating via **events**, built on three core pillars:
+**Speaker:** **Huyền**
 
-- **Queue Management**: Handle asynchronous tasks  
-- **Caching Strategy**: Optimize performance  
-- **Message Handling**: Flexible inter-service communication  
+- Continued Khang's presentation on the process of building and developing AI products.
+- Analyzed and classified the barriers encountered during product development.
+- Explored issues related to risk management when using AI to solve real-world problems.
 
-#### Domain-Driven Design (DDD)
+### Session 3: Exploring Amazon Bedrock AgentCore
 
-- **Four-step method**: Identify domain events → arrange timeline → identify actors → define bounded contexts  
-- **Bookstore case study**: Demonstrates real-world DDD application  
-- **Context mapping**: 7 patterns for integrating bounded contexts  
+**Speaker:** **Lâm Anh**
 
-#### Event-Driven Architecture
+- Presented two main topics: the Duolingo Case Study and Amazon Bedrock AgentCore.
+- Explored the relationship between the Model, Agent Application, and Amazon Bedrock AgentCore in the process of building AI Agents.
+- Explained the role of Strands Agents in building agent logic and orchestrating AI Agent workflows.
+- Introduced Amazon Bedrock AgentCore Runtime and its three main characteristics:
+  - A serverless execution environment that reduces infrastructure management efforts.
+  - Isolated execution sessions.
+  - The ability to scale the execution environment.
+- Provided an overview of the 12 AgentCore capabilities covered during the session.
 
-- **3 integration patterns**: Publish/Subscribe, Point-to-point, Streaming  
-- **Benefits**: Loose coupling, scalability, resilience  
-- **Sync vs async comparison**: Understanding the trade-offs  
+### Session 4: Amazon Bedrock AgentCore Capabilities
 
-#### Compute Evolution
+**Speaker:** **Bảo**
 
-- **Shared Responsibility Model**: EC2 → ECS → Fargate → Lambda  
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value  
-- **Functions vs Containers**: Criteria for appropriate choice  
+- Analyzed 4 of the 12 AgentCore capabilities introduced during the session, including Identity, Gateway, Memory, and Observability.
+- **Identity:** Explored identity management capabilities for AI Agents.
+- **Gateway:** Explored how AI Agents connect with tools and services.
+- **Memory:** Explored data management, storage, retrieval, and memory customization, including Short-term Memory and Long-term Memory.
+- **Observability:** Explored features that support monitoring and observing AI Agent activities.
 
-#### Amazon Q Developer
+### Session 5: AI Agent Demonstration
 
-- **SDLC automation**: From planning to maintenance  
-- **Code transformation**: Java upgrade, .NET modernization  
-- **AWS Transform agents**: VMware, Mainframe, .NET migration  
+**Speaker:** **Thương**
 
-### Key Takeaways
+- Introduced the architecture diagram for building an AI Agent using Strands Agents.
+- Conducted a live AI Agent demonstration through questions related to issues occurring in Microsoft Outlook and Microsoft Teams.
+- Observed how the AI Agent operated and processed requests during the demonstration.
+- Helped attendees gain a clearer understanding of AI Agents after learning the theoretical concepts presented in previous sessions.
 
-#### Design Mindset
+## 4. Event Photos
 
-- **Business-first approach**: Always start from the business domain, not the technology  
-- **Ubiquitous language**: Importance of a shared vocabulary between business and tech teams  
-- **Bounded contexts**: Identifying and managing complexity in large systems  
+![overview](/images/4-Event/Event2/Event1.jpg)
+![overview](/images/4-Event/Event2/Event2.jpg)
+![overview](/images/4-Event/Event2/Event3.jpg)
+![overview](/images/4-Event/Event2/Event4.jpg)
 
-#### Technical Architecture
+## 5. Lessons Learned
 
-- **Event storming technique**: Practical method for modeling business processes  
-- Use **event-driven communication** instead of synchronous calls  
-- **Integration patterns**: When to use sync, async, pub/sub, streaming  
-- **Compute spectrum**: Criteria for choosing between VM, containers, and serverless  
+Through this Meetup, I gained additional knowledge about the process of building AI Agents, the challenges involved in AI product development, and how AI Agents can be deployed on AWS.
 
-#### Modernization Strategy
+### 5.1. Building and Deploying AI Agents
 
-- **Phased approach**: No rushing — follow a clear roadmap  
-- **7Rs framework**: Multiple modernization paths depending on the application  
-- **ROI measurement**: Cost reduction + business agility  
+- Through Khang's presentation, I realized that building an AI Agent is not limited to creating a prototype but also involves bringing the product into a real-world production environment.
 
-### Applying to Work
+- The session helped me gain a broader understanding of the steps involved in developing AI Agents from Prototype to Production.
 
-- **Apply DDD** to current projects: Event storming sessions with business teams  
-- **Refactor microservices**: Use bounded contexts to define service boundaries  
-- **Implement event-driven patterns**: Replace some sync calls with async messaging  
-- **Adopt serverless**: Pilot AWS Lambda for suitable use cases  
-- **Try Amazon Q Developer**: Integrate into the dev workflow to boost productivity  
+### 5.2. Barriers and Risk Management in AI Applications
 
-### Event Experience
+- Through Huyền's presentation, I learned that the process of developing AI products can involve various barriers.
 
-Attending the **“GenAI-powered App-DB Modernization”** workshop was extremely valuable, giving me a comprehensive view of modernizing applications and databases using advanced methods and tools. Key experiences included:
+- Identifying and classifying these barriers, as well as managing risks, are important considerations when choosing AI to solve real-world problems.
 
-#### Learning from highly skilled speakers
-- Experts from AWS and major tech organizations shared **best practices** in modern application design.  
-- Through real-world case studies, I gained a deeper understanding of applying **DDD** and **Event-Driven Architecture** to large projects.  
+- This helped me recognize that, in addition to the capabilities of AI, developers also need to consider potential risks that may arise during its use.
 
-#### Hands-on technical exposure
-- Participating in **event storming** sessions helped me visualize how to **model business processes** into domain events.  
-- Learned how to **split microservices** and define **bounded contexts** to manage large-system complexity.  
-- Understood trade-offs between **synchronous and asynchronous communication** and integration patterns like **pub/sub, point-to-point, streaming**.  
+### 5.3. Amazon Bedrock AgentCore
 
-#### Leveraging modern tools
-- Explored **Amazon Q Developer**, an AI tool for SDLC support from planning to maintenance.  
-- Learned to **automate code transformation** and pilot serverless with **AWS Lambda** to improve productivity.  
+- Through Lâm Anh's presentation, I gained additional knowledge about the components involved in building and deploying AI Agents, from the Model and Agent Application to Amazon Bedrock AgentCore.
 
-#### Networking and discussions
-- The workshop offered opportunities to exchange ideas with experts, peers, and business teams, enhancing the **ubiquitous language** between business and tech.  
-- Real-world examples reinforced the importance of the **business-first approach** rather than focusing solely on technology.  
+- I developed a better understanding of the role of Strands Agents in building logic and orchestrating workflows.
 
-#### Lessons learned
-- Applying DDD and event-driven patterns reduces **coupling** while improving **scalability** and **resilience**.  
-- Modernization requires a **phased approach** with **ROI measurement**; rushing the process can be risky.  
-- AI tools like Amazon Q Developer can significantly **boost productivity** when integrated into the current workflow.  
+- I also realized that serverless execution environments, session isolation, and scalability are important factors to consider when deploying AI Agents in real-world environments.
 
-#### Some event photos
-*Add your event photos here*  
+### 5.4. AI Agent Management and Operations
 
-> Overall, the event not only provided technical knowledge but also helped me reshape my thinking about application design, system modernization, and cross-team collaboration.
+- Through Bảo's presentation, I gained a better understanding of the roles of Identity, Gateway, Memory, and Observability in Amazon Bedrock AgentCore.
+
+- I was particularly interested in the memory management capabilities of AI Agents, including short-term and long-term memory.
+
+- The session helped me realize that building AI Agents involves not only AI models but also connectivity, data management, and system monitoring.
+
+### 5.5. Practical Operation of AI Agents
+
+- Through Thương's demonstration, I had the opportunity to directly observe how an AI Agent operates.
+
+- The demonstration helped me better visualize the theoretical knowledge shared by the previous speakers.
+
+- Through this experience, I recognized the importance of combining theoretical knowledge with practical experience when learning about, building, and developing AI applications.
+
+## 6. Personal Contribution
+
+During this Meetup, I participated as an attendee, focusing on listening, taking notes, and acquiring knowledge shared by the speakers.
+
+Through the event, I gained additional perspectives on AI product development, AI Agent deployment, and the capabilities of Amazon Bedrock AgentCore. This was an opportunity for me to expand my knowledge of artificial intelligence alongside the cloud computing knowledge I gained during my internship.
