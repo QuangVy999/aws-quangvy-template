@@ -18,8 +18,6 @@ pre: " <b> 4.2. </b> "
 
 ## 2. List of Speakers
 
-- ## 2. List of Speakers
-
 - **Ms. Khang.**
 - **Ms. Huyền.**
 - **Ms. Lâm Anh.**
