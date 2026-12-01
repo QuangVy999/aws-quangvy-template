@@ -18,17 +18,19 @@ pre: " <b> 4.2. </b> "
 
 ## 2. List of Speakers
 
-- **Khang.**
-- **Huyền.**
-- **Lâm Anh.**
-- **Bảo.**
-- **Thương.**
+- ## 2. List of Speakers
+
+- **Ms. Khang.**
+- **Ms. Huyền.**
+- **Ms. Lâm Anh.**
+- **Mr. Bảo.**
+- **Mr. Thương.**
 
 ## 3. Key Knowledge Gained
 
 ### Session 1: From Prototype to Production
 
-**Speaker:** **Khang**
+**Speaker:** **Ms. Khang**
 
 - Introduced AI models and the steps involved in building AI Agents.
 - Shared the process of developing AI Agents from the prototype stage to deployment in a production environment.
@@ -36,7 +38,7 @@ pre: " <b> 4.2. </b> "
 
 ### Session 2: Barriers and Risk Management in AI Product Development
 
-**Speaker:** **Huyền**
+**Speaker:** **Ms. Huyền**
 
 - Continued Khang's presentation on the process of building and developing AI products.
 - Analyzed and classified the barriers encountered during product development.
@@ -44,7 +46,7 @@ pre: " <b> 4.2. </b> "
 
 ### Session 3: Exploring Amazon Bedrock AgentCore
 
-**Speaker:** **Lâm Anh**
+**Speaker:** **Ms. Lâm Anh**
 
 - Presented two main topics: the Duolingo Case Study and Amazon Bedrock AgentCore.
 - Explored the relationship between the Model, Agent Application, and Amazon Bedrock AgentCore in the process of building AI Agents.
@@ -57,7 +59,7 @@ pre: " <b> 4.2. </b> "
 
 ### Session 4: Amazon Bedrock AgentCore Capabilities
 
-**Speaker:** **Bảo**
+**Speaker:** **Mr. Bảo**
 
 - Analyzed 4 of the 12 AgentCore capabilities introduced during the session, including Identity, Gateway, Memory, and Observability.
 - **Identity:** Explored identity management capabilities for AI Agents.
@@ -67,7 +69,7 @@ pre: " <b> 4.2. </b> "
 
 ### Session 5: AI Agent Demonstration
 
-**Speaker:** **Thương**
+**Speaker:** **Mr. Thương**
 
 - Introduced the architecture diagram for building an AI Agent using Strands Agents.
 - Conducted a live AI Agent demonstration through questions related to issues occurring in Microsoft Outlook and Microsoft Teams.
