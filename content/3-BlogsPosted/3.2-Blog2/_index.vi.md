@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 3.2. </b> "
 ---
 
-# Tìm hiểu Amazon Cognito và ứng dụng xác thực người dùng trong dự án Cloud Library Management System
+# Tìm hiểu Amazon Cognito <br> Ứng dụng xác thực người dùng trong dự án Cloud Library Management System
 
 ## 1. Tổng quan về Amazon Cognito
 

@@ -18,19 +18,18 @@ pre: " <b> 1.9. </b> "
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 2 | - Phân tích yêu cầu của dự án Cloud Library. <br> - Tìm hiểu và lựa chọn các dịch vụ AWS phù hợp với kiến trúc Serverless. | 16/11/2026 | 16/11/2026 | [Cloud Library](https://drive.google.com/drive/folders/1VDQeDAiaAYQBBhHDnUk2l30euKb1CAEl) |
-| 3 | - Thiết kế sơ đồ kiến trúc tổng thể của Cloud Library. <br> - Xác định luồng triển khai và cách các dịch vụ trong hệ thống tương tác với nhau. | 17/11/2026 | 17/11/2026 |[Cloud Library](https://drive.google.com/drive/folders/1VDQeDAiaAYQBBhHDnUk2l30euKb1CAEl) |
-| 4 | - Xây dựng cấu hình hạ tầng bằng AWS CloudFormation. <br> - Thiết lập quyền IAM và chuẩn bị kịch bản tự động hóa triển khai. | 18/11/2026 | 18/11/2026 | [Cloud Library](https://drive.google.com/drive/folders/1VDQeDAiaAYQBBhHDnUk2l30euKb1CAEl)  |
-| 5 | - Triển khai hệ thống bằng AWS CLI và Node.js. <br> - Phối hợp tích hợp Frontend, Backend, kiểm tra hoạt động và xử lý các lỗi phát sinh. | 19/11/2026 | 19/11/2026 | [Cloud Library](https://drive.google.com/drive/folders/1VDQeDAiaAYQBBhHDnUk2l30euKb1CAEl)  |
-| 6 | - Viết nhật ký thực tập Tuần 9. <br> - Cập nhật Worklog Tuần 9 và nội dung sự kiện Tuần 8 lên website báo cáo. | 20/11/2026 | 20/11/2026 | [GitHub](https://github.com/QuangVy999/aws-quangvy-template)  |
-| 7 | - Tham gia sự kiện Student Community Day. <br> - Nghe chia sẻ kiến thức về Network Security trên nền tảng Cloud. | 21/11/2026 | 21/11/2026 |[Event](https://aws-quangvy-template.vercel.app/4-eventparticipated/)|
+| 2 | - Phân tích yêu cầu dự án Cloud Library và xác định các dịch vụ AWS phù hợp với kiến trúc serverless. | 16/11/2026 | 16/11/2026 | [Cloud Library](https://drive.google.com/drive/folders/1VDQeDAiaAYQBBhHDnUk2l30euKb1CAEl) |
+| 3 | - Thiết kế sơ đồ kiến trúc tổng thể Cloud Library. <br> - Xác định luồng hoạt động và cách các dịch vụ tương tác với nhau trong hệ thống. | 17/11/2026 | 17/11/2026 |[Draw.io](https://app.diagrams.net/#HQuangVy999%2FDevops-%2Fmain%2FFinal.drawio#%7B%22pageId%22%3A%22OKYg2ldKFLJnevSTEZFQ%22%7D) |
+| 4 | - Xây dựng cấu hình hạ tầng bằng AWS CloudFormation, thiết lập quyền IAM và chuẩn bị kịch bản tự động hóa triển khai. | 18/11/2026 | 18/11/2026 | [Cloud Library](https://drive.google.com/drive/folders/1VDQeDAiaAYQBBhHDnUk2l30euKb1CAEl)  |
+| 5 | - Triển khai hệ thống bằng AWS CLI và Node.js. <br> - Phối hợp với nhóm tích hợp frontend, backend, kiểm tra hoạt động và xử lý lỗi phát sinh. | 19/11/2026 | 19/11/2026 | [Cloud Library](https://drive.google.com/drive/folders/1VDQeDAiaAYQBBhHDnUk2l30euKb1CAEl)  |
+| 6 |  - Tổng hợp lại các nội dung đã học ở Tuần 9 và sự kiện ở Tuần 8 cập nhật lên website gồm: <br> + Phân tích và xác định dự án CLoud Library. <br> + Vẽ sơ đồ kiến trúc hệ thống CLoud Library. <br> + Cấu hình hạ tầng để đưa lên AWS CLoudFormation. <br> + Triển khai hệ hạ tầng bằng AWS CLI và Node.js. | 20/11/2026 | 20/11/2026 | [GitHub](https://github.com/QuangVy999/aws-quangvy-template) |
+| 7 | - Tham gia Student Community Day và nghe chia sẻ về bảo mật mạng trên nền tảng điện toán đám mây. | 21/11/2026 | 21/11/2026 |[Event](https://aws-quangvy-template.vercel.app/vi/4-eventparticipated/4.3-event3/)|
 
-### * Kiến thức đã được tiếp thu ở Tuần 9:
+### * Kết quả đạt được của Tuần 9:
 
-* Hiểu cách lựa chọn các dịch vụ AWS dựa trên yêu cầu của dự án.
-* Biết cách thiết kế sơ đồ kiến trúc cho ứng dụng Serverless.
-* Có thêm kinh nghiệm sử dụng CloudFormation để triển khai hạ tầng.
-* Hiểu rõ hơn về cách phân quyền giữa các dịch vụ AWS bằng IAM.
-* Có thêm kinh nghiệm triển khai, tích hợp và xử lý lỗi trong quá trình làm dự án.
-* Cải thiện kỹ năng trao đổi và làm việc nhóm.
-* Học hỏi thêm kiến thức về bảo mật mạng trên nền tảng Cloud thông qua sự kiện Student Community Day.
+* Đã phân tích yêu cầu và lựa chọn các dịch vụ AWS phù hợp với dự án Cloud Library theo kiến trúc serverless.
+* Đã thiết kế sơ đồ kiến trúc tổng thể và xác định luồng tương tác giữa các thành phần của hệ thống.
+* Đã xây dựng cấu hình hạ tầng bằng AWS CloudFormation, thiết lập quyền IAM và chuẩn bị kịch bản tự động hóa triển khai.
+* Tham gia triển khai hệ thống bằng AWS CLI và Node.js, phối hợp tích hợp frontend, backend, kiểm tra và xử lý các lỗi phát sinh.
+* Qua quá trình làm dự án, có thêm kinh nghiệm phân chia công việc và phối hợp với các thành viên trong nhóm.
+* Tiếp thu thêm kiến thức về bảo mật mạng trên nền tảng Cloud thông qua Sự Kiện Student Community Day.

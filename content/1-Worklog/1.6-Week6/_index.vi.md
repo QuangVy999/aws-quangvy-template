@@ -17,17 +17,17 @@ pre: " <b> 1.6. </b> "
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 2 | - Tìm hiểu cơ chế CDN và lưu trữ bộ nhớ đệm tại Edge Location. <br> - Học cách cấu hình CloudFront Distribution, trang lỗi tùy chỉnh, Origin Group, Response Headers và Cache Behavior. <br> - Tìm hiểu Lambda@Edge. | 26/10/2026 | 26/10/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com) |
-| 3 | - Tìm hiểu AWS Managed Microsoft AD, mô hình trách nhiệm chia sẻ và các nhóm quyền quản trị. <br> - Học cách cấu hình EC2 tự động tham gia Domain và kiểm tra kết nối giữa các máy chủ. | 27/10/2026 | 27/10/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com) |
-| 4 | - Tìm hiểu AWS VM Import/Export. <br> - Học cách chuẩn bị máy ảo trên VMware Workstation, sử dụng AWS CLI và Amazon S3 để di chuyển máy ảo giữa On-premises và AWS. | 28/10/2026 | 28/10/2026 |  [The First Cloud Journey](https://cloudjourney.awsfcaj.com) |
-| 5 | - Tìm hiểu AWS Lambda để tối ưu chi phí EC2. <br> - Học cách gắn Tag, tạo IAM Role và viết Lambda Function bằng Python để tự động khởi động, dừng EC2 theo lịch trình. <br> - Tìm hiểu cách gửi thông báo trạng thái EC2 qua Slack. | 29/10/2026 | 29/10/2026 |  [The First Cloud Journey](https://cloudjourney.awsfcaj.com) |
-| 6 | - Viết nhật ký thực tập Tuần 6. <br> - Cập nhật Worklog Tuần 6 và nội dung sự kiện Tuần 5 lên website báo cáo. | 30/10/2026 | 30/10/2026 | [GitHub](https://github.com/QuangVy999/aws-quangvy-template) |
+| 2 | - Tìm hiểu về CloudFront nâng cao với Lambda@Edge và thao tác chuẩn bị các bước gồm: <br> + Tạo VPC, EC2, S3. <br> + Tạo CloudFront distribution. <br> + Trang lỗi tùy chỉnh. <br> + Tạo Origin Group. <br> + Response Headers. <br> + Tạo cache behavior. <br> + Tạo Lambda@Edge Function và triển khai đến CloudFront. <br> - Tìm hiểu cơ chế CDN, bộ nhớ đệm tại edge location và Lambda@Edge. | 26/10/2026 | 26/10/2026 | [CloudFront and <br> Lambda@Edge](https://000130.awsfcaj.com/) |
+| 3 | - Tìm hiểu mô hình trách nhiệm chia sẻ và các nhóm quyền quản trị trong AWS Managed Microsoft AD. <br> - Thực hành cấu hình EC2 tham gia domain và kiểm tra kết nối giữa các máy chủ. | 27/10/2026 | 27/10/2026 | [ AWS Managed Microsoft AD](https://000095.awsfcaj.com/) |
+| 4 | - Thực hành chuẩn bị máy ảo bằng VMware Workstation. <br> - Tìm hiểu và thực hành quy trình VM Import/Export với AWS CLI và Amazon S3. | 28/10/2026 | 28/10/2026 |  [AWS VM Import/Export](https://000014.awsfcaj.com/) |
+| 5 | - Thực hành gắn tag cho EC2, tạo IAM Role và viết hàm Lambda bằng Python để khởi động, dừng EC2 theo lịch trình. <br> - Tìm hiểu cách gửi thông báo trạng thái qua Slack. | 29/10/2026 | 29/10/2026 |  [ AWS Lambda](https://000022.awsfcaj.com/) |
+| 6 | - Tổng hợp lại các nội dung đã học ở Tuần 6 và sự kiện ở Tuần 5 cập nhật lên website gồm: <br> + CloudFront and Lambda@Edge <br> + AWS Managed Microsoft AD <br> + AWS VM Import/Export <br> + AWS Lambda  | 30/10/2026 | 30/10/2026 | [GitHub](https://github.com/QuangVy999/aws-quangvy-template) |
 
-### * Kiến thức đã được tiếp thu ở Tuần 6:
+### * Kết quả đạt được của Tuần 6:
 
-* Hiểu rõ hơn về cơ chế phân phối nội dung và bộ nhớ đệm của CloudFront.
-* Biết thêm các tính năng của CloudFront và công dụng của Lambda@Edge.
-* Hiểu cách triển khai Active Directory trên AWS và kết nối các máy chủ EC2 trong cùng Domain.
-* Nắm được quy trình di chuyển máy ảo giữa môi trường On-premises và AWS.
-* Biết cách sử dụng AWS Lambda để tự động khởi động và dừng EC2.
-* Hiểu thêm cách tự động hóa công việc và tiết kiệm chi phí vận hành trên AWS.
+* Thực hành cấu hình CloudFront distribution, origin group, cache behavior, response headers và trang lỗi tùy chỉnh; hiểu rõ hơn cách lưu nội dung vào bộ nhớ đệm tại edge location.
+* Làm quen với cách sử dụng Lambda@Edge trong quá trình phân phối nội dung của CloudFront.
+* Thực hành cấu hình EC2 tham gia domain của AWS Managed Microsoft AD và kiểm tra kết nối giữa các máy chủ.
+* Thực hành chuẩn bị máy ảo trên VMware Workstation và các bước Import/Export với AWS CLI, Amazon S3.
+* Thực hành tạo IAM Role, gắn tag và viết hàm Lambda bằng Python để tự động khởi động, dừng EC2 theo lịch; tìm hiểu cách thông báo trạng thái qua Slack.
+* Qua bài thực hành Lambda, hiểu thêm cách tự động hóa tác vụ vận hành nhằm hạn chế chi phí không cần thiết.

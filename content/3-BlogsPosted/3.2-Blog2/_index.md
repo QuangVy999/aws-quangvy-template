@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 3.2. </b> "
 ---
 
-# Exploring Amazon Cognito and Its Application in User Authentication for the Cloud Library Management System
+# Exploring Amazon Cognito and Its Application in User Authentication for the <br> Cloud Library Management System
 
 ## 1. Overview of Amazon Cognito
 

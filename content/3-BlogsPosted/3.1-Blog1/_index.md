@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 3.1. </b> "
 ---
 
-# Exploring Amazon S3 and Its Application in Storing Documents and Book Images in the Cloud Library Management System
+# Exploring Amazon S3 and Its Application in Storing Documents and Book Images in the <br> Cloud Library Management System
 
 ## 1. Overview of Amazon S3
 

@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 3.1. </b> "
 ---
 
-# Tìm hiểu Amazon S3 và ứng dụng lưu trữ tài liệu, hình ảnh sách trong Cloud Library Management System
+# Tìm hiểu Amazon S3 <br> ứng dụng lưu trữ tài liệu, hình ảnh sách trong <br> Cloud Library Management System
 
 ## 1. Tổng quan về Amazon S3
 

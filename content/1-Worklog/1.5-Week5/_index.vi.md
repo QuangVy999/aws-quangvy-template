@@ -18,18 +18,17 @@ pre: " <b> 1.5. </b> "
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 2 | - Tìm hiểu cách cài đặt, cấu hình và sử dụng AWS CLI. <br> - Học cách quản lý tài nguyên S3, SNS, IAM, VPC và EC2 bằng dòng lệnh. <br> - Tìm hiểu cách xử lý lỗi và dọn dẹp tài nguyên. | 19/10/2026 | 19/10/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com) |
-| 3 | - Tìm hiểu Amazon DynamoDB, Table, Item, Attribute, Partition Key và Sort Key. <br> - Học cách tạo bảng, thêm, sửa, truy vấn và xóa dữ liệu bằng AWS Console, AWS CLI và Boto3. | 20/10/2026 | 20/10/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com) |
-| 4 | - Tìm hiểu Amazon ElastiCache for Redis, Subnet Group và hai chế độ Cluster Mode Enabled, Disabled. <br> - Tìm hiểu cách kết nối Node, đọc và ghi dữ liệu String, Hash, Stream và Pub/Sub trên Redis. | 21/10/2026 | 21/10/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com) |
-| 5 | - Tìm hiểu Amazon CloudFront. <br> - Học cách tạo S3 Bucket, tải lên tệp HTML và cấu hình CloudFront để triển khai website tĩnh. | 22/10/2026 | 22/10/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com)|
-| 6 | - Viết nhật ký thực tập Tuần 5. <br> - Cập nhật Worklog Tuần 5 lên website báo cáo. | 23/10/2026 | 23/10/2026 | [GitHub](https://github.com/QuangVy999/aws-quangvy-template) |
-| 7 | - Tham gia sự kiện Meetup. <br> - Giao lưu, học hỏi kiến thức và kinh nghiệm thực tế từ các anh chị diễn giả. | 24/10/2026 | 24/10/2026 | [Event](https://aws-quangvy-template.vercel.app/4-eventparticipated/) |
+| 2 | - Thực hành cài đặt, cấu hình và sử dụng AWS CLI để kiểm tra, tạo và quản lý tài nguyên gồm: <br> + Amazon S3. <br> + Amazon SNS. <br> + AWS IAM. <br> + Amazon VPC. <br> + Amazon EC2. <br> - Tìm hiểu cách xử lý lỗi và dọn dẹp tài nguyên. | 19/10/2026 | 19/10/2026 | [AWS CLI](https://000011.awsfcaj.com/) |
+| 3 | - Thực hành tạo bảng DynamoDB, xác định partition key và sort key. <br> - Thực hành thêm, cập nhật, truy vấn và xóa dữ liệu bằng: <br> + AWS Console. <br> + AWS CLI. <br> + Python (Boto3). | 20/10/2026 | 20/10/2026 | [Amazon DynamoDB](https://000060.awsfcaj.com/) |
+| 4 | - Thực hành cấu hình subnet group và tìm hiểu hai chế độ cluster mode enabled, disabled của ElastiCache. <br> - Thực hành kết nối node và các thao tác với String, Hash, Stream, Publish và Subcribe. | 21/10/2026 | 21/10/2026 | [Amazon ElastiCache](https://000061.awsfcaj.com/) |
+| 5 | - Thực hành tạo S3 bucket, tải lên tệp HTML và cấu hình CloudFront để phân phối nội dung website tĩnh. | 22/10/2026 | 22/10/2026 | [Amazon CloudFront](https://000094.awsfcaj.com/)|
+| 6 | - Tổng hợp lại các nội dung đã học ở Tuần 5 và cập nhật lên website gồm: <br> + AWS CLI. <br> + Amazon DynamoDB. <br> + Amazon ElastiCache. <br> + Amazon CloudFront. | 23/10/2026 | 23/10/2026 | [GitHub](https://github.com/QuangVy999/aws-quangvy-template) |
+| 7 | - Tham gia Meetup, nghe các anh chị diễn giả chia sẻ kiến thức và kinh nghiệm làm việc thực tế. | 24/10/2026 | 24/10/2026 | [Event](https://aws-quangvy-template.vercel.app/vi/4-eventparticipated/4.1-event1/) |
 
-### * Kiến thức đã được tiếp thu ở Tuần 5:
+### * Kết quả đạt được của Tuần 5:
 
-* Biết thêm các câu lệnh AWS CLI để quản lý tài nguyên AWS.
-* Hiểu cách tổ chức và lưu trữ dữ liệu trong Amazon DynamoDB.
-* Biết cách sử dụng Boto3 để tương tác với DynamoDB.
-* Hiểu công dụng của bộ nhớ đệm Redis và cách cấu hình ElastiCache Cluster.
-* Biết cách kết hợp Amazon S3 với CloudFront để triển khai và tăng tốc độ truy cập website.
-* Học hỏi thêm kiến thức và kinh nghiệm thực tế thông qua buổi Meetup.
+* Thực hành sử dụng AWS CLI để kiểm tra, khởi tạo và quản lý các tài nguyên AWS; hiểu thêm tầm quan trọng của việc dọn dẹp tài nguyên sau khi sử dụng.
+* Thực hành tạo bảng DynamoDB với partition key, sort key và thực hiện các thao tác thêm, sửa, truy vấn, xóa dữ liệu bằng Console, CLI và Boto3.
+* Thực hành cấu hình ElastiCache for Redis, kết nối node và thao tác với String, Hash, Stream, Pub/Sub; hiểu thêm sự khác nhau giữa hai chế độ cluster mode.
+* Thực hành tạo S3 bucket, tải tệp HTML và cấu hình CloudFront để triển khai website tĩnh.
+* Thông qua Meetup, có thêm góc nhìn về cách vận dụng kiến thức công nghệ vào công việc thực tế.

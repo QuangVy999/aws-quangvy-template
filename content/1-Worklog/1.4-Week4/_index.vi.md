@@ -17,16 +17,16 @@ pre: " <b> 1.4. </b> "
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 2 | - Tìm hiểu Amazon Lightsail Containers. <br> - Triển khai Nginx từ Container Image công khai. <br> - Tìm hiểu cách tạo Docker Image trên AWS CloudShell và đẩy lên Lightsail. | 12/10/2026 | 12/10/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com) |
-| 3 | - Tìm hiểu EC2 Auto Scaling Group và Elastic Load Balancing. <br> - Học cách tạo Launch Template, cấu hình Load Balancer và Auto Scaling Group. | 13/10/2026 | 13/10/2026 |[The First Cloud Journey](https://cloudjourney.awsfcaj.com) |
-| 4 | - Lên văn phòng thực tập. <br> - Tìm hiểu Amazon CloudWatch, CloudWatch Metrics, Logs và Agent để theo dõi hoạt động của EC2. | 14/10/2026 | 14/10/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com) |
-| 5 | - Tìm hiểu Amazon Route 53 và Hybrid DNS. <br> - Tìm hiểu Inbound Endpoint, Outbound Endpoint và Resolver Rules. <br> - Tìm hiểu cách kết nối RDGW, triển khai Microsoft AD và thiết lập DNS. | 15/10/2026 | 15/10/2026 |[The First Cloud Journey](https://cloudjourney.awsfcaj.com)|
-| 6 | - Viết nhật ký thực tập Tuần 4. <br> - Cập nhật Worklog Tuần 4 lên website báo cáo. | 16/10/2026 | 16/10/2026 |[GitHub](https://github.com/QuangVy999/aws-quangvy-template) |
+| 2 | - Thực hành triển khai Nginx từ container image công khai trên Amazon Lightsail Containers. <br> - Tìm hiểu cách xây dựng Docker image bằng CloudShell và đẩy image lên Lightsail. | 12/10/2026 | 12/10/2026 | [Amazon Lightsail <br> Containers](https://000046.awsfcaj.com/) |
+| 3 | - Thực hành tạo Launch Template và Auto Scaling Group cho EC2. <br> - Cấu hình Load Balancer và tìm hiểu cơ chế tăng, giảm số lượng máy chủ. | 13/10/2026 | 13/10/2026 |[ EC2 Auto Scaling](https://000006.awsfcaj.com/) |
+| 4 | - Lên văn phòng thực tập. <br> - Thực hành theo dõi các chỉ số, nhật ký của EC2 bằng: <br> + CloudWatch Metrics. <br> + CloudWatch Logs. <br> + CloudWatch Agent. | 14/10/2026 | 14/10/2026 | [Amazon CloudWatch](https://000008.awsfcaj.com/) |
+| 5 | - Tìm hiểu cách xây dựng Hybrid DNS với Amazon Route 53. <br> - Thực hành theo hướng dẫn cấu hình : <br> + Inbound Endpoint. <br> + Outbound Endpoint. <br> + Resolver Rules. <br> - Tìm hiểu thao tác kết nối RDGW, Microsoft AD và thiết lập    DNS. | 15/10/2026 | 15/10/2026 |[Amazon Route 53](https://000010.awsfcaj.com/)|
+| 6 | - Tổng hợp lại các nội dung đã học ở Tuần 4 và cập nhật lên website gồm: <br> + Amazon Lightsail. <br> + EC2 Auto Scaling. <br> + Amazon CloudWatch. <br> + Amazon Route 53. | 16/10/2026 | 16/10/2026 |[GitHub](https://github.com/QuangVy999/aws-quangvy-template) |
 
-### * Kiến thức đã được tiếp thu ở Tuần 4:
+### * Kết quả đạt được của Tuần 4:
 
-* Biết cách triển khai ứng dụng dưới dạng Docker Container trên Amazon Lightsail.
-* Hiểu cách Auto Scaling Group tự động tăng hoặc giảm số lượng máy chủ EC2.
-* Hiểu vai trò của Load Balancer trong việc phân phối lưu lượng truy cập.
-* Biết cách theo dõi các chỉ số và nhật ký hoạt động của EC2 bằng CloudWatch.
-* Hiểu thêm về Amazon Route 53 và cách kết nối hệ thống DNS On-premises với DNS trên AWS.
+* Đã thực hành triển khai Nginx dưới dạng container trên Lightsail; làm quen với quy trình xây dựng và đẩy Docker image từ CloudShell.
+* Thực hành tạo Launch Template, Auto Scaling Group và cấu hình Load Balancer để tìm hiểu cách mở rộng và phân phối lưu lượng giữa các EC2.
+* Thực hành sử dụng CloudWatch Metrics, Logs và Agent để theo dõi chỉ số và nhật ký hoạt động của EC2.
+* Làm quen với các bước xây dựng Hybrid DNS bằng Route 53 Resolver, cấu hình các endpoint và quy tắc phân giải DNS.
+* Nắm được cách kết nối RDGW và vai trò của Microsoft AD trong bài thực hành tích hợp hệ thống DNS.

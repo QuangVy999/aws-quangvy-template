@@ -17,17 +17,16 @@ pre: " <b> 1.7. </b> "
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 2 | - Tìm hiểu về Grafana và Amazon CloudWatch. <br> - Học cách cài đặt Grafana trên EC2 Linux, cấu hình IAM Role, kết nối CloudWatch và tạo Dashboard để giám sát tài nguyên. | 03/11/2026 | 03/11/2026 |[The First Cloud Journey](https://cloudjourney.awsfcaj.com) |
-| 3 | - Làm quen với Kiro IDE, Kiro Specs, Agent Steering và Agent Hooks. <br> - Tìm hiểu cách xây dựng ứng dụng Todo List theo phương pháp SDD. <br> - Làm quen với Kiro CLI. | 04/11/2026 | 04/11/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com)  |
-| 4 | - Tìm hiểu Tags và AWS Resource Groups. <br> - Học cách thêm, xóa, lọc tài nguyên theo Tag bằng AWS Console và AWS CLI. <br> - Tìm hiểu cách tạo Resource Group dựa trên Tag. | 05/11/2026 | 05/11/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com)  |
-| 5 | - Tìm hiểu cách quản lý quyền truy cập EC2 dựa trên Resource Tags. <br> - Học cách tạo IAM User, Policy, Role và thiết lập điều kiện phân quyền theo Tag và Region. | 06/11/2026 | 06/11/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com) |
-| 6 | - Viết nhật ký thực tập Tuần 7. <br> - Cập nhật Worklog Tuần 7 lên website báo cáo. | 07/11/2026 | 07/11/2026 | [GitHub](https://github.com/QuangVy999/aws-quangvy-template)  |
+| 2 | - Tìm hiểu nâng cao giám sát về CloudWatch và Grafana. <br> - Thực hành các bước chuẩn bị bao gồm: <br> + Cấu hình VPC, EC2. <br> + Cài đặt Grafana trên EC2 Linux. <br> + Cấu hình IAM Role và kết nối CloudWatch làm nguồn dữ liệu. <br> + Tạo dashboard để theo dõi các chỉ số tài nguyên. | 02/11/2026 | 02/11/2026 |[CloudWatch and Grafana](https://000029.awsfcaj.com/) |
+| 3 | - Làm quen với Kiro IDE, Kiro Specs, Agent Steering và Agent Hooks. <br> - Thực hành xây dựng ứng dụng Todo List theo phương pháp SDD và làm quen với các lệnh Kiro CLI. | 03/11/2026 | 03/11/2026 | [CloudWatch Advanced ](https://000036.awsfcaj.com/)  |
+| 4 | - Thực hành thêm, xóa và lọc tài nguyên theo tag bằng AWS Management Console và AWS CLI. <br> - Tìm hiểu cách tạo Resource Group để quản lý các tài nguyên có chung tag. | 04/11/2026 | 04/11/2026 | [Tags and Resource Groups](https://000027.awsfcaj.com/)  |
+| 5 | - Tìm hiểu về quản lý truy cập tài nguyên EC2 bằng AWS IAM <br> - Thực hành tạo các bước gồm: <br> + Tạo IAM User. <br> + Tạo IAM Policy. <br> + Tạo IAM Role <br> => Để thiết lập quyền truy cập EC2 theo resource tag và AWS Region. <br> - Tìm hiểu cách áp dụng nguyên tắc cấp quyền tối thiểu. | 05/11/2026 | 05/11/2026 | [IAM and Resource Tags](https://000028.awsfcaj.com/) |
+| 6 | - Tổng hợp lại các nội dung đã học ở Tuần 7 và cập nhật lên website gồm: <br> + CloudWatch and Grafana. <br> + CloudWatch Advanced về Kiro. <br> + Tags and Resource Groups. <br> + IAM and Resource Tags. | 06/11/2026 | 06/11/2026 | [GitHub](https://github.com/QuangVy999/aws-quangvy-template)  |
 
-### * Kiến thức đã được tiếp thu ở Tuần 7:
+### * Kết quả đạt được của Tuần 7:
 
-* Biết cách kết hợp Grafana với CloudWatch để theo dõi hoạt động của tài nguyên AWS.
-* Hiểu cách sử dụng Kiro IDE để phát triển ứng dụng dựa trên đặc tả.
-* Làm quen với Kiro CLI và các câu lệnh cơ bản.
-* Biết cách sử dụng Tags và Resource Groups để quản lý tài nguyên.
-* Hiểu cách phân quyền truy cập EC2 dựa trên Tag và Region.
-* Hiểu thêm về nguyên tắc cấp quyền tối thiểu trong AWS IAM.
+* Thực hành cài đặt Grafana trên EC2 Linux, kết nối CloudWatch và tạo dashboard để theo dõi các chỉ số tài nguyên AWS.
+* Thực hành xây dựng ứng dụng Todo List bằng Kiro IDE theo các bước xác định yêu cầu, thiết kế và thực hiện nhiệm vụ trong phương pháp SDD.
+* Làm quen với Kiro Specs, Agent Steering, Agent Hooks và các câu lệnh cơ bản của Kiro CLI.
+* Thực hành gắn tag, lọc tài nguyên và làm quen với cách tạo AWS Resource Group dựa trên tag để quản lý tập trung.
+* Thực hành xây dựng IAM Policy có điều kiện theo tag và Region để giới hạn quyền truy cập EC2, qua đó hiểu rõ hơn nguyên tắc cấp quyền tối thiểu.

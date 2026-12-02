@@ -18,18 +18,17 @@ pre: " <b> 1.1. </b> "
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 2 | - Làm quen với môi trường thực tập. <br> - Đọc nội quy, tìm hiểu cách check in, check out và đăng ký lên văn phòng trên FCAJ Portal. <br> - Tìm hiểu Cloud Computing và lộ trình học tập. | 21/09/2026 | 21/09/2026 | [FCAJ Notebook](https://hcm-rules.awsfcaj.com) <br>[The First Cloud Journey](https://cloudjourney.awsfcaj.com) |
-| 3 | - Tạo tài khoản AWS Free Tier. <br> - Làm quen với giao diện AWS Console. <br> - Thực hiện 5 nhiệm vụ để nhận 100 Credits. | 22/09/2026 | 22/09/2026 |  [The First Cloud Journey](https://cloudjourney.awsfcaj.com)|
-| 4 | - Tìm hiểu cách bảo mật tài khoản AWS. <br> - Thực hành thiết lập Virtual MFA. | 23/09/2026 | 23/09/2026 |  [The First Cloud Journey](https://cloudjourney.awsfcaj.com) |
-| 5 | - Tìm hiểu AWS Budgets và cách đặt cảnh báo ngân sách. <br> - Tìm hiểu AWS Support và cách gửi yêu cầu hỗ trợ khi gặp sự cố. | 24/09/2026 | 24/09/2026 |  [The First Cloud Journey](https://cloudjourney.awsfcaj.com)|
-| 6 | - Viết nhật ký thực tập Tuần 1. <br> - Lấy mẫu Workshop từ GitHub để xây dựng website Worklog Tuần 1. | 25/09/2026 | 25/09/2026 | [GitHub](https://github.com/QuangVy999/aws-quangvy-template) |
+| 2 | - Lên văn phòng làm quen với môi trường thực tập và đọc nội quy. <br> - Tìm hiểu cách check-in, check-out, đăng ký lên văn phòng trên FCAJ Portal và xem qua lộ trình học Cloud Computing. | 21/09/2026 | 21/09/2026 | [FCAJ Notebook](https://hcm-rules.awsfcaj.com) <br>[AWS Account](https://000001.awsfcaj.com/) |
+| 3 | - Tạo tài khoản AWS Free Tier và làm quen với AWS Management Console. <br> - Thực hiện 5 nhiệm vụ theo hướng dẫn để nhận 100 credits phục vụ học tập. | 22/09/2026 | 22/09/2026 |  [AWS Account](https://000001.awsfcaj.com/)|
+| 4 | - Tìm hiểu các thiết lập bảo mật của tài khoản AWS. <br> - Thực hành cấu hình Virtual MFA để tăng cường bảo mật khi đăng nhập. | 23/09/2026 | 23/09/2026 |  [AWS Account](https://000001.awsfcaj.com/) |
+| 5 | - Tìm hiểu về các loại Budgets trong AWS Budgets. <br> - Thực hành thiết lập cảnh báo ngân sách với AWS Budgets. <br> - Tìm hiểu các gói AWS Support và cách gửi yêu cầu hỗ trợ khi gặp sự cố. | 24/09/2026 | 24/09/2026 |  [AWS Budgets](https://000007.awsfcaj.com/) <br> [AWS Support](https://000009.awsfcaj.com/)|
+| 6 | - Sử dụng mẫu workshop trên GitHub để xây dựng website và cập nhật nội dung nhật ký Tuần 1. | 25/09/2026 | 25/09/2026 | [GitHub](https://github.com/QuangVy999/aws-quangvy-template) |
 
-### * Kiến thức đã được tiếp thu ở Tuần 1:
+### * Kết quả đạt được của Tuần 1:
 
-* Hiểu thêm về Cloud Computing và các dịch vụ cơ bản của AWS.
-* Làm quen với môi trường và nội quy thực tập của chương trình FCAJ.
-* Biết cách tạo tài khoản AWS Free Tier và sử dụng AWS Console.
-* Biết cách thiết lập MFA để bảo mật tài khoản.
-* Biết cách theo dõi chi phí và đặt cảnh báo ngân sách với AWS Budgets.
-* Hiểu công dụng của AWS Support và cách yêu cầu hỗ trợ.
-* Làm quen với việc xây dựng website báo cáo thực tập từ mẫu trên GitHub.
+* Đã tạo tài khoản AWS Free Tier, làm quen với giao diện quản lý dịch vụ và thực hiện các nhiệm vụ nhận credits theo hướng dẫn.
+* Thực hành thiết lập Virtual MFA cho tài khoản, qua đó hiểu thêm cách bảo vệ thông tin đăng nhập.
+* Thực hành tạo cảnh báo ngân sách với AWS Budgets để theo dõi chi phí trong quá trình học và sử dụng dịch vụ.
+* Nắm được cách tìm thông tin hỗ trợ và gửi yêu cầu qua AWS Support khi cần.
+* Đã sử dụng mẫu workshop trên GitHub để xây dựng website và cập nhật nhật ký thực tập tuần đầu tiên.
+* Nắm được nội quy, cách đăng ký lên văn phòng và lộ trình học của chương trình FCAJ.
