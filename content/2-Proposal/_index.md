@@ -8,188 +8,190 @@ pre: " <b> 2. </b> "
 
 # Cloud Library Management System
 
-## Proposal: An AWS-Based Library Management and Online Reading Platform
+## Proposal for an AWS-Based Library Management and Online Reading System
 
 ### 1. Executive Summary
 
-Cloud Library Management System is a group project developed during the First Cloud AI Journey (FCAJ) internship. It aims to combine physical-book management with an online reading platform. Readers can discover and read books, while authors, librarians and administrators can perform appropriate library workflows.
+Cloud Library Management System is a group project proposed and developed during the First Cloud AI Journey (FCAJ) internship program. The system aims to combine physical book management with a digital library, allowing readers to search for and read books on the website while providing operational tools for authors, librarians, and administrators.
 
-The group began discussing the topic in early October 2026. My primary responsibility was data design and management, including defining data requirements, preparing and verifying book records, experimenting with local storage, and organizing business records in Amazon DynamoDB. I also contributed to integrating AWS storage and authentication services (Amazon S3 and Amazon Cognito), merging source code, testing, troubleshooting, and updating the Cloud Library deployment. Other members led specialized frontend, backend, testing, deployment and AI work; system integration was a collaborative team effort.
+The project topic was discussed by the team in early October 2026. Within my assigned responsibilities, I was primarily responsible for data design and management, including identifying requirements, preparing and verifying book data, experimenting with local data storage, and organizing business data in Amazon DynamoDB. I also participated in integrating AWS storage and authentication services (Amazon S3 and Amazon Cognito), collaborating on source code integration, testing, troubleshooting, and updating the Cloud Library deployment. Other team members were responsible for specialized areas such as frontend, backend, testing, deployment, and the AI assistant. System integration was a collaborative effort by the entire team.
 
-The proposed application uses React/Vite, Node.js, Amazon Cognito, Amazon DynamoDB, and Amazon S3. The team also studies AWS CLI and CloudFormation for infrastructure deployment. As of 29 November 2026, the `final` release documents a public CloudFront website and the `cloud-library` CloudFormation stack is shown as `UPDATE_COMPLETE`. The team deployed its API through API Gateway and Lambda; Google Gemini uses a server-side key managed with AWS Secrets Manager. These are group integration outcomes, separate from my database-specific responsibility.
+The solution uses React/Vite for the frontend; Node.js for business logic; Amazon Cognito for user registration, email verification, and login; Amazon DynamoDB for business data; and Amazon S3 for digital content files. The team explored and used AWS CLI and CloudFormation as part of the deployment approach. In the `final` release (29 November 2026), the website had a publicly accessible CloudFront URL, and the `cloud-library` stack was recorded with the `UPDATE_COMPLETE` status. The API was deployed through API Gateway and Lambda, while the Google Gemini assistant's API key was managed on the server side using AWS Secrets Manager. These are the team's collective integration results rather than outcomes solely attributable to my individual database responsibilities.
 
-Team source code: [Cloud Library Management System, `final` branch](https://github.com/Tran-Tuyen-144/CloudLibraryManagementSystem/tree/final) · Website: [Cloud Library on CloudFront](https://d1l9tu0i42lvdu.cloudfront.net/). Database evidence is cross-checked against the `final` source and AWS data.
+Team source code: [Cloud Library Management System, `final` branch](https://github.com/Tran-Tuyen-144/CloudLibraryManagementSystem/tree/final) · Website: [Cloud Library on CloudFront](https://d1l9tu0i42lvdu.cloudfront.net/). The evidence of my database-related work was cross-checked against the data and source code in the `final` branch.
 
 ### 2. Problem Statement
 
 #### Current Problems
 
-Managing book titles, physical copies and loans in disconnected or manual systems can make it difficult to verify availability, process reader requests and keep records consistent. Online reading, favorites and author submissions also introduce different storage and access needs.
+When book titles, physical book copies, and borrowing and return transactions are managed across multiple locations, checking book availability, processing reader requests, and reconciling data can be time-consuming. The need for remote reading, saving favorite books, and receiving user-submitted works also requires the system to store different types of data.
 
-Reader, Author, Librarian and Administrator accounts have different responsibilities. Authentication, authorization, business data and digital file storage should be separated so the system remains understandable, testable and maintainable.
+In addition, readers, authors, librarians, and administrators have different access permissions. Without a clear separation between authentication, authorization, business data, and file storage, the development process becomes more difficult to test and maintain.
 
 #### The Solution
 
-Cloud Library proposes a web platform with four principal account roles: Reader, Author, Librarian and Administrator. Guests may browse public information. The proposed functions include:
+The team proposes the Cloud Library website with four main account roles: Reader, Author, Librarian, and Admin. Unauthenticated guests can access public content according to the system's policies. The proposed functional modules include:
 
-- Book discovery, category filtering, detail pages and author information.
-- Online reading in chapters or PDF, favorites and reading progress.
-- Physical-book loans, returns, reservations and renewals.
-- Author registration, draft submission, review and approved publication.
-- Catalog management, accounts, library policies and operational reporting.
-- Research into automated due-date reminders and a library information assistant.
+- Searching for books, filtering by category, and viewing book details and author information.
+- Reading online content by chapter or PDF, saving favorite books, and tracking reading progress.
+- Submitting borrowing requests, processing returns, making reservations, renewing physical books, and checking the availability of book copies.
+- Author registration, draft management, submission for review, and publication after approval.
+- Managing the catalog, user information, library policies, and operational reports.
+- Exploring automated due-date reminders and an assistant feature to support information searches.
 
-DynamoDB stores business records; S3 stores appropriately managed cover images, PDFs and chapter documents; Cognito authenticates users; backend logic enforces role permissions and business rules.
+Business data is stored in DynamoDB, while book cover images, PDFs, and chapter content are stored in Amazon S3 with appropriate storage configurations. Cognito authenticates user identities, while the application backend must verify permissions for each business operation.
 
 #### Benefits and Return on Investment (ROI)
 
-The expected benefits are simpler record reconciliation, better book discovery, structured data management and practical cloud engineering experience. No measured revenue or time-saving data are available to calculate ROI. Operating costs and benefits would require verified usage and testing evidence.
+The solution aims to reduce manual data reconciliation, improve search capabilities, organize data systematically, and strengthen the team's cloud service integration skills. As this is a practical learning project, there is currently no quantitative data on time savings or revenue to calculate ROI. The evaluation of costs and benefits will be based on operational data, testing scope, and actual traffic volume.
 
 ### 3. Solution Architecture
 
 #### System Architecture Diagram
 
-![Cloud Library architecture across AWS and Google Gemini](/images/5-Workshop/minh-chung-final/A01-architecture.png)
+![Cloud Library system architecture: AWS and Google Gemini](/images/5-Workshop/minh-chung-final/A01-architecture.png)
 
-*Cloud Library Management System architecture for the `final` branch.*
+*Cloud Library Management System architecture for the `final` release.*
 
-The diagram depicts the `final` deployment using CloudFront, frontend S3, API Gateway, Lambda, Cognito, DynamoDB, content S3, CloudWatch, Google Gemini and Secrets Manager. SES/EventBridge remains a conditional reminder-email integration without confirmed successful end-to-end delivery. Users interact with a React interface, authenticate using Cognito and submit business requests to the backend. The backend reads/writes DynamoDB records and accesses S3 objects as authorized. AWS CLI and CloudFormation support infrastructure deployment work.
+The diagram illustrates the deployment architecture of the `final` branch, including CloudFront, frontend S3, API Gateway, Lambda, Cognito, DynamoDB, content S3, CloudWatch, Google Gemini, and Secrets Manager. SES/EventBridge is part of a conditional due-date reminder workflow, and successful automated email delivery has not yet been confirmed. The basic workflow involves users interacting with the React interface, authenticating their accounts through Cognito, and calling APIs to process business operations. The backend uses DynamoDB to read and write data, combined with S3 when files need to be stored or retrieved. CloudFormation and AWS CLI support infrastructure deployment within the team's scope of work.
 
 #### AWS Services Used
 
-| Service | Cloud Library role | Evidence status |
+| Service | Role in Cloud Library | Evidence Status |
 | --- | --- | --- |
-| **Amazon DynamoDB** | Books, library settings, requests, accounts and business data | CloudLibraryWorkspace table and Items inspected |
-| **Amazon S3** | Covers, PDFs, uploads and chapter content | Configured; assets/ and chapters/ reviewed |
-| **Amazon Cognito** | User Pool, sign-up, verification and sign-in | Account workflows and User Pool checked |
-| **AWS IAM** | AWS resource access controls | Practiced; least-privilege settings require review |
-| **Amazon SES / EventBridge Scheduler** | Potential due-date email reminders | Researched; end-to-end automated delivery needs separate verification |
-| **AWS Lambda / API Gateway / CloudFront** | Backend execution, API access and HTTPS website delivery | `cloud-library` stack shown as `UPDATE_COMPLETE`; public CloudFront URL documented |
-| **AWS Secrets Manager / Google Gemini** | Protect server-side AI credentials and answer reader questions | 28 Nov notes document successful live assistant interactions |
-| **Amazon CloudWatch** | Lambda API logs and monitoring | AWS Console log group and events captured |
-| **AWS CLI / CloudFormation** | Resource management and infrastructure-as-code deployment | `cloud-library` stack update recorded in AWS Console |
+| **Amazon DynamoDB** | Stores book data, library status, requests, user information, and business data | The `CloudLibraryWorkspace` table was created and its items were inspected |
+| **Amazon S3** | Stores book cover images, PDFs, uploaded documents, and chapter content | Configured and explored the `assets/` and `chapters/` groups |
+| **Amazon Cognito** | Manages User Pools, user registration, email verification, and login | Account workflows and the User Pool were checked |
+| **AWS IAM** | Manages identities and access permissions for the team's AWS resources | Practiced; least-privilege permissions remain under review |
+| **Amazon SES / EventBridge Scheduler** | Proposed solution for sending book return due-date reminders by email | Researched; automated email delivery requires separate verification |
+| **AWS Lambda / API Gateway / CloudFront** | Executes backend logic, handles API requests, and delivers the website over HTTPS | The `cloud-library` stack was recorded with the `UPDATE_COMPLETE` status; the CloudFront website has a public URL |
+| **AWS Secrets Manager / Google Gemini** | Stores server-side API keys and answers readers' questions | Documentation dated 28 November records question-and-answer testing on the CloudFront website |
+| **Amazon CloudWatch** | Provides logging and monitoring for the Lambda API | Log groups and log events were recorded in the AWS Console |
+| **AWS CLI / CloudFormation** | Supports resource management and configuration-based infrastructure deployment | The `cloud-library` stack was updated and cross-checked in the AWS Console |
 
 #### Component Design
 
-- Frontend: React/Vite pages for discovery, online reading, favorites, author and administrative areas.
-- Identity: Cognito User Pool for registration, email confirmation and sign-in.
-- Backend: Node.js for validation, role checks and library operations.
-- Database: DynamoDB records supporting business access patterns.
-- Object storage: S3 objects accessed under suitable access policies.
-- Book content: Standard Ebooks editions and approved author-submitted materials.
+- Frontend: React/Vite displays the book catalog, reading area, favorites, management sections, and author sections.
+- Authentication: Cognito User Pool handles registration requests, email verification, and login.
+- Backend: Node.js processes book-related requests, account management, borrowing and returns, manuscripts, and authorization.
+- Database: DynamoDB stores structured data to support business queries.
+- Storage: S3 stores objects that are retrieved according to appropriate access policies.
+- Content sources: Standard Ebooks was selected by the team as a source of public-domain editions for the English-language book catalog, alongside works submitted by authors.
 
 #### Database Design with Amazon DynamoDB
 
-I prepared initial JSON book data and Node.js import scripts, then practiced CRUD with DynamoDB Local. On 11 November 2026, the team created `CloudLibraryWorkspace` in `ap-southeast-1` with string keys `PK` and `SK`.
+During the initial stage, I prepared sample data using JSON and Node.js, then experimented with CRUD operations using DynamoDB Local. On 11 November 2026, the team created the `CloudLibraryWorkspace` table in the `ap-southeast-1` Region, using string keys `PK` (Partition Key) and `SK` (Sort Key).
 
-On 29 November 2026, a Query in AWS Console with `PK = LIBRARY` and `SK` beginning with `books#` returned 16 book Items, including archived entries and Standard Ebooks editions. The `CloudLibraryWorkspace` table showed Active status, on-demand capacity, and an estimated 834 total Items. Its point-in-time recovery (PITR) was Off when captured; this table should not be described as having PITR enabled. Book Items use `PK = LIBRARY` and sort keys prefixed by `books#`, for example `books#aws-foundations`. This single-table approach can store several entity families in one table. Query patterns and consistency across loan/manuscript transitions require continued verification.
+On 29 November 2026, a Query in the AWS Console with `PK = LIBRARY` and a condition specifying that `SK` begins with `books#` returned 16 book items, including archived or hidden books, among which were titles from Standard Ebooks. The table had an Active status, On-demand capacity mode, and an estimated total of 834 items displayed in the console. Point-in-time recovery (PITR) for the `CloudLibraryWorkspace` table was Off at the time the screenshot was captured. Therefore, the table should not be described as having point-in-time recovery enabled. Book data belongs to the `PK = LIBRARY` key group, with sort keys prefixed by `books#`, such as `books#aws-foundations`. This organization allows different groups of items to be stored in the same table and queried using appropriate key pairs. Access patterns should continue to be reviewed, including the distinction between Query and Scan, as well as data consistency when updating borrowing and return transactions or changing manuscript statuses.
 
 ### 4. Technical Implementation
 
 #### Implementation Phases
 
-| Phase | Work | Diary reference |
+| Phase | Activities | Internship Journal Reference |
 | --- | --- | --- |
-| Project kickoff | Roles, requirements, books and responsibilities | 05–10 Oct 2026 |
-| Data design | JSON records, import scripts, accounts and business entities | 12–17 Oct |
-| Local experiments | DynamoDB Local CRUD and backend API discussion | 19–24 Oct |
-| User authentication | Cognito sign-up, email verification, sign-in and favorites | 26–31 Oct |
-| AWS resources | DynamoDB, S3, permissions and asset organization | 09–21 Nov |
-| Integration and writing | Application testing, blogs and bilingual workshop | 23–28 Nov |
-| Final testing | Workflows, open issues and handover | Planned for 30 Nov–12 Dec |
+| Project initiation | Analyzing roles, functions, book sources, and assigning responsibilities | 05–10 October 2026 |
+| Data design | Preparing JSON data, book import scripts, account models, and business data models | 12–17 October 2026 |
+| Local experiments | Using DynamoDB Local, performing CRUD operations, and discussing API structure | 19–24 October 2026 |
+| Account integration | Exploring Cognito and testing registration, email verification, login, and favorites | 26–31 October 2026 |
+| AWS resources | Configuring DynamoDB, S3, access permissions, and organizing documents | 09–21 November 2026 |
+| Integration and reporting | Testing the application, reviewing data, writing blog posts, and preparing the Workshop | 23–28 November 2026 |
+| Final testing | Reviewing business workflows, recording issues, and preparing for handover | Planned for 30 November–12 December 2026 |
 
 #### Technical Requirements
 
-Development uses Node.js, npm, React/Vite and protected environment configuration. Connecting DynamoDB and S3 requires correct AWS Region, resource names and IAM access. Credentials and secrets must never be committed to public repositories.
+The development environment uses Node.js, npm, React/Vite, and appropriate configuration files. Connecting to DynamoDB and S3 requires the correct AWS Region, resource names, and appropriately scoped IAM permissions. Authentication credentials and secret keys must be stored in protected configurations and must not be committed to public source code repositories.
 
-Author uploads need file/type validation and role checks before publication. Backend logic must verify identity and authorization for protected operations and ensure valid book state transitions.
+For files submitted by authors, the system must verify the uploader's permissions, file type, and review status. Files that have not been approved should not be published automatically. The backend must verify user identities when processing operations that require authorization and check book statuses before updating transactions.
 
 ### 5. Timeline & Milestones
 
 #### Project Timeline
 
-The timeline follows the supplied internship diary. September–November activities describe recorded work; December items are plans, not completed results.
+The timeline is based on the progress recorded in the internship journal. Activities from September to November 2026 represent recorded learning, design, and integration work. Activities scheduled for December 2026 are currently planned and do not represent confirmed results.
 
-| Period | Focus | Evidence |
+| Period | Main Focus | Relevant Evidence |
 | --- | --- | --- |
-| 21 Sep–03 Oct | AWS basics, IAM, MFA and credits | Worklog weeks 1–2 |
-| 05–24 Oct | Cloud Library concept, database design, local experiments | Weeks 3–5, GitHub |
-| 26 Oct–07 Nov | Integration services, Cognito and S3 planning | Weeks 6–7 |
-| 09–21 Nov | AWS DynamoDB/S3, authentication and data checks | Weeks 8–9, Console screenshots |
-| 23–28 Nov | Team integration, technical blogs and bilingual workshop | Week 10 |
-| 30 Nov–12 Dec | Further testing, documentation and handover | Planned weeks 11–12 |
+| 21 September–03 October | AWS fundamentals, IAM, MFA, and AWS Credits | Worklog Weeks 1–2, lab screenshots |
+| 05–24 October | Cloud Library, data design, and DynamoDB Local | Worklog Weeks 3–5, GitHub, data structures |
+| 26 October–07 November | Integration, authentication, and research into S3 and supporting services | Worklog Weeks 6–7 |
+| 09–21 November | DynamoDB on AWS, S3, Cognito, and functional testing | Worklog Weeks 8–9, AWS Console screenshots |
+| 23–28 November | Overall system integration, blog posts, and bilingual Workshop | Worklog Week 10, website content |
+| 30 November–12 December | Additional testing, handover, and reporting | Planned activities in Worklog Weeks 11–12 |
 
 ### 6. Budget Estimation
 
 #### Infrastructure Costs
 
-The internship diary records steps to apply for USD 200 in AWS Credits. This is a credit target, not the project's verified spending. The team prepared a demonstration-scale estimate using the [AWS Pricing Calculator](https://calculator.aws/) with explicit hypothetical monthly usage assumptions.
+The internship team received guidance on applying for AWS Credits worth USD 200. This amount represents the credit limit recorded in the internship journal rather than the amount actually spent on the project. To prepare an accurate estimate, service types, configurations, request volumes, storage capacity, and network data transfer volumes need to be entered into the [AWS Pricing Calculator](https://calculator.aws/).
+
+According to the AWS Budgets screenshot captured on 29 November 2026, the team created a budget named `CloudLibrary-Total-50USD` with a budget amount of USD 50 for the period from 22 November to 22 December 2026. At the time the screenshot was captured, the interface recorded USD 0.21 in costs counted against the budget and a forecasted cost of USD 0.89. These figures represent the AWS Budget values for the specified period, not the final settled cost of the entire project. The budget email notification showed 0 out of 1 email addresses verified, indicating that recipient verification is required to receive alerts.
 
 #### AWS Pricing Calculator Estimate
 
-| Service | Main usage assumption | Estimated cost (USD/month) |
+The team prepared an estimate based on a demonstration-scale configuration and hypothetical monthly request volumes. The Calculator screenshot shows six services with successfully calculated estimates:
+
+| Service | Main Usage Assumption | Estimated Cost (USD/month) |
 | --- | --- | ---: |
-| Amazon CloudFront | 10 GB data transfer out, 100,000 HTTPS requests | 1.32 |
+| Amazon CloudFront | 10 GB of outbound data transfer, 100,000 HTTPS requests | 1.32 |
 | AWS Lambda | 100,000 requests, 30,000 GB-seconds | 0.42 |
-| Amazon S3 | 10 GB stored and estimated PUT/GET requests | 0.26 |
+| Amazon S3 | 10 GB of storage, estimated PUT/GET requests | 0.26 |
 | Amazon API Gateway | 100,000 HTTP API requests | 0.13 |
 | Amazon SES | 1,000 emails sent | 0.10 |
-| Amazon DynamoDB | 1 GB stored and estimated read/write requests | 0.02 |
-| **Total for six configured services** | | **2.25** |
+| Amazon DynamoDB | 1 GB of data, estimated read/write requests | 0.02 |
+| **Total for six services** | | **2.25** |
 
-![AWS Pricing Calculator usage estimate for Cloud Library with account details removed.](/images/5-Workshop/minh-chung-final/A18-pricing-calculator-cloud-library.png)
+![AWS Pricing Calculator screenshot showing six services and estimated Cloud Library costs, with the account column hidden.](/images/5-Workshop/minh-chung-final/A18-pricing-calculator-cloud-library.png)
 
-*AWS Pricing Calculator evidence captured on 29 November 2026; the AWS account column was removed for public sharing.*
+*AWS Pricing Calculator evidence captured on 29 November 2026. The AWS account number column was hidden before public sharing.*
 
-Scope and limitations: USD 2.25/month is a scenario-based estimate, not the actual AWS bill or the complete operating cost of the system. Amazon Cognito still shows `Configure` in the screenshot and was not included in the completed estimate. CloudWatch, EventBridge Scheduler, AWS Secrets Manager, and Google Gemini usage costs are also outside this total. Actual costs may vary with consumption, pricing benefits, Free Tier and AWS Credits. A USD 50 AWS Budget is an alerting/monitoring threshold, not an automatic spending stop.
+Limitations of the estimate: USD 2.25 per month is only an estimated cost based on the configurations entered into the Calculator. It is not an actual AWS bill and does not represent the total operating cost of the entire system. Amazon Cognito still shows the `Configure` status in the screenshot, so its cost has not been successfully calculated. CloudWatch, EventBridge Scheduler, AWS Secrets Manager, and Google Gemini usage costs have also not been included in this total. Actual costs may vary depending on usage, pricing benefits, Free Tier, and AWS Credits. The USD 50 budget is a monitoring and alerting threshold and does not automatically prevent additional charges.
 
 #### Cost Control Measures
 
-The AWS Budgets screenshot captured on 29 November 2026 shows the budget `CloudLibrary-Total-50USD`, capped at USD 50 for 22 November–22 December 2026. It recorded USD 0.21 against the budget and forecast USD 0.89 at that point. These are budget-view figures, not a final settled AWS bill. The configured notification recipient showed 0/1 email addresses verified, so delivery of budget-alert emails requires verification. AWS Budgets does not automatically suspend services when the threshold is reached.
-
-Monitor Billing/Budgets, avoid duplicate resources, use a demo-sized configuration, prefer key-based DynamoDB access over unnecessary scans, manage S3 storage and clean up unused test resources. Never delete shared production/team data as part of a workshop cleanup.
+Set appropriate budgets and alerts, avoid creating duplicate resources, use configurations suitable for demonstration-scale requirements, minimize unnecessary Scan operations in DynamoDB, manage S3 storage capacity, and clean up unused experimental resources after recording demonstrations. Do not delete tables or buckets shared by the team when conducting the Workshop or completing hands-on labs.
 
 ### 7. Risk Assessment
 
 #### Risk Matrix
 
-| Risk | Impact | Planned mitigation |
+| Risk | Impact | Planned Mitigation |
 | --- | --- | --- |
-| Overly permissive IAM / exposed secrets | Unauthorized resource changes | MFA, protected configuration and least privilege |
-| Poor DynamoDB key design | Inefficient queries | Define access patterns and test Query by PK/SK |
-| Public exposure of S3 uploads | Accidental document disclosure | Block Public Access and validated permission rules |
-| Broken object-to-record references | Missing covers or chapters | Verify S3 keys and database metadata together |
-| Invalid loan or manuscript transitions | Inconsistent business records | Enforce authorization and state checks |
-| Excess AWS usage | Unexpected charges | Budgets, monitoring and test-resource cleanup |
+| Excessively broad IAM permissions or exposed credentials | Unauthorized access and resource modifications | Apply the principle of least privilege, use MFA, and maintain separate protected configurations |
+| Inappropriate DynamoDB key or query design | Excessive data reads and limited scalability | Define access patterns and test Query operations using PK/SK |
+| Unintentional public exposure of S3 files | Disclosure of content or author documents | Maintain Block Public Access and review policies and access permissions |
+| Inconsistency between files and book information | Broken book cover images or reading chapters | Verify object key references and upload workflows |
+| Incorrect borrowing, return, or manuscript statuses | Incorrect inventory or publication records | Test state transitions and ensure consistent updates |
+| AWS usage exceeding available AWS Credits | Unexpected charges | Monitor Billing and Budgets, and clean up experimental resources |
 
 #### Mitigation Strategies
 
-The team should maintain explicit data access patterns, server-side role checks, file validation and reproducible tests. Deployment claims must be supported by evidence from the actual environment.
+The team prioritizes a clear data model, backend authorization, data verification after each operation, and recording issues on GitHub or in testing documentation. Digital content is checked for file formats and access permissions. Deployment environments and implementation stages must be cross-checked against evidence from actual system execution.
 
 #### Contingency Plans
 
-If cloud configuration fails, the team can isolate business logic locally and investigate before updating AWS resources. Demonstrations should use non-sensitive sample data, and unverified features should be described as remaining work.
+When infrastructure or AWS configuration issues occur, the team can use a local environment to isolate problems and verify application logic before updating the cloud environment again. Only non-sensitive sample data should be used for demonstrations or video recordings. Features that have not been thoroughly tested should be clearly identified as requiring further completion.
 
 ### 8. Expected Outcomes
 
 #### Technical Improvements
 
-The intended outcome is a coherent book/account data model, verified reading and favorites operations, access-controlled author and library workflows, and a clear separation between database records and digital objects. Documentation should make data work understandable to future developers.
+The expected product should have consistently organized book and account data, with reading, favorites, and business management workflows operating according to appropriate user roles. File data and metadata should be separated according to their intended purposes. AWS deployment should be documented in sufficient detail to allow the team to review, reproduce, and hand over the system.
 
 #### Proposed Demo Scenarios
 
-1. Browse the Cloud Library catalog and inspect a book.
-2. Find its record in `CloudLibraryWorkspace` using `PK = LIBRARY` and the `books#` sort-key prefix.
-3. Inspect related S3 assets and load an online reading page.
-4. Authenticate with Cognito, save a favorite and verify it after signing in again.
-5. If test data is available, demonstrate a manuscript review or borrowing workflow.
+1. Open the Cloud Library catalog and view book information.
+2. Check the corresponding record in the `CloudLibraryWorkspace` table (`PK = LIBRARY`, with `SK` prefixed by `books#`).
+3. Cross-check book cover images and documents in S3, and try reading a book online.
+4. Sign in through Cognito, save a favorite book, and verify that it remains saved after signing in again.
+5. If suitable accounts and data are available, demonstrate an additional manuscript management or borrowing and return workflow.
 
-Detailed instructions and a reserved video demonstration section are available in [Section 5: Workshop](../5-workshop/).
+Detailed hands-on instructions and the designated section for adding the demonstration video are available in [Section 5: Workshop](../5-workshop/).
 
 #### Long-term Value
 
-Potential improvements include expanded reporting, reminders, content licensing management and better scalability. The AI component is assigned to another team member. Project documentation reports two successful live Google Gemini question-and-answer interactions on 28 November 2026, but overall accuracy and reliability still require independent evaluation. No comprehensive load test or security audit has yet been established for a large-scale production claim.
+Cloud Library can be further developed to improve reporting, due-date reminders, content copyright management, and scalability. The AI assistant, which is handled by another team member, has documented evidence of Google Gemini answering questions on the website on 28 November 2026. However, its overall quality and accuracy still require separate evaluation. At the time of writing this proposal, the team does not yet have load testing data or a comprehensive security assessment to report large-scale operational results.
 
-Status update (29 November 2026): A CloudFront website, CloudFormation stack, DynamoDB records, S3 objects, Cognito roles and user-interface screenshots are available as evidence. Actual SES email delivery, load tests and comprehensive security validation are still separate verification tasks.
+Status update (29 November 2026): Evidence is available for the CloudFront website, CloudFormation stack, DynamoDB data, S3, Cognito, and screenshots of business interface testing. Actual SES email delivery, load testing, and in-depth security assessments still require separate validation.
 
-Expected deliverables: project source code, architecture description, database design, interface evidence, test notes and workshop documentation.
+Deliverables: project source code, architecture description, data model, test interface, testing documentation, and hands-on instructions in the Workshop.
