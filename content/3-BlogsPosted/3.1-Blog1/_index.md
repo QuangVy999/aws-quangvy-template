@@ -231,7 +231,7 @@ In the future, I would like to further explore how Amazon S3 can be integrated i
 
 - [Amazon S3 Block Public Access](https://docs.aws.amazon.com/AmazonS3/latest/userguide/access-control-block-public-access.html)
 
-## 9. Evidence of Knowledge Sharing with the Community
+## 9. Evidence of Article Sharing with the Community
 
 After researching and summarizing my knowledge of Amazon S3, I shared this article with the AWS Study Group – First Cloud Journey community.
 
@@ -243,7 +243,7 @@ Sharing this article helped me reinforce the knowledge I had acquired, improve m
 
 ![overview](/images/3-Blog/Blog1/Blog2.jpg)
 
-### Published Article
+### Article Link
 
 - **Platform:** Facebook.
 - **Community:** AWS Study Group – First Cloud Journey.

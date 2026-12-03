@@ -109,7 +109,7 @@ To resolve this issue, developers can perform the following steps:
 1. Access the AWS Amplify Console.
 2. Select **Hosting**.
 3. Navigate to **Rewrites and redirects**.
-4. Add a `200 (Rewrite)` rule to redirect appropriate SPA routes to `/index.html`.
+4. Add a `200 (Rewrite)` rule to rewrite appropriate SPA routes to `/index.html`.
 
 ### 3.3. Be Careful with Frontend Environment Variables
 
@@ -148,7 +148,7 @@ Furthermore, understanding the architecture of AWS Amplify not only makes applic
 
 **I hope this article provides useful insights for those who are learning about AWS Amplify and helps them understand the important considerations when using this platform in real-world applications.**
 
-## 5. Evidence of Knowledge Sharing with the Community
+## 5. Evidence of Article Sharing with the Community
 
 After studying and independently researching AWS Amplify, I summarized the knowledge I had acquired into an article and shared it with the AWS Study Group – First Cloud Journey community.
 
@@ -156,7 +156,7 @@ After studying and independently researching AWS Amplify, I summarized the knowl
 
 ![overview](/images/3-Blog/Blog3/Blog1.jpg)
 
-### Published Article
+### Article Link
 
 - **Platform:** Facebook.
 - **Community:** AWS Study Group – First Cloud Journey.

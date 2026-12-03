@@ -240,8 +240,8 @@ Việc chia sẻ bài viết giúp em củng cố những kiến thức đã ti�
 ### Hình ảnh minh chứng
 
 ![overview](/images/3-Blog/Blog1/Blog1.jpg)
-![overview](/images/3-Blog/Blog1/Blog2.jpg)
 
+![overview](/images/3-Blog/Blog1/Blog2.jpg)
 
 ### Đường dẫn bài viết
 

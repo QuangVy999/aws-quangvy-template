@@ -315,7 +315,7 @@ In the future, I would like to further explore token mechanisms, User Pool Group
 
 - [Amazon Cognito User Pool App Clients](https://docs.aws.amazon.com/cognito/latest/developerguide/user-pool-settings-client-apps.html)
 
-## 8. Evidence of Knowledge Sharing with the Community
+## 8. Evidence of Article Sharing with the Community
 
 After studying and gaining practical experience with Amazon Cognito in the Cloud Library Management System project, I summarized the knowledge and experience I had acquired into an article and shared it with the AWS Study Group – First Cloud Journey community.
 
@@ -333,7 +333,7 @@ It also provided an opportunity to share the knowledge I had gained with people 
 
 ![overview](/images/3-Blog/Blog2/Blog4.jpg)
 
-### Published Article
+### Article Link
 
 - **Platform:** Facebook.
 - **Community:** AWS Study Group – First Cloud Journey.
