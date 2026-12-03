@@ -6,31 +6,33 @@ chapter: false
 pre: " <b> 1.8. </b> "
 ---
 
-### * Objectives for Week 8:
+### Week 8 Objectives:
 
-* Learn how to manage servers using AWS Systems Manager.
-* Learn how to connect securely to EC2 using Session Manager.
-* Get familiar with AWS CloudFormation and Infrastructure as Code (IaC).
-* Learn how to combine Lambda, S3, and DynamoDB in a serverless architecture.
-* Attend a meetup to learn more about AI.
+* Learn how to manage servers and perform administrative tasks using AWS Systems Manager.
+* Learn how to securely connect to EC2 instances through Session Manager.
+* Become familiar with AWS CloudFormation and the Infrastructure as Code (IaC) approach.
+* Learn how to combine AWS Lambda, Amazon S3, and Amazon DynamoDB in a serverless architecture.
+* Attend the Meetup to gain additional knowledge about AI Agents and learn from practical deployment experiences.
 
-### * Tasks completed in Week 8:
+### Tasks Completed in Week 8:
 
-| Day | Tasks | Start Date | Completion Date | References |
+| Day | Tasks | Start Date | Completion Date | Reference Materials |
 | --- | --- | --- | --- | --- |
-| 2 | - Learn about AWS Systems Manager and how to configure IAM roles for EC2. <br> - Learn how to use Patch Manager to apply patches and Run Command to execute commands remotely. | 09/11/2026 | 09/11/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com) |
-| 3 | - Learn about Session Manager and how to connect to EC2 instances in public and private subnets. <br> - Learn about VPC endpoints, storing session logs in S3, and using port forwarding for RDP connections. | 10/11/2026 | 10/11/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com) |
-| 4 | - Learn about AWS CloudFormation and IaC. <br> - Learn how to create templates and deploy stacks using CloudShell and the AWS CLI. <br> - Learn about Custom Resources, Mappings, StackSets, and Drift Detection. | 11/11/2026 | 11/11/2026 |[The First Cloud Journey](https://cloudjourney.awsfcaj.com)  |
-| 5 | - Learn about serverless architecture with Lambda, S3, and DynamoDB. <br> - Use Node.js to process images in S3 and Python to write data to DynamoDB. <br> - Learn how to configure IAM permissions and test the system. | 12/11/2026 | 12/11/2026 |[The First Cloud Journey](https://cloudjourney.awsfcaj.com)  |
-| 6 | - Write the Week 8 internship journal. <br> - Update the Week 8 Worklog on the reporting website. | 13/11/2026 | 13/11/2026 | [GitHub](https://github.com/QuangVy999/aws-quangvy-template)   |
-| 7 | - Attend a meetup. <br> - Listen to speakers share knowledge and practical experience in artificial intelligence (AI). | 14/11/2026 | 14/11/2026 | [Event](https://aws-quangvy-template.vercel.app/4-eventparticipated/)|
+| Monday | - Created a VPC and Windows EC2 instances, and configured an IAM Role for EC2 to use AWS Systems Manager. <br> - Learned about and practiced using Patch Manager to automate security and operating system patching. <br> - Used Run Command to execute commands remotely on EC2 instances. | 09/11/2026 | 09/11/2026 | [AWS Systems Manager](https://000031.awsfcaj.com/) |
+| Tuesday | - Learned how to use Session Manager to connect to and manage servers remotely. <br> - Practiced connecting to EC2 instances in Public Subnets and Private Subnets through Session Manager. <br> - Learned how to configure IAM Roles and VPC Endpoints, store session logs in Amazon S3, and use Port Forwarding to establish RDP connections to Windows EC2 instances. | 10/11/2026 | 10/11/2026 | [Systems Manager Session Manager](https://000058.awsfcaj.com/) |
+| Wednesday | - Visited the office for internship activities. <br> - Learned about the Infrastructure as Code (IaC) approach. <br> - Practiced writing CloudFormation templates and deploying and managing stacks using AWS CloudShell and AWS CLI. <br> - Explored advanced AWS CloudFormation features, including: <br> + Custom Resources. <br> + Mappings. <br> + StackSets. <br> + Drift Detection. | 11/11/2026 | 11/11/2026 | [AWS CloudFormation](https://000037.awsfcaj.com/) |
+| Thursday | - Learned about serverless backend architecture using AWS Lambda, Amazon S3, and Amazon DynamoDB. <br> - Practiced writing Lambda functions in Node.js to automatically resize and optimize images stored in Amazon S3. <br> - Used Python to write data to Amazon DynamoDB. <br> - Learned how to configure IAM Roles and IAM Policies to grant permissions between services and test system functionality. | 12/11/2026 | 12/11/2026 | [Lambda, S3, and DynamoDB](https://000078.awsfcaj.com/) |
+| Friday | - Reviewed the knowledge and practical activities completed during Week 8, including: <br> + AWS Systems Manager. <br> + Systems Manager Session Manager. <br> + AWS CloudFormation. <br> + Serverless Backend with Lambda, S3, DynamoDB. <br> - Updated the internship worklog on the website. | 13/11/2026 | 13/11/2026 | [GitHub](https://github.com/QuangVy999/aws-quangvy-template) |
+| Saturday | - Attended a Meetup focused on AI Agents. <br> - Listened to speakers share their experiences in developing AI Agents from prototype to production, the risks associated with AI adoption, and the features of Amazon Bedrock AgentCore. <br> - Watched a live demonstration of an AI Agent. | 14/11/2026 | 14/11/2026 | [Event](https://aws-quangvy-template.vercel.app/vi/4-eventparticipated/4.2-event2/) |
 
-### * Knowledge gained in Week 8:
+### Results Achieved in Week 8:
 
-* Understand how to use AWS Systems Manager to manage and update servers remotely.
-* Know how to connect to EC2 using Session Manager without opening SSH ports.
-* Understand the purpose of port forwarding and how to store session logs.
-* Know how to use CloudFormation to deploy infrastructure as code.
-* Understand how Lambda, S3, and DynamoDB work together in a serverless architecture.
-* Learn more about using Lambda to process images and write data.
-* Gain additional knowledge about AI through the meetup.
+* Created a VPC and Windows EC2 instances, and configured an IAM Role to use AWS Systems Manager. Through hands-on practice, I learned how to automate security and operating system patching using Patch Manager and execute commands remotely using Run Command.
+* Connected to EC2 instances in Public Subnets and Private Subnets through Session Manager without opening inbound SSH ports for direct connections.
+* Gained a better understanding of how to configure IAM Roles and VPC Endpoints, store session logs in Amazon S3, and use Port Forwarding to establish RDP connections to Windows EC2 instances.
+* Wrote CloudFormation templates and deployed and managed stacks using AWS CloudShell and AWS CLI. Through this practice, I gained a better understanding of how to manage and deploy infrastructure using the Infrastructure as Code (IaC) approach.
+* Became familiar with advanced AWS CloudFormation features such as Custom Resources, Mappings, StackSets, and Drift Detection.
+* Practiced writing Lambda functions in Node.js to automatically resize and optimize images stored in Amazon S3, and used Python to write data to Amazon DynamoDB.
+* Gained a better understanding of how AWS Lambda, Amazon S3, and Amazon DynamoDB work together in a serverless architecture. Through hands-on practice, I also gained a better understanding of the roles of IAM Roles and IAM Policies in granting permissions between services and how to test system functionality.
+* Reviewed the knowledge gained and updated the internship worklog for Week 8 on the website.
+* Through the Meetup, I gained additional knowledge about building and deploying AI Agents, the risks to consider when adopting AI, and the features of Amazon Bedrock AgentCore. The live demonstration also helped me better understand how AI Agents are applied in real-world scenarios.

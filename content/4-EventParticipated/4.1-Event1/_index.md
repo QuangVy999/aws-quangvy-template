@@ -84,6 +84,8 @@ pre: " <b> 4.1. </b> "
 
 ![overview](/images/4-Event/Event1/Event4.jpg)
 
+![overview](/images/4-Event/Event1/Event5.jpg)
+
 ## 5. Lessons Learned
 
 Through this Meetup, I had the opportunity to gain new knowledge about artificial intelligence, cloud computing, system security, and the practical application of technology in real-world enterprise environments.
@@ -92,7 +94,7 @@ Through this Meetup, I had the opportunity to gain new knowledge about artificia
 
 - I was particularly impressed by the use of AI to support customer service and recruitment interviews. Previously, I believed that these activities required direct interaction between people.
 
-- However, through Mr. Kiệt's presentation and live demonstration, I realized that AI could help automate some of these tasks, allowing businesses to save time, reduce workloads, and improve operational efficiency.
+- However, through Mr. Kiệt Trần's presentation and live demonstration, I realized that AI could help automate some of these tasks, allowing businesses to save time, reduce workloads, and improve operational efficiency.
 
 ### 5.2. AWS Resource Management and Sharing
 
@@ -126,7 +128,7 @@ These are important considerations when moving an AI solution from an experiment
 
 - In addition, Context Window management and token usage optimization are important factors to consider when developing and operating AI systems.
 
-## 6. Personal Contributions
+## 6. Personal Contribution
 
 During this Meetup, I participated as an attendee, focusing on gaining new knowledge and learning from the speakers' practical experience in implementing real-world technology solutions.
 

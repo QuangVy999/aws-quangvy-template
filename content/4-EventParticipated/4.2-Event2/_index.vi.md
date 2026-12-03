@@ -28,7 +28,7 @@ pre: " <b> 4.2. </b> "
 
 ### Session 1: From Prototype to Production
 
-**Diễn giả :** **Chị Khang**
+**Diễn giả:** **Chị Khang**
 
 - Giới thiệu nội dung về mô hình AI và các bước xây dựng AI Agent.
 - Chia sẻ về quá trình phát triển AI Agent từ giai đoạn xây dựng nguyên mẫu (Prototype) đến triển khai trong môi trường thực tế (Production).
@@ -36,7 +36,7 @@ pre: " <b> 4.2. </b> "
 
 ### Session 2: Rào cản và quản lý rủi ro khi xây dựng sản phẩm AI
 
-**Diễn giả :** **Bạn Huyền**
+**Diễn giả:** **Bạn Huyền**
 
 - Tiếp nối nội dung chia sẻ của chị Khang về quá trình xây dựng và phát triển sản phẩm AI.
 - Phân tích và phân loại những rào cản gặp phải trong quá trình xây dựng sản phẩm.
@@ -44,7 +44,7 @@ pre: " <b> 4.2. </b> "
 
 ### Session 3: Tìm hiểu Amazon Bedrock AgentCore
 
-**Diễn giả :** **Bạn Lâm Anh**
+**Diễn giả:** **Bạn Lâm Anh**
 
 - Trình bày hai nội dung chính: Duolingo Case Study và Amazon Bedrock AgentCore.
 - Tìm hiểu mối liên hệ giữa Model, Agent Application và Amazon Bedrock AgentCore trong quá trình xây dựng AI Agent.
@@ -57,7 +57,7 @@ pre: " <b> 4.2. </b> "
 
 ### Session 4: Các khả năng của Amazon Bedrock AgentCore
 
-**Diễn giả :** **Anh Bảo**
+**Diễn giả:** **Anh Bảo**
 
 - Phân tích 4 trong số 12 khả năng (Capabilities) được giới thiệu của AgentCore, bao gồm Identity, Gateway, Memory và Observability.
 - **Identity:** Tìm hiểu khả năng quản lý danh tính của AI Agent.
@@ -67,18 +67,25 @@ pre: " <b> 4.2. </b> "
 
 ### Session 5: Demo AI Agent
 
-**Diễn giả :** **Bạn Thương**
-- Giới thiệu sơ đồ kiến trúc xây dựng AI Agent sử dụng Strands Agents
-- Trình diễn trực tiếp AI Agent thông qua các câu hỏi liên quan đến những sự cố xảy ra trên Microsoft Outlook và Microsoft Teams
+**Diễn giả:** **Bạn Thương**
+
+- Giới thiệu sơ đồ kiến trúc xây dựng AI Agent sử dụng Strands Agents.
+- Trình diễn trực tiếp AI Agent thông qua các câu hỏi liên quan đến những sự cố xảy ra trên Microsoft Outlook và Microsoft Teams.
 - Quan sát cách AI Agent hoạt động và xử lý các yêu cầu trong quá trình Demo.
 - Giúp người tham dự có cái nhìn trực quan hơn về AI Agent sau khi tiếp thu các kiến thức từ những phần trình bày trước đó.
 
 ## 4. Hình ảnh tham gia sự kiện
 
 ![overview](/images/4-Event/Event2/Event1.jpg)
+
 ![overview](/images/4-Event/Event2/Event2.jpg)
+
 ![overview](/images/4-Event/Event2/Event3.jpg)
+
 ![overview](/images/4-Event/Event2/Event4.jpg)
+
+![overview](/images/4-Event/Event2/Event5.jpg)
+
 ## 5. Bài học rút ra
 
 Thông qua buổi Meetup, em có thêm kiến thức về quá trình xây dựng AI Agent, những khó khăn khi phát triển sản phẩm AI và cách triển khai AI Agent trên nền tảng AWS.

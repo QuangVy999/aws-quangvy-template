@@ -6,31 +6,32 @@ chapter: false
 pre: " <b> 1.9. </b> "
 ---
 
-### * Objectives for Week 9:
+### Week 9 Objectives:
 
-* Analyze requirements and select AWS services for the Cloud Library project.
-* Design the system architecture using a serverless model.
+* Analyze the requirements and select suitable AWS services for the Cloud Library project.
+* Design the overall system architecture based on a serverless model.
 * Build and deploy infrastructure using AWS CloudFormation.
-* Coordinate with team members to integrate and test the system.
-* Attend Student Community Day.
+* Collaborate with team members to integrate and test the system and resolve any issues that arise.
+* Attend Student Community Day to gain additional knowledge and learn from practical experiences.
 
-### * Tasks completed in Week 9:
+### Tasks Completed in Week 9:
 
-| Day | Tasks | Start Date | Completion Date | References |
+| Day | Tasks | Start Date | Completion Date | Reference Materials |
 | --- | --- | --- | --- | --- |
-| 2 | - Analyze the requirements of the Cloud Library project. <br> - Research and select AWS services suitable for a serverless architecture. | 16/11/2026 | 16/11/2026 | [Cloud Library](https://drive.google.com/drive/folders/1VDQeDAiaAYQBBhHDnUk2l30euKb1CAEl) |
-| 3 | - Design the overall architecture diagram of Cloud Library. <br> - Identify the deployment workflow and how services interact within the system. | 17/11/2026 | 17/11/2026 |[Cloud Library](https://drive.google.com/drive/folders/1VDQeDAiaAYQBBhHDnUk2l30euKb1CAEl) |
-| 4 | - Build the infrastructure configuration using AWS CloudFormation. <br> - Configure IAM permissions and prepare deployment automation scripts. | 18/11/2026 | 18/11/2026 | [Cloud Library](https://drive.google.com/drive/folders/1VDQeDAiaAYQBBhHDnUk2l30euKb1CAEl)  |
-| 5 | - Deploy the system using the AWS CLI and Node.js. <br> - Coordinate frontend and backend integration, test system functionality, and resolve issues that arise. | 19/11/2026 | 19/11/2026 | [Cloud Library](https://drive.google.com/drive/folders/1VDQeDAiaAYQBBhHDnUk2l30euKb1CAEl)  |
-| 6 | - Write the Week 9 internship journal. <br> - Update the Week 9 Worklog and Week 8 event content on the reporting website. | 20/11/2026 | 20/11/2026 | [GitHub](https://github.com/QuangVy999/aws-quangvy-template)  |
-| 7 | - Attend Student Community Day. <br> - Listen to presentations on network security in the cloud. | 21/11/2026 | 21/11/2026 |[Event](https://aws-quangvy-template.vercel.app/4-eventparticipated/)|
+| Monday | - Analyzed the requirements of the Cloud Library project. <br> - Identified and selected AWS services suitable for the system requirements and serverless architecture. | 16/11/2026 | 16/11/2026 | [Cloud Library](https://drive.google.com/drive/folders/1VDQeDAiaAYQBBhHDnUk2l30euKb1CAEl) |
+| Tuesday | - Visited the office for internship activities. <br> - Used Draw.io to design the overall architecture diagram of the Cloud Library project. <br> - Identified the infrastructure deployment workflow, the system workflow, and how AWS services interact with each other. | 17/11/2026 | 17/11/2026 | [Draw.io](https://app.diagrams.net/#HQuangVy999%2FDevops-%2Fmain%2FFinal.drawio#%7B%22pageId%22%3A%22OKYg2ldKFLJnevSTEZFQ%22%7D) |
+| Wednesday | - Developed the project infrastructure configuration using AWS CloudFormation. <br> - Configured the necessary IAM permissions and prepared scripts to automate the system deployment process. | 18/11/2026 | 18/11/2026 | [Cloud Library](https://drive.google.com/drive/folders/1VDQeDAiaAYQBBhHDnUk2l30euKb1CAEl) |
+| Thursday | - Participated in deploying the system using AWS CLI and Node.js. <br> - Collaborated with team members to integrate the frontend and backend. <br> - Tested system functionality and addressed issues that arose during deployment. | 19/11/2026 | 19/11/2026 | [Cloud Library](https://drive.google.com/drive/folders/1VDQeDAiaAYQBBhHDnUk2l30euKb1CAEl) |
+| Friday | - Reviewed the tasks completed during Week 9, including: <br> + Analyzing requirements and selecting AWS services for the Cloud Library project. <br> + Designing the overall system architecture diagram. <br> + Developing infrastructure configurations using AWS CloudFormation. <br> + Deploying the system using AWS CLI and Node.js. <br> - Updated the Week 9 internship worklog and the report on the event attended during Week 8 on the website. | 20/11/2026 | 20/11/2026 | [GitHub](https://github.com/QuangVy999/aws-quangvy-template) |
+| Saturday | - Attended Student Community Day. <br> - Listened to speakers share their knowledge and practical experience in cloud network security. | 21/11/2026 | 21/11/2026 | [Event](https://aws-quangvy-template.vercel.app/vi/4-eventparticipated/4.3-event3/) |
 
-### * Knowledge gained in Week 9:
+### Results Achieved in Week 9:
 
-* Understand how to select AWS services based on project requirements.
-* Know how to design architecture diagrams for serverless applications.
-* Gain more experience using CloudFormation to deploy infrastructure.
-* Gain a better understanding of how to configure permissions between AWS services using IAM.
-* Gain more experience in deployment, integration, and troubleshooting during project development.
-* Improve communication and teamwork skills.
-* Gain additional knowledge about cloud network security through Student Community Day.
+* Analyzed the requirements of the Cloud Library project and selected AWS services suitable for its serverless architecture.
+* Designed the overall system architecture diagram using Draw.io. Through the design process, I gained a better understanding of the infrastructure deployment workflow, the system workflow, and how AWS services work together in a real-world project.
+* Developed infrastructure configurations using AWS CloudFormation, configured the necessary IAM permissions, and prepared scripts to automate the deployment process.
+* Participated in deploying the system using AWS CLI and Node.js, while collaborating with team members to integrate the frontend and backend, test system functionality, and address issues that arose.
+* Had the opportunity to apply the knowledge and skills gained from AWS hands-on labs in previous weeks to the Cloud Library project.
+* Through teamwork, I gained more experience in distributing tasks, communicating with team members, and working together to resolve issues encountered during system deployment.
+* Reviewed the completed tasks and updated the Week 9 internship worklog and the Week 8 event report on the website.
+* Through Student Community Day, I gained additional knowledge about cloud network security and a better understanding of the importance of security when building systems in the cloud.

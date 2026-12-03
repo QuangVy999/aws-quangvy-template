@@ -31,7 +31,7 @@ pre: " <b> 4.3. </b> "
 
 ### Session 1: Chia sẻ và định hướng cho sinh viên trong thời đại AI
 
-**Diễn giả :** **Anh Nguyễn Gia Hưng**
+**Diễn giả:** **Anh Nguyễn Gia Hưng**
 
 - Chia sẻ về sự phát triển của trí tuệ nhân tạo (AI) và những vấn đề mà sinh viên đang đối mặt trong thời đại công nghệ hiện nay.
 - Bày tỏ sự thấu hiểu và đồng cảm với những khó khăn, lo lắng của sinh viên trước sự phát triển nhanh chóng của AI.
@@ -40,7 +40,7 @@ pre: " <b> 4.3. </b> "
 
 ### Session 2: Bảo mật mạng trên nền tảng điện toán đám mây
 
-**Diễn giả :** **Anh Kha**
+**Diễn giả:** **Anh Kha**
 
 - Chia sẻ các kiến thức kỹ thuật liên quan đến Network Security trong môi trường điện toán đám mây.
 - Tìm hiểu phương pháp bảo vệ hệ thống theo nhiều lớp (Defense in Depth).
@@ -68,14 +68,14 @@ Qua nội dung này, em hiểu rằng việc bảo vệ hệ thống không ch�
 | **Route Tables / Transit Gateway (TGW)** | Quản lý đường đi của lưu lượng và kết nối giữa các vùng mạng. |
 | **AWS Network Firewall** | Kiểm tra lưu lượng mạng, lọc tên miền và hỗ trợ phát hiện các cuộc tấn công. |
 | **AWS WAF / AWS Shield** | Bảo vệ ứng dụng Web trước các mối đe dọa và hỗ trợ giảm thiểu các cuộc tấn công DDoS. |
-| **DNS Firewall** | Kiểm soát các yêu cầu phân giải tên miền thông qua DNS. |
+| **Amazon Route 53 Resolver DNS Firewall** | Kiểm soát và lọc các truy vấn DNS thông qua Route 53 VPC Resolver. |
 
 - Hiểu thêm cách kết hợp các dịch vụ và công cụ bảo mật để xây dựng hệ thống có nhiều lớp bảo vệ trên AWS.
 - Nhận thức được tầm quan trọng của việc kiểm soát lưu lượng và giám sát kết nối giữa các thành phần trong hệ thống.
 
 ### Session 3: Hành trình xây dựng First Cloud AI Journey và cộng đồng AWS Study Group Việt Nam
 
-**Diễn giả :** **Các anh chị đến từ FPT, HCMUTE, SGU, HCMUS và HUFLIT**
+**Diễn giả:** **Các anh chị đến từ FPT, HCMUTE, SGU, HCMUS và HUFLIT**
 
 - Chia sẻ về quá trình tham gia và xây dựng chương trình First Cloud AI Journey (FCAJ).
 - Chia sẻ những khó khăn và thử thách gặp phải trong quá trình xây dựng, phát triển chương trình.
@@ -86,8 +86,13 @@ Qua nội dung này, em hiểu rằng việc bảo vệ hệ thống không ch�
 ## 4. Hình ảnh tham gia sự kiện
 
 ![overview](/images/4-Event/Event3/Event1.jpg)
+
 ![overview](/images/4-Event/Event3/Event2.jpg)
+
 ![overview](/images/4-Event/Event3/Event3.jpg)
+
+![overview](/images/4-Event/Event3/Event4.jpg)
+
 
 ## 5. Bài học rút ra
 

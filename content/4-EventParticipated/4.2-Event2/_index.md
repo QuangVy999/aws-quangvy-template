@@ -38,7 +38,7 @@ pre: " <b> 4.2. </b> "
 
 **Speaker:** **Ms. Huyền**
 
-- Continued Khang's presentation on the process of building and developing AI products.
+- Continued Ms. Khang's presentation on the process of building and developing AI products.
 - Analyzed and classified the barriers encountered during product development.
 - Explored issues related to risk management when using AI to solve real-world problems.
 
@@ -77,9 +77,14 @@ pre: " <b> 4.2. </b> "
 ## 4. Event Photos
 
 ![overview](/images/4-Event/Event2/Event1.jpg)
+
 ![overview](/images/4-Event/Event2/Event2.jpg)
+
 ![overview](/images/4-Event/Event2/Event3.jpg)
+
 ![overview](/images/4-Event/Event2/Event4.jpg)
+
+![overview](/images/4-Event/Event2/Event5.jpg)
 
 ## 5. Lessons Learned
 
@@ -87,13 +92,13 @@ Through this Meetup, I gained additional knowledge about the process of building
 
 ### 5.1. Building and Deploying AI Agents
 
-- Through Khang's presentation, I realized that building an AI Agent is not limited to creating a prototype but also involves bringing the product into a real-world production environment.
+- Through Ms. Khang's presentation, I realized that building an AI Agent is not limited to creating a prototype but also involves bringing the product into a real-world production environment.
 
 - The session helped me gain a broader understanding of the steps involved in developing AI Agents from Prototype to Production.
 
 ### 5.2. Barriers and Risk Management in AI Applications
 
-- Through Huyền's presentation, I learned that the process of developing AI products can involve various barriers.
+- Through Ms. Huyền's presentation, I learned that the process of developing AI products can involve various barriers.
 
 - Identifying and classifying these barriers, as well as managing risks, are important considerations when choosing AI to solve real-world problems.
 
@@ -101,7 +106,7 @@ Through this Meetup, I gained additional knowledge about the process of building
 
 ### 5.3. Amazon Bedrock AgentCore
 
-- Through Lâm Anh's presentation, I gained additional knowledge about the components involved in building and deploying AI Agents, from the Model and Agent Application to Amazon Bedrock AgentCore.
+- Through Ms. Lâm Anh's presentation, I gained additional knowledge about the components involved in building and deploying AI Agents, from the Model and Agent Application to Amazon Bedrock AgentCore.
 
 - I developed a better understanding of the role of Strands Agents in building logic and orchestrating workflows.
 
@@ -109,7 +114,7 @@ Through this Meetup, I gained additional knowledge about the process of building
 
 ### 5.4. AI Agent Management and Operations
 
-- Through Bảo's presentation, I gained a better understanding of the roles of Identity, Gateway, Memory, and Observability in Amazon Bedrock AgentCore.
+- Through Mr. Bảo's presentation, I gained a better understanding of the roles of Identity, Gateway, Memory, and Observability in Amazon Bedrock AgentCore.
 
 - I was particularly interested in the memory management capabilities of AI Agents, including short-term and long-term memory.
 
@@ -117,7 +122,7 @@ Through this Meetup, I gained additional knowledge about the process of building
 
 ### 5.5. Practical Operation of AI Agents
 
-- Through Thương's demonstration, I had the opportunity to directly observe how an AI Agent operates.
+- Through Mr. Thương's demonstration, I had the opportunity to directly observe how an AI Agent operates.
 
 - The demonstration helped me better visualize the theoretical knowledge shared by the previous speakers.
 

@@ -26,7 +26,7 @@ Bên cạnh đó, em xin cảm ơn những người bạn đã cùng em học t�
 
 Khi mới bắt đầu tham gia chương trình, em vẫn còn nhiều hạn chế về kiến thức điện toán đám mây và chưa hiểu rõ cách các dịch vụ AWS hoạt động cũng như cách ứng dụng chúng vào những dự án thực tế.
 
-Thông qua quá trình học tập và thực hành tại chương trình Workforce Bootcamp – First Cloud AI Journey, em đã được chương trình cung cấp tài liệu học tập hướng dẫn từ lý thuyết và thực hành để có cơ hội tiếp cận nhiều kiến thức mới, đồng thời hiểu rõ hơn về lĩnh vực điện toán đám mây và trí tuệ nhân tạo.
+Thông qua chương trình Workforce Bootcamp – First Cloud AI Journey, em được cung cấp các tài liệu học tập và hướng dẫn từ lý thuyết đến thực hành. Qua đó, em có cơ hội tiếp cận nhiều kiến thức mới, đồng thời hiểu rõ hơn về lĩnh vực điện toán đám mây và các dịch vụ của AWS.
 
 Trong suốt quá trình thực tập, em đã có cơ hội:
 
@@ -47,14 +47,14 @@ Mặc dù bản thân vẫn còn nhiều kiến thức chưa thực sự hiểu 
 
 ## 2. Mức độ hài lòng về chương trình
 
-**Mức độ hài lòng của em đối với chương trình là vô cùng tuyệt vời.**
+**Em cảm thấy rất hài lòng với chương trình thực tập và những trải nghiệm mà chương trình mang lại.**
 
-Em cảm thấy rất hài lòng với những kiến thức, kinh nghiệm và cơ hội học tập mà chương trình mang lại trong suốt thời gian thực tập.
+Trong suốt quá trình thực tập, em đã có những trải nghiệm tích cực về môi trường học tập, kiến thức chuyên môn, cơ sở vật chất và sự hỗ trợ từ các anh chị trong đội ngũ chương trình.
 
 Những điều khiến em đặc biệt ấn tượng bao gồm:
 
 - Sự nhiệt tình và tận tâm của các anh chị trong đội ngũ chương trình.
-- Chương trình cung cấp rất đầy đủ về cơ sở vật chất, thiết bị, và các đồ vật dụng khác.
+- Chương trình cung cấp đầy đủ cơ sở vật chất, trang thiết bị và các vật dụng cần thiết phục vụ quá trình học tập và làm việc.
 - Môi trường học tập và làm việc rất thân thiện, cởi mở và chuyên nghiệp.
 - Có tài liệu hướng dẫn để em tiếp cận với những công nghệ và dịch vụ của AWS.
 - Tổ chức các buổi Meet-up với nhiều chủ đề mới mẻ, bổ ích.
@@ -74,13 +74,13 @@ Bên cạnh những trải nghiệm tích cực, em xin phép đưa ra một s�
 
 - Có thể tổ chức thêm những buổi chia sẻ về định hướng nghề nghiệp và những kiến thức, kỹ năng cần thiết đối với các vị trí như Cloud Engineer, DevOps Engineer và Solutions Architect.
 
-- Tài liệu hướng dẫn có bài tập bị mất hình ảnh hoặc là giao diện cũ nhưng mà điều đó không đáng kể 
+- Trong quá trình thực hành, em nhận thấy một số bài Lab trong tài liệu hướng dẫn còn thiếu hình ảnh minh họa hoặc sử dụng hình ảnh giao diện AWS Console cũ. Tuy nhiên, đây chỉ là những vấn đề nhỏ và không ảnh hưởng đáng kể đến quá trình học tập của em. Nếu tài liệu được cập nhật thường xuyên hơn, những bạn mới tiếp cận AWS sẽ dễ dàng theo dõi và thực hiện các bài thực hành hơn.
 
 Đây chỉ là những đề xuất nhỏ xuất phát từ góc nhìn cá nhân của em, với mong muốn chương trình tiếp tục phát triển và mang đến nhiều trải nghiệm học tập bổ ích hơn cho các thế hệ thực tập sinh tiếp theo.
 
 ## 4. Có giới thiệu chương trình cho bạn bè không? Vì sao?
 
-**Câu trả lời của em chắc chắn là Có.**
+**Câu trả lời của em chắc chắn là có.**
 
 Sau những trải nghiệm trong suốt thời gian thực tập, em sẵn sàng giới thiệu chương trình Workforce Bootcamp – First Cloud AI Journey đến bạn bè và những bạn sinh viên đang quan tâm đến lĩnh vực điện toán đám mây và trí tuệ nhân tạo.
 

@@ -14,9 +14,7 @@ pre: " <b> 4.3. </b> "
 - **Time:** 09:00, Saturday, November 21, 2026.
 - **Location:** 26th Floor, Bitexco Financial Tower, 02 Hai Trieu Street, Sai Gon Ward, Ho Chi Minh City.
 - **Role:** Attendee.
-- **Purpose of Participation:** To expand my knowledge of network security in cloud computing, explore system protection methods on AWS, and learn from the experiences of members of the AWS Study Group Vietnam community.
-
-## 2. List of Speakers
+- **Purpose of Participation:** To expand my knowledge of network security in cloud computing, explore system protection methods on AWS, and connect with and learn from the experiences of members of the AWS Study Group Vietnam community.
 
 ## 2. List of Speakers
 
@@ -70,7 +68,7 @@ Through this session, I understood that system protection should not rely on a s
 | **Route Tables / Transit Gateway (TGW)** | Manage traffic routes and connectivity between network environments. |
 | **AWS Network Firewall** | Inspect network traffic, filter domains, and support attack detection. |
 | **AWS WAF / AWS Shield** | Protect web applications against threats and help mitigate DDoS attacks. |
-| **DNS Firewall** | Control domain name resolution requests through DNS. |
+| **Amazon Route 53 Resolver DNS Firewall** | Controls and filters DNS queries through Route 53 VPC Resolver. |
 
 - Gained a better understanding of how different security services and tools can be combined to build a multi-layered protection system on AWS.
 - Recognized the importance of controlling network traffic and monitoring connections between system components.
@@ -82,14 +80,18 @@ Through this session, I understood that system protection should not rely on a s
 - Shared their experiences participating in and building the First Cloud AI Journey (FCAJ) program.
 - Discussed the difficulties and challenges encountered during the development of the program.
 - Introduced the journey of building and developing the AWS Study Group Vietnam community.
-- Listened to stories and experiences from members of different universities.
+- Had the opportunity to listen to stories and experiences shared by members of different universities.
 - Gained a better understanding of the importance of collaboration, knowledge sharing, and mutual support in building an AWS learning community.
 
 ## 4. Event Photos
 
 ![overview](/images/4-Event/Event3/Event1.jpg)
+
 ![overview](/images/4-Event/Event3/Event2.jpg)
+
 ![overview](/images/4-Event/Event3/Event3.jpg)
+
+![overview](/images/4-Event/Event3/Event4.jpg)
 
 ## 5. Lessons Learned
 
@@ -97,7 +99,7 @@ Through Student Community Day, I not only gained additional knowledge about netw
 
 ### 5.1. Personal Development in the AI Era
 
-- Through Nguyễn Gia Hưng's presentation, I recognized the understanding and support provided to students who are facing challenges due to the rapid development of AI.
+- Through Mr. Nguyễn Gia Hưng's presentation, I recognized the understanding and support provided to students who are facing challenges due to the rapid development of AI.
 
 - I also realized that the development of AI introduces new requirements for Information Technology students, particularly the ability to learn independently and adapt to technological changes.
 
@@ -105,7 +107,7 @@ Through Student Community Day, I not only gained additional knowledge about netw
 
 ### 5.2. Multi-Layered System Security
 
-- Through Kha's presentation, I understood that securing systems in cloud environments involves more than simply configuring Security Groups or restricting access permissions.
+- Through Mr. Kha's presentation, I understood that securing systems in cloud environments involves more than simply configuring Security Groups or restricting access permissions.
 
 - A system needs to be protected across multiple layers, from the edge, network, and application layers to traffic inspection and system activity monitoring.
 

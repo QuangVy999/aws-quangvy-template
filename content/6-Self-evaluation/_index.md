@@ -20,17 +20,17 @@ During the deployment process, I encountered several difficulties related to Clo
 
 In addition to technical knowledge, participating in Meetups and Student Community Day, writing blog posts, and working on the Workshop also allowed me to gain valuable knowledge and practical experience from professionals in the industry.
 
-Regarding my attitude and work ethic, I always tried to complete my assigned tasks, actively acquire new knowledge, and collaborate with my team members. However, I recognize that I still have some limitations in self-discipline, communication skills, and problem-solving abilities that need to be improved in the future.
+Regarding my attitude and work ethic, I always made an effort to follow the rules, complete my assigned tasks, actively acquire new knowledge, and collaborate with my team members. However, I recognize that I still have some limitations in communication and problem-solving skills that need to be improved in the future.
 
 Based on my learning experience and project implementation, I would like to assess myself according to the following criteria:
 
-| No. | Criteria | Description | Good | Fair | Average |
+| No. | Criteria | Description | Very Good | Good | Average |
 | :--- | :--- | :--- | :---: | :---: | :---: |
 | 1 | **Technical Knowledge and Skills** | Applied AWS knowledge to system architecture design and infrastructure deployment for the Cloud Library project. | ✅ | ☐ | ☐ |
 | 2 | **Learning Ability** | Actively explored AWS services, read documentation, and learned about new technologies. | ☐ | ✅ | ☐ |
 | 3 | **Proactiveness** | Independently researched documentation, explored solutions, and completed assigned tasks. | ✅ | ☐ | ☐ |
 | 4 | **Sense of Responsibility** | Took responsibility for individual tasks and the overall progress of the team. | ✅ | ☐ | ☐ |
-| 5 | **Self-Discipline** | Followed the rules but still needs to improve time management and professional work habits. | ✅ | ☐ | ☐ |
+| 5 | **Self-Discipline** | Followed the rules, demonstrated punctuality, and maintained a professional work ethic throughout the internship. | ✅ | ☐ | ☐ |
 | 6 | **Willingness to Improve** | Willing to accept feedback, learn, and overcome personal limitations. | ☐ | ✅ | ☐ |
 | 7 | **Communication Skills** | Able to communicate with team members but still needs to improve the presentation and expression of ideas. | ☐ | ✅ | ☐ |
 | 8 | **Teamwork Skills** | Collaborated with team members throughout the design, deployment, and completion of the Cloud Library project. | ✅ | ☐ | ☐ |

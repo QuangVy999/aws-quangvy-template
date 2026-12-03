@@ -20,7 +20,7 @@ Trong quá trình triển khai, em cũng gặp một số khó khăn liên quan 
 
 Ngoài kiến thức chuyên môn, việc tham gia các buổi Meetup, Student Community Day, viết Blog và thực hiện Workshop cũng giúp em học hỏi thêm nhiều kiến thức, kinh nghiệm thực tế từ các anh chị trong ngành.
 
-Về thái độ và tác phong làm việc, em luôn cố gắng hoàn thành những công việc được giao, chủ động tìm hiểu kiến thức và phối hợp với các thành viên trong nhóm. Tuy nhiên, em nhận thấy bản thân vẫn còn một số hạn chế về tính kỷ luật, khả năng giao tiếp và cách xử lý vấn đề cần được cải thiện trong thời gian tới.
+Về thái độ và tác phong làm việc, em luôn có ý thức chấp hành nội quy, cố gắng hoàn thành những công việc được giao, chủ động tìm hiểu kiến thức và phối hợp với các thành viên trong nhóm. Tuy nhiên, em nhận thấy bản thân vẫn còn một số hạn chế về khả năng giao tiếp và cách xử lý vấn đề cần được cải thiện trong thời gian tới.
 
 Dựa trên quá trình học tập và thực hiện dự án, em xin tự đánh giá bản thân theo các tiêu chí sau:
 
@@ -30,7 +30,7 @@ Dựa trên quá trình học tập và thực hiện dự án, em xin tự đá
 | 2 | **Khả năng học hỏi** | Chủ động tiếp cận các dịch vụ AWS, đọc tài liệu và tìm hiểu những công nghệ mới. | ☐ | ✅ | ☐ |
 | 3 | **Tính chủ động** | Tự nghiên cứu tài liệu, tìm kiếm giải pháp và thực hiện các nhiệm vụ được phân công. | ✅ | ☐ | ☐ |
 | 4 | **Tinh thần trách nhiệm** | Có trách nhiệm với phần công việc cá nhân và tiến độ chung của nhóm. | ✅ | ☐ | ☐ |
-| 5 | **Tính kỷ luật** | Có ý thức chấp hành nội quy nhưng vẫn cần cải thiện về quản lý thời gian và tác phong làm việc. | ✅ | ☐ | ☐ |
+| 5 | **Tính kỷ luật** | Có ý thức chấp hành nội quy, tuân thủ thời gian và duy trì tác phong làm việc nghiêm túc trong quá trình thực tập. | ✅ | ☐ | ☐ |
 | 6 | **Tính cầu tiến** | Sẵn sàng tiếp nhận góp ý, học hỏi và khắc phục những hạn chế của bản thân. | ☐ | ✅ | ☐ |
 | 7 | **Kỹ năng giao tiếp** | Có khả năng trao đổi công việc với các thành viên nhưng cần cải thiện cách trình bày và diễn đạt ý tưởng. | ☐ | ✅ | ☐ |
 | 8 | **Khả năng làm việc nhóm** | Phối hợp với các thành viên trong quá trình thiết kế, triển khai và hoàn thiện dự án Cloud Library. | ✅ | ☐ | ☐ |

@@ -1,6 +1,6 @@
 ---
 title: "Events Attended"
-date: 2026-11-27
+date: 2026-11-29
 weight: 4
 chapter: false
 pre: " <b> 4. </b> "
@@ -40,7 +40,7 @@ These valuable experiences helped me broaden my technical knowledge, improve my 
 
 - &emsp;**Role:** Attendee.
 
-- &emsp;**Main Topics:** Exploring artificial intelligence concepts and learning from the practical experience of the speakers.
+- &emsp;**Main Topics:** Exploring AI agents, developing AI agents from prototype to production, managing risks associated with AI applications, Amazon Bedrock AgentCore, and live demonstrations of AI agents.
 
 ### [Event 3](4.3-Event3/)
 
@@ -52,8 +52,8 @@ These valuable experiences helped me broaden my technical knowledge, improve my 
 
 - &emsp;**Role:** Attendee.
 
-- &emsp;**Main Topics:** Networking with the student community and gaining knowledge about network security in cloud computing environments.
+- &emsp;**Main Topics:** Networking with the student community, gaining knowledge about cloud network security, and learning from experiences in building the AWS Study Group Vietnam community.
 
 ## Conclusion
 
-- **Participating in these events during my internship provided me with opportunities to explore emerging technologies and gain a better understanding of how theoretical knowledge is applied in real-world enterprise environments. In addition to improving my technical knowledge, these sessions helped me recognize the importance of proactive learning, staying up to date with technology trends, and engaging with the professional community. The knowledge and experience gained from these events serve as a valuable foundation for my personal growth and future professional development.**
+Participating in these events during my internship provided me with opportunities to explore emerging technologies and gain a better understanding of how theoretical knowledge is applied in real-world enterprise environments. In addition to improving my technical knowledge, these sessions helped me recognize the importance of proactive learning, staying up to date with technology trends, and engaging with the professional community. The knowledge and experience gained from these events serve as a valuable foundation for my personal growth and future professional development.

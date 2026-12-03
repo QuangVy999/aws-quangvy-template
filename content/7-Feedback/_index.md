@@ -28,7 +28,7 @@ In addition, I would also like to thank my friends who studied alongside me, exc
 
 When I first joined the program, my knowledge of cloud computing was still limited, and I did not fully understand how AWS services operated or how they could be applied to real-world projects.
 
-Through the Workforce Bootcamp – First Cloud AI Journey program, I was provided with learning materials and guidance covering both theoretical knowledge and practical exercises. These resources allowed me to gain new knowledge and develop a better understanding of cloud computing and artificial intelligence.
+Through the Workforce Bootcamp – First Cloud AI Journey program, I was provided with learning materials and guidance covering both theoretical knowledge and practical exercises. These resources allowed me to gain new knowledge and develop a better understanding of cloud computing and AWS services.
 
 Throughout the internship, I had the opportunity to:
 
@@ -45,7 +45,7 @@ What I found particularly meaningful was that the program not only provided tech
 
 Instead of focusing solely on how to use a service, I realized that I needed to gain a deeper understanding of how the service operates, the reasons for selecting a particular technology, its potential applications, associated costs, and relevant security considerations.
 
-Although there are still many concepts that I have not fully understood, the experiences gained throughout the program have helped me recognize my limitations and given me additional motivation to continue learning, researching, and developing myself.
+Although there are still many concepts that I have not fully understood, the experiences gained throughout the program have helped me recognize my limitations and given me additional motivation to continue learning.
 
 ## 2. Level of Satisfaction with the Program
 
@@ -56,9 +56,9 @@ Throughout the internship, I had positive experiences in terms of the learning e
 The aspects that particularly impressed me include:
 
 - The enthusiasm and dedication of the program team.
-- The well-provided facilities, equipment, and supplies necessary for learning and working.
+- Adequate facilities, equipment, and supplies for learning and working.
 - A friendly, open, and professional learning and working environment.
-- Comprehensive learning materials that helped me gradually become familiar with AWS technologies and services.
+- Learning materials that helped me become familiar with AWS technologies and services.
 - Meetup sessions covering various interesting and valuable topics.
 - Opportunities to listen to practical insights and experiences shared by industry professionals.
 - Opportunities to practice, conduct research, and apply knowledge to projects.
@@ -82,7 +82,7 @@ These are only minor suggestions based on my personal perspectives and experienc
 
 ## 4. Would I Recommend the Program to My Friends? Why?
 
-**My answer is definitely Yes.**
+**My answer is definitely yes.**
 
 Based on my experiences throughout the internship, I would be happy to recommend the Workforce Bootcamp – First Cloud AI Journey program to my friends and other students who are interested in cloud computing and artificial intelligence.
 
@@ -101,7 +101,7 @@ I believe that for students who are proactive, eager to learn, and motivated to 
 
 ## 5. Conclusion
 
-Looking back on my entire internship journey, I feel truly happy and grateful to have had the opportunity to become a part of the Workforce Bootcamp – First Cloud AI Journey program.
+Looking back on my entire internship journey, I feel truly happy and fortunate to have had the opportunity to become a part of the Workforce Bootcamp – First Cloud AI Journey program.
 
 Although the internship journey has helped me gain a great deal of new knowledge, I also realize that there are still many areas in which I need to continue learning and improving.
 

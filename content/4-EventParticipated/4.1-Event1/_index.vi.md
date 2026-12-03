@@ -6,15 +6,14 @@ chapter: false
 pre: " <b> 4.1. </b> "
 ---
 
-# Meetup – Giao lưu, học hỏi kiến thức 
-# Kinh nghiệm từ các anh chị Leader
+# Meetup – Giao lưu, học hỏi kiến thức và kinh nghiệm từ các anh chị Leader
 
 ## 1. Thông tin sự kiện
 
 - **Tên sự kiện:** Meetup – Giao lưu, học hỏi kiến thức và kinh nghiệm từ các Leader.
 - **Thời gian:** 08:30, thứ Bảy, ngày 24/10/2026.
 - **Địa điểm:** Tầng 26, tòa nhà Bitexco, số 02 đường Hải Triều, phường Sài Gòn, Thành phố Hồ Chí Minh.
-- **Vai trò tham gia:** Người tham dự
+- **Vai trò tham gia:** Người tham dự.
 - **Mục đích tham gia:** Nâng cao kiến thức về điện toán đám mây, trí tuệ nhân tạo, bảo mật hệ thống và tìm hiểu kinh nghiệm triển khai các giải pháp công nghệ trong môi trường doanh nghiệp thực tế.
 
 ## 2. Danh sách diễn giả
@@ -26,9 +25,10 @@ pre: " <b> 4.1. </b> "
 - **Anh Khoa Kiều và anh Nghi Danh.**
 
 ## 3. Nội dung chính tiếp thu
+
 ### Session 1: Ứng dụng AI trong chăm sóc khách hàng và tuyển dụng
 
-**Diễn giả :** **Anh Kiệt Trần**
+**Diễn giả:** **Anh Kiệt Trần**
 
 - Chia sẻ kinh nghiệm và quá trình xây dựng mô hình AI.
 - Ứng dụng AI vào hoạt động chăm sóc khách hàng và phỏng vấn tuyển dụng trong doanh nghiệp.
@@ -38,7 +38,7 @@ pre: " <b> 4.1. </b> "
 
 ### Session 2: Chia sẻ và quản lý tài nguyên với AWS Resource Access Manager (AWS RAM)
 
-**Diễn giả :** **Anh Hoàng Long**
+**Diễn giả:** **Anh Hoàng Long**
 
 - Tìm hiểu dịch vụ AWS RAM và khả năng chia sẻ tài nguyên giữa các tài khoản AWS.
 - Giảm khối lượng công việc vận hành và quản lý tài nguyên trong môi trường nhiều tài khoản.
@@ -47,39 +47,44 @@ pre: " <b> 4.1. </b> "
 
 ### Session 3: Ứng dụng AI Agent trong kiểm thử bảo mật hệ thống
 
-**Diễn giả :** **Anh Thịnh**
+**Diễn giả:** **Anh Thịnh**
 
 - Phân tích những khó khăn về thời gian và chi phí khi thuê đội ngũ thực hiện kiểm thử xâm nhập (Pentest).
 - Tìm hiểu khả năng ứng dụng AI Agent vào quá trình kiểm thử bảo mật hạ tầng doanh nghiệp.
-- Sử dụng Security Agents để phát hiện các lỗ hổng bảo mật trong môi trường triển khai thực tế.
-- Tích hợp công cụ kiểm thử bảo mật với GitHub và quy trình CI/CD.
-- Tìm hiểu những hạn chế liên quan đến MFA, xác thực sinh trắc học và mTLS.
+- Tìm hiểu cách sử dụng Security Agents để phát hiện các lỗ hổng bảo mật trong môi trường triển khai thực tế.
+- Tìm hiểu khả năng tích hợp công cụ kiểm thử bảo mật với GitHub và quy trình CI/CD.
+- Tìm hiểu những hạn chế khi AI Agent thực hiện kiểm thử các hệ thống sử dụng xác thực đa yếu tố (MFA), xác thực sinh trắc học và mutual TLS (mTLS).
 - Theo dõi video trình diễn khả năng kiểm thử bảo mật của AI Agent.
 
 ### Session 4: Triển khai AI Agent trong môi trường Production
 
-**Diễn giả :** **Anh Xuân An**
+**Diễn giả:** **Anh Xuân An**
 
 - Tìm hiểu các nền tảng triển khai AI Agent trong môi trường Production.
-- Tìm hiểu kiến trúc Agent Runtime sử dụng MicroVM trên Amazon EC2 Spot nhằm tối ưu chi phí vận hành.
+- Tìm hiểu kiến trúc Agent Runtime sử dụng MicroVM trên Amazon EC2 Spot Instances nhằm tối ưu chi phí vận hành, theo nội dung được trình bày tại buổi chia sẻ.
 - Tìm hiểu cơ chế phân tầng bộ nhớ của AI Agent, bao gồm Short-term Memory đồng bộ và Long-term Memory bất đồng bộ.
-- Nâng cao khả năng ghi nhớ và xử lý ngữ cảnh người dùng của AI Agent.
+- Tìm hiểu các phương pháp nâng cao khả năng ghi nhớ và xử lý ngữ cảnh người dùng của AI Agent.
 
 ### Session 5: Tự động hóa quy trình phát triển phần mềm với Kiro Crew
 
-**Diễn giả :** **Anh Khoa Kiều và anh Nghi Danh**
+**Diễn giả:** **Anh Khoa Kiều và anh Nghi Danh**
 
-- Xây dựng AI Agent có khả năng hoạt động liên tục 24/7 để hỗ trợ review code và kiểm tra hệ thống.
+- Tìm hiểu phương pháp xây dựng AI Agent có khả năng hoạt động liên tục 24/7 để hỗ trợ review code và giám sát hệ thống.
 - Tìm hiểu khả năng tạo Artifacts của Kiro Crew thông qua việc thu thập dữ liệu thực tế và xây dựng biểu đồ trực quan.
 - Tìm hiểu phương pháp quản lý Context Window thông qua cơ chế Auto Compact khi dung lượng ngữ cảnh đạt đến ngưỡng nhất định.
-- Sử dụng tính năng Break Down Context để phân tích lượng token đã tiêu hao và hỗ trợ tối ưu việc sử dụng ngữ cảnh.
+- Tìm hiểu cách sử dụng tính năng Break Down Context để phân tích lượng token đã tiêu thụ và tối ưu việc sử dụng ngữ cảnh.
 
 ## 4. Hình ảnh tham gia sự kiện
 
 ![overview](/images/4-Event/Event1/Event1.jpg)
+
 ![overview](/images/4-Event/Event1/Event2.jpg)
+
 ![overview](/images/4-Event/Event1/Event3.jpg)
+
 ![overview](/images/4-Event/Event1/Event4.jpg)
+
+![overview](/images/4-Event/Event1/Event5.jpg)
 
 ## 5. Bài học rút ra
 
@@ -88,7 +93,7 @@ Thông qua buổi Meetup, em có cơ hội tiếp cận nhiều kiến thức m�
 ### 5.1. Về ứng dụng AI trong doanh nghiệp
 
 - Em đặc biệt ấn tượng với việc sử dụng AI để hỗ trợ chăm sóc khách hàng và phỏng vấn tuyển dụng. Trước đây, em thường nghĩ rằng những hoạt động này cần có sự tương tác trực tiếp giữa con người với nhau.
-- Tuy nhiên, thông qua phần chia sẻ và trình diễn thực tế của anh Kiệt, em nhận thấy AI có thể hỗ trợ tự động hóa một phần các công việc này, giúp doanh nghiệp tiết kiệm thời gian, giảm khối lượng công việc và nâng cao hiệu quả vận hành.
+- Tuy nhiên, thông qua phần chia sẻ và trình diễn thực tế của anh Kiệt Trần, em nhận thấy AI có thể hỗ trợ tự động hóa một phần các công việc này, giúp doanh nghiệp tiết kiệm thời gian, giảm khối lượng công việc và nâng cao hiệu quả vận hành.
 
 ### 5.2. Về quản lý và chia sẻ tài nguyên AWS
 
@@ -122,8 +127,9 @@ Qua phần chia sẻ của anh Xuân An, em hiểu rằng việc xây dựng m�
 
 - Bên cạnh đó, việc quản lý Context Window và tối ưu lượng token cũng là những yếu tố cần quan tâm khi xây dựng và vận hành các hệ thống AI.
 
-## 6. Đóng góp cá nhân 
+## 6. Đóng góp cá nhân
 
 Trong buổi Meetup này, em tham gia với vai trò là người tham dự nên em tập trung tiếp thu kiến thức và tìm hiểu kinh nghiệm triển khai các giải pháp công nghệ thực tế từ các anh diễn giả.
+
 Buổi Meetup giúp em nhận thức rõ hơn về tầm quan trọng của việc chủ động học hỏi, cập nhật công nghệ mới và kết hợp kiến thức lý thuyết với thực tiễn.
 

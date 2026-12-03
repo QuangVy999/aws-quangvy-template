@@ -6,30 +6,32 @@ chapter: false
 pre: " <b> 1.5. </b> "
 ---
 
-### * Objectives for Week 5:
+### Week 5 Objectives:
 
-* Learn how to manage AWS resources using the AWS CLI.
-* Get familiar with the NoSQL database service Amazon DynamoDB.
-* Learn about Amazon ElastiCache for Redis.
-* Learn how to deploy static websites with S3 and CloudFront.
-* Attend a meetup to gain knowledge and learn from practical experience.
+* Learn how to install and configure AWS CLI and use it to manage AWS resources.
+* Become familiar with NoSQL databases and data management operations in Amazon DynamoDB.
+* Learn about Amazon ElastiCache for Redis and how to work with data in Redis.
+* Learn how to deploy static websites using Amazon S3 and Amazon CloudFront.
+* Attend the Meetup to gain knowledge and learn from the speakers' practical experiences.
 
-### * Tasks completed in Week 5:
+### Tasks Completed in Week 5:
 
-| Day | Tasks | Start Date | Completion Date | References |
+| Day | Tasks | Start Date | Completion Date | Reference Materials |
 | --- | --- | --- | --- | --- |
-| 2 | - Learn how to install, configure, and use the AWS CLI. <br> - Learn how to manage S3, SNS, IAM, VPC, and EC2 resources using the command line. <br> - Learn how to troubleshoot errors and clean up resources. | 19/10/2026 | 19/10/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com) |
-| 3 | - Learn about Amazon DynamoDB, tables, items, attributes, partition keys, and sort keys. <br> - Learn how to create tables and add, update, query, and delete data using the AWS Console, AWS CLI, and Boto3. | 20/10/2026 | 20/10/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com) |
-| 4 | - Learn about Amazon ElastiCache for Redis, subnet groups, and the two modes: Cluster Mode Enabled and Disabled. <br> - Learn how to connect to nodes and read and write data using String, Hash, Stream, and Pub/Sub in Redis. | 21/10/2026 | 21/10/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com) |
-| 5 | - Learn about Amazon CloudFront. <br> - Learn how to create an S3 bucket, upload an HTML file, and configure CloudFront to deploy a static website. | 22/10/2026 | 22/10/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com)|
-| 6 | - Write the Week 5 internship journal. <br> - Update the Week 5 Worklog on the reporting website. | 23/10/2026 | 23/10/2026 | [GitHub](https://github.com/QuangVy999/aws-quangvy-template) |
-| 7 | - Attend a meetup. <br> - Network with the speakers and learn from their knowledge and practical experience. | 24/10/2026 | 24/10/2026 | [Event](https://aws-quangvy-template.vercel.app/4-eventparticipated/) |
+| Monday | - Practiced installing and configuring AWS CLI. <br> - Used AWS CLI commands to inspect, create, and manage resources across the following services: <br> + Amazon S3. <br> + Amazon SNS. <br> + AWS IAM. <br> + Amazon VPC. <br> + Amazon EC2. <br> - Learned how to troubleshoot errors and clean up resources after hands-on practice. | 19/10/2026 | 19/10/2026 | [AWS CLI](https://000011.awsfcaj.com/) |
+| Tuesday | - Learned about the fundamental components of Amazon DynamoDB, including Table, Item, Attribute, Partition Key, and Sort Key. <br> - Practiced creating a DynamoDB table and defining the Partition Key and Sort Key. <br> - Performed data insertion, update, query, and deletion operations using: <br> + AWS Management Console. <br> + AWS CLI. <br> + Python (Boto3). | 20/10/2026 | 20/10/2026 | [Amazon DynamoDB](https://000060.awsfcaj.com/) |
+| Wednesday | - Practiced configuring a Subnet Group in Amazon ElastiCache for Redis. <br> - Learned about the differences between Cluster Mode Enabled and Cluster Mode Disabled and how to configure them. <br> - Learned how to configure access permissions and connect to Redis nodes. <br> - Used AWS CLI and AWS SDK (Boto3) to manage Amazon ElastiCache resources. <br> - Connected to a Redis node and practiced working with String, Hash, Stream, and the Publish/Subscribe (Pub/Sub) messaging mechanism. | 21/10/2026 | 21/10/2026 | [Amazon ElastiCache](https://000061.awsfcaj.com/) |
+| Thursday | - Practiced creating an S3 bucket and uploading HTML files to the bucket. <br> - Configured Amazon CloudFront to distribute static website content stored in Amazon S3. | 22/10/2026 | 22/10/2026 | [Amazon CloudFront](https://000094.awsfcaj.com/) |
+| Friday | - Reviewed the knowledge and practical activities completed during Week 5, including: <br> + AWS CLI. <br> + Amazon DynamoDB. <br> + Amazon ElastiCache. <br> + Amazon CloudFront. <br> - Updated the internship worklog on the website. | 23/10/2026 | 23/10/2026 | [GitHub](https://github.com/QuangVy999/aws-quangvy-template) |
+| Saturday | - Attended the Meetup to network and learn from experienced leaders. <br> - Listened to speakers share their knowledge of cloud computing, artificial intelligence, system security, and practical experience in implementing technology solutions. | 24/10/2026 | 24/10/2026 | [Event](https://aws-quangvy-template.vercel.app/vi/4-eventparticipated/4.1-event1/) |
 
-### * Knowledge gained in Week 5:
+### Results Achieved in Week 5:
 
-* Learn more AWS CLI commands for managing AWS resources.
-* Understand how data is organized and stored in Amazon DynamoDB.
-* Know how to use Boto3 to interact with DynamoDB.
-* Understand the purpose of Redis caching and how to configure an ElastiCache cluster.
-* Know how to combine Amazon S3 with CloudFront to deploy websites and improve access speed.
-* Gain additional knowledge and practical insights through the meetup.
+* Installed and configured AWS CLI and learned how to use its commands to inspect, create, and manage AWS resources. Through hands-on practice, I also understood the importance of cleaning up resources after use to avoid unnecessary costs.
+* Understood the fundamental components of Amazon DynamoDB, including Table, Item, Attribute, Partition Key, and Sort Key. Created a DynamoDB table and performed data insertion, update, query, and deletion operations using the AWS Management Console, AWS CLI, and Python (Boto3).
+* Configured a Subnet Group in Amazon ElastiCache for Redis and practiced connecting to a Redis node to work with String, Hash, Stream, and Pub/Sub.
+* Gained a better understanding of the differences between Cluster Mode Enabled and Cluster Mode Disabled in Amazon ElastiCache for Redis and how to configure them.
+* Learned how to use AWS CLI and AWS SDK (Boto3) to manage Amazon ElastiCache resources, while gaining a better understanding of access permissions and how to connect to Redis nodes.
+* Created an S3 bucket, uploaded HTML files, and configured Amazon CloudFront to distribute static website content.
+* Reviewed the knowledge gained and updated the internship worklog for Week 5 on the website.
+* Through the Meetup, I gained additional knowledge about AI applications in enterprises, AWS resource management and sharing, system security, and the implementation of technology solutions. The speakers' practical experiences helped me better understand how technology knowledge can be applied in real-world work environments.
